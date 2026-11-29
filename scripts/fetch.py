@@ -17,7 +17,7 @@ import urllib.error
 import xml.etree.ElementTree as ET
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-TZ = dt.timezone(dt.timedelta(hours=8))  # 北京时间
+TZ = dt.timezone(dt.timedelta(hours=9))  # 日本时间
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
 TIMEOUT = 20
@@ -26,7 +26,7 @@ TRANSLATE = os.environ.get("TRANSLATE", "1") == "1"
 
 
 def fetch(url, headers=None, raw=False):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "ja,en;q=0.9,zh-CN;q=0.8",
                                                **(headers or {})})
     with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
         data = r.read()
@@ -86,14 +86,6 @@ def rss(url, limit=N):
     return out
 
 
-def s_google_news():
-    items = rss("https://news.google.com/rss/headlines/section/topic/WORLD?hl=zh-CN&gl=CN&ceid=CN:zh-Hans")
-    for i in items:  # 标题形如 "xxx - 来源"
-        if i["extra"] and i["title"].endswith(" - " + i["extra"]):
-            i["title"] = i["title"][: -len(i["extra"]) - 3]
-    return items
-
-
 def s_bbc_world():
     return rss("https://feeds.bbci.co.uk/news/world/rss.xml")
 
@@ -141,80 +133,82 @@ def s_github_trending():
     return out[:N]
 
 
-def s_v2ex():
-    d = fetch_json("https://www.v2ex.com/api/topics/hot.json")
-    return [item(t.get("title"), t.get("url"), f"{t.get('replies', 0)} 回复",
-                 (t.get("node") or {}).get("title", "")) for t in d[:N]]
+def s_guardian_world():
+    return rss("https://www.theguardian.com/world/rss")
 
 
-def s_weibo():
-    d = fetch_json("https://weibo.com/ajax/side/hotSearch", {"Referer": "https://weibo.com/"})
+def s_nhk():
+    return rss("https://www3.nhk.or.jp/rss/news/cat0.xml")
+
+
+def s_yahoo_jp():
+    return rss("https://news.yahoo.co.jp/rss/topics/top-picks.xml")
+
+
+def s_yahoo_jp_it():
+    return rss("https://news.yahoo.co.jp/rss/topics/it.xml")
+
+
+def s_hatena():
+    return rss("https://b.hatena.ne.jp/hotentry/all.rss")
+
+
+def s_hatena_it():
+    return rss("https://b.hatena.ne.jp/hotentry/it.rss")
+
+
+def s_qiita():
+    return rss("https://qiita.com/popular-items/feed")
+
+
+def s_trends(geo):
+    raw = fetch(f"https://trends.google.com/trending/rss?geo={geo}", raw=True)
+    root = ET.fromstring(raw)
     out = []
-    for r in d.get("data", {}).get("realtime", []):
-        if r.get("is_ad"):
-            continue
-        w = r.get("word") or r.get("note", "")
-        out.append(item(w, "https://s.weibo.com/weibo?q=" + urllib.parse.quote(f"#{w}#"),
-                        fmt_num(r.get("num")), r.get("label_name", "")))
+    for it in root.iter("item"):
+        t = it.findtext("title") or ""
+        traffic = ""
+        news = ""
+        for ch in it:
+            tag = ch.tag.split("}")[-1]
+            if tag == "approx_traffic":
+                traffic = (ch.text or "").strip()
+            elif tag == "news_item" and not news:
+                nt = [c for c in ch if c.tag.split("}")[-1] == "news_item_title"]
+                news = html.unescape(nt[0].text or "") if nt else ""
+        q = urllib.parse.quote(t)
+        out.append(item(t, f"https://www.google.com/search?q={q}", f"{traffic} 次搜索" if traffic else "", news))
         if len(out) >= N:
             break
     return out
 
 
-def s_zhihu():
-    d = fetch_json("https://api.zhihu.com/topstory/hot-list?limit=50")
-    out = []
-    for r in d.get("data", []):
-        t = r.get("target", {})
-        url = t.get("url", "").replace("api.zhihu.com/questions", "www.zhihu.com/question")
-        out.append(item(t.get("title"), url, r.get("detail_text", "")))
-    return out[:N]
+def s_trends_jp():
+    return s_trends("JP")
 
 
-def s_baidu():
-    page = fetch("https://top.baidu.com/board?tab=realtime")
-    m = re.search(r"<!--s-data:(.*?)-->", page, re.S)
-    cards = json.loads(m.group(1))["data"]["cards"]
-    out = []
-    for c in cards[0].get("content", []):
-        out.append(item(c.get("word") or c.get("query"), c.get("url") or c.get("rawUrl"),
-                        fmt_num(c.get("hotScore")), (c.get("desc") or "")[:60]))
-    return out[:N]
+def s_trends_us():
+    return s_trends("US")
 
 
-def s_bilibili():
-    d = fetch_json("https://api.bilibili.com/x/web-interface/popular?ps=20&pn=1",
-                   {"Referer": "https://www.bilibili.com/"})
-    return [item(v.get("title"), f"https://www.bilibili.com/video/{v.get('bvid')}",
-                 f"{fmt_num((v.get('stat') or {}).get('view'))} 播放", (v.get("owner") or {}).get("name", ""))
-            for v in d.get("data", {}).get("list", [])[:N]]
-
-
-def s_ithome():
-    return rss("https://www.ithome.com/rss/")
-
-
-def s_36kr():
-    return rss("https://36kr.com/feed")
-
-
-# (key, 名称, 分组, 函数, 是否英文需翻译)
+# (key, 名称, 分组, 函数, 是否需要翻译成中文)
 SOURCES = [
     ("bbc", "BBC 国际新闻", "🌍 世界大事", s_bbc_world, True),
     ("nyt", "纽约时报 · 国际", "🌍 世界大事", s_nyt_world, True),
-    ("google_news", "Google 新闻 · 国际", "🌍 世界大事", s_google_news, False),
+    ("guardian", "卫报 · 国际", "🌍 世界大事", s_guardian_world, True),
+    ("nhk", "NHK 主要新闻", "🗾 日本", s_nhk, True),
+    ("yahoo_jp", "Yahoo!ニュース 头条", "🗾 日本", s_yahoo_jp, True),
+    ("hatena", "はてな 热门书签", "🗾 日本", s_hatena, True),
+    ("trends_jp", "Google 日本热搜", "🗾 日本", s_trends_jp, True),
     ("hn", "Hacker News", "💻 科技", s_hn, True),
     ("github", "GitHub Trending", "💻 科技", s_github_trending, True),
     ("techcrunch", "TechCrunch", "💻 科技", s_techcrunch, True),
     ("verge", "The Verge", "💻 科技", s_verge, True),
     ("lobsters", "Lobsters", "💻 科技", s_lobsters, True),
-    ("ithome", "IT之家", "💻 科技", s_ithome, False),
-    ("36kr", "36氪", "💻 科技", s_36kr, False),
-    ("v2ex", "V2EX 最热", "💻 科技", s_v2ex, False),
-    ("weibo", "微博热搜", "🔥 中文社区热榜", s_weibo, False),
-    ("zhihu", "知乎热榜", "🔥 中文社区热榜", s_zhihu, False),
-    ("baidu", "百度热搜", "🔥 中文社区热榜", s_baidu, False),
-    ("bilibili", "B站热门", "🔥 中文社区热榜", s_bilibili, False),
+    ("yahoo_jp_it", "Yahoo!ニュース IT", "💻 科技", s_yahoo_jp_it, True),
+    ("hatena_it", "はてな IT 热门", "💻 科技", s_hatena_it, True),
+    ("qiita", "Qiita 热门文章", "💻 科技", s_qiita, True),
+    ("trends_us", "Google 美国热搜", "🔥 热搜榜", s_trends_us, True),
 ]
 
 
@@ -241,7 +235,7 @@ def translate_lines(lines):
         except urllib.error.HTTPError as e:
             if e.code != 429 or attempt == 3:
                 raise
-            time.sleep(5 * (attempt + 1))
+            time.sleep(10 * (attempt + 1))
 
 
 def add_translations(items):
@@ -257,7 +251,10 @@ def add_translations(items):
         size += len(t) + 1
     if chunk:
         chunks.append(chunk)
-    for ch in chunks:
+    import time
+    for n, ch in enumerate(chunks):
+        if n:
+            time.sleep(2)
         try:
             zh = translate_lines([t for _, t in ch])
         except Exception as e:
@@ -286,16 +283,12 @@ def md_escape(s):
 def to_markdown(data, archive_links):
     now = data["updated"]
     lines = [f"# 🌐 每日全球热点 · {data['date']}", "",
-             f"> 每天自动抓取世界新闻、科技社区和中文热榜，最后更新：**{now}（北京时间）**。",
+             f"> 每天自动抓取国际新闻、日本新闻、科技社区和热搜，最后更新：**{now}（日本时间）**。",
              "> 🖥️ 网页版更好看：见仓库右侧 About 里的链接。", ""]
     groups = []
     for s in data["sources"]:
         if s["group"] not in groups:
             groups.append(s["group"])
-    lines.append("**目录：** " + " · ".join(
-        f"[{s['name']}](#{re.sub(r'[^0-9a-z一-龥 -]', '', s['name'].lower()).strip().replace(' ', '-')})"
-        for s in data["sources"] if s["items"]))
-    lines.append("")
     for g in groups:
         lines += [f"## {g}", ""]
         for s in data["sources"]:
@@ -370,7 +363,7 @@ li a{{color:var(--fg);text-decoration:none}}li a:hover{{color:var(--acc);text-de
 footer{{text-align:center;color:var(--sub);font-size:12px;padding:20px}}
 </style></head><body>
 <header><div><h1>🌐 每日全球热点 · {data['date']}</h1>
-<div class="upd">最后更新 {data['updated']}（北京时间）· 每天自动更新 · 英文标题为机器翻译</div></div>
+<div class="upd">最后更新 {data['updated']}（日本时间）· 每天自动更新 · 外文标题为机器翻译，下方灰字是原文</div></div>
 <label>往期 <select onchange="location.href=this.value">{opts}</select></label></header>
 <main>{"".join(panels)}</main>
 <footer>数据来自各平台公开热榜，点击标题查看原文 · <a href="https://github.com/{os.environ.get('GITHUB_REPOSITORY', '')}">GitHub 仓库</a></footer>
