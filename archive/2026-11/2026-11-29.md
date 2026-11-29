@@ -1,7 +1,7 @@
 # 🌐 每日全球热点 · 2026-11-29
 
-> 每天自动抓取国际新闻、日本新闻、科技社区和热搜，最后更新：**2026-11-29 17:10（日本时间）**。
-> 🖥️ 网页版更好看：见仓库右侧 About 里的链接。
+> 每天自动抓取国际新闻、日本新闻、科技社区和热搜，最后更新：**2026-11-29 17:11（日本时间）**。
+> 🖥️ 网页版更好看：https://wangyuanpei8-del.github.io/daily-hot/
 
 ## 🌍 世界大事
 
@@ -19,7 +19,7 @@
    <sub>Argentina's bid to stop Falklands oil drilling rejected</sub>
 6. [缅甸军事袭击婚礼场地和学校造成数十人死亡](https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss)  
    <sub>Dozens killed in Myanmar military strikes on wedding venue and school</sub>
-7. [梅西百货感恩节大游行在历史性推迟后迎来第 100 周年](https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss)  
+7. [梅西百货感恩节大游行历史性推迟100周年后回归](https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss)  
    <sub>Macy's Thanksgiving Day Parade returns for 100th year after historic postponement</sub>
 8. [无国界医生表示，以色列对加沙医疗诊所的袭击造成两名工作人员死亡](https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss)  
    <sub>Two staff killed in Israeli strike on Gaza medical clinic, MSF says</sub>
@@ -110,7 +110,7 @@
 
 1. [13号台风：影响持续时间较长。当心。 15号台风的动向如何？](http://www3.nhk.or.jp/news/html/20260808/k10015199841000.html)  
    <sub>台風13号 影響は長時間続く 警戒を 台風15号の動きは?</sub>
-2. [预计9日大气状况仍将极其不稳定，主要是日本北部和东部地区。](http://www3.nhk.or.jp/news/html/20260808/k10015200211000.html)  
+2. [预计9日大气状况仍极度不稳定，主要是日本北部和东部地区。](http://www3.nhk.or.jp/news/html/20260808/k10015200211000.html)  
    <sub>北日本と東日本中心 9日も大気の状態が非常に不安定の見込み</sub>
 3. [爱知县发生连环水事故 两人死亡](http://www3.nhk.or.jp/news/html/20260808/k10015200261000.html)  
    <sub>愛知県内で水難事故相次ぐ 2人死亡</sub>
@@ -170,42 +170,32 @@
    <sub>店員「紅茶はストレートですか？ミルク、レモンご希望ですか？」私「ミルクってクリープとかですか？牛乳ですか？」店員「牛乳です」私「じゃあミルクで」</sub>
 13. [蘑菇饭 - 鸟羽厨师神菜巅峰之作，天照降临电饭锅 - 食倒白皮书](https://food-war-bible.hatenablog.jp/entry/toba-kinoko-rice)  
    <sub>キノコの炊き込みごはん〜鳥羽シェフ神レシピの頂点、炊飯器に天照大神が降臨した - 食いだおれ白書</sub>
-14. [一位海外游客贴出一张便利店食物的照片，并说道：“真正的日本之旅，从进入酒店的那一刻起就开始了。” → 日本毒品不像其他国家那么受欢迎，原因不就是因为食物太美味了吗？](https://togetter.com/li/2776353)  
+14. [一位海外游客贴出一张便利店食物的照片，并说道：“真正的日本之旅，从进入酒店的那一刻起就开始了。” → 难道毒品在日本并不像其他国家那样流行，因为食物太美味了？](https://togetter.com/li/2776353)  
    <sub>海外旅行者が「日本旅行は宿に入ってからが本当の始まり」とコンビニ飯の写真を投稿→日本でドラッグが他の国と比べて流行らないのは飯がうますぎるからなのでは？</sub>
 15. [弱者终于无路可逃。](https://anond.hatelabo.jp/20261129100138)  
    <sub>弱者オタクの逃げ場はついに無くなった</sub>
 
 ### Google 日本热搜
 
-1. [彦](https://www.google.com/search?q=%E3%83%92%E3%82%B3%E3%83%AD%E3%83%92%E3%83%BC)  
-   <sub>ヒコロヒー</sub>  
+1. [ヒコロヒー](https://www.google.com/search?q=%E3%83%92%E3%82%B3%E3%83%AD%E3%83%92%E3%83%BC)  
    <sub>500+ 次搜索 · 吉瀬美智子＞子どもと行く「スシロー」で「いつも頼む」すしネタを明かす 吉瀬流チョイスがテレビ番組で明らかに（毎日キレイ）</sub>
-2. [二宫和也](https://www.google.com/search?q=%E4%BA%8C%E5%AE%AE%E5%92%8C%E4%B9%9F)  
-   <sub>二宮和也</sub>  
+2. [二宮和也](https://www.google.com/search?q=%E4%BA%8C%E5%AE%AE%E5%92%8C%E4%B9%9F)  
    <sub>500+ 次搜索</sub>
-3. [熊本 vs 大阪FC](https://www.google.com/search?q=%E7%86%8A%E6%9C%AC%20%E5%AF%BE%20fc%E5%A4%A7%E9%98%AA)  
-   <sub>熊本 対 fc大阪</sub>  
+3. [熊本 対 fc大阪](https://www.google.com/search?q=%E7%86%8A%E6%9C%AC%20%E5%AF%BE%20fc%E5%A4%A7%E9%98%AA)  
    <sub>500+ 次搜索 · 11月29日（日） 明治安田J3リーグ 第20節 vs.ロアッソ熊本 試合情報</sub>
-4. [石川宏也](https://www.google.com/search?q=%E7%9F%B3%E5%B7%9D%E6%98%82%E5%BC%A5)  
-   <sub>石川昂弥</sub>  
+4. [石川昂弥](https://www.google.com/search?q=%E7%9F%B3%E5%B7%9D%E6%98%82%E5%BC%A5)  
    <sub>100+ 次搜索</sub>
-5. [佩西塔 vs 万隆佩西布历史战绩](https://www.google.com/search?q=persita%20vs%20persib%20bandung)  
-   <sub>persita vs persib bandung</sub>  
+5. [persita vs persib bandung](https://www.google.com/search?q=persita%20vs%20persib%20bandung)  
    <sub>500+ 次搜索 · Prediksi Line Up Persita vs Persib Hari Ini: Igor Tolic Balik Main 4-3-3, Adam Alis dan Marc Klok Jadi Kunci Lini Tengah</sub>
-6. [关雄太](https://www.google.com/search?q=%E9%96%A2%E5%84%AA%E5%A4%AA)  
-   <sub>関優太</sub>  
-   <sub>500+ 次搜索</sub>
-7. [堤圣也](https://www.google.com/search?q=%E5%A0%A4%E8%81%96%E4%B9%9F)  
-   <sub>堤聖也</sub>  
+6. [関優太](https://www.google.com/search?q=%E9%96%A2%E5%84%AA%E5%A4%AA)  
+   <sub>500+ 次搜索 · アローン、「配信者ハイパーゲーム大会 FINAL」に「ALG」のゲーミングチェア60台を提供</sub>
+7. [堤聖也](https://www.google.com/search?q=%E5%A0%A4%E8%81%96%E4%B9%9F)  
    <sub>200+ 次搜索 · 増田陸vs堤聖也の見どころ｜3年越しの雪辱か、無敗の前王者の王座奪還か（スポーティングニュース日本版）</sub>
-8. [东京大奖](https://www.google.com/search?q=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E8%B3%9E%E5%85%B8)  
-   <sub>東京大賞典</sub>  
+8. [東京大賞典](https://www.google.com/search?q=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E8%B3%9E%E5%85%B8)  
    <sub>200+ 次搜索 · 横浜流星さんが東京大賞典の新CMに出演！ 中島美嘉さんの新曲で年末の大一番を彩る（スポーティングニュース日本版）</sub>
-9. [安青锦新大](https://www.google.com/search?q=%E5%AE%89%E9%9D%92%E9%8C%A6%E6%96%B0%E5%A4%A7)  
-   <sub>安青錦新大</sub>  
+9. [安青錦新大](https://www.google.com/search?q=%E5%AE%89%E9%9D%92%E9%8C%A6%E6%96%B0%E5%A4%A7)  
    <sub>1000+ 次搜索 · 「豊昇龍」の9勝を“評価する声”に疑問、「大の里」には落ち着きがあった…横綱中心のV争いは理想だが来年も混戦必至【音羽山親方の九州場所総括】（デイリー新潮）</sub>
-10. [2027 年春季高中排球](https://www.google.com/search?q=%E6%98%A5%E9%AB%98%E6%A0%A1%E3%83%90%E3%83%AC%E3%83%BC%202027)  
-   <sub>春高校バレー 2027</sub>  
+10. [春高校バレー 2027](https://www.google.com/search?q=%E6%98%A5%E9%AB%98%E6%A0%A1%E3%83%90%E3%83%AC%E3%83%BC%202027)  
    <sub>500+ 次搜索 · 速報＞春高バレー 福島県代表の相馬、郡山女大付の対戦相手決まる（福島民報）</sub>
 
 ## 💻 科技
@@ -260,10 +250,10 @@
 
 ### GitHub Trending
 
-1. [elementalsoouls/Claude-BugHunter：用于错误搜寻和外部红队工作的 Claude Code 技能包 - 85 项技能、16 个斜线命令、涵盖 24 个核心漏洞类别的 681 个披露报告模式，以及企业身份 + 基础设施攻击矩阵。](https://github.com/elementalsouls/Claude-BugHunter)  
+1. [elementalsouls/Claude-BugHunter：用于错误搜寻和外部红队工作的 Claude Code 技能包 - 85 项技能、16 个斜线命令、涵盖 24 个核心漏洞类别的 681 个披露报告模式，以及企业身份 + 基础设施攻击矩阵。](https://github.com/elementalsouls/Claude-BugHunter)  
    <sub>elementalsouls/Claude-BugHunter：A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.</sub>  
    <sub>今日 +1,367 ⭐ · Python</sub>
-2. [obra/superpowers：一种有效的代理技能框架和软件开发方法。](https://github.com/obra/superpowers)  
+2. [obra/superpowers：有效的代理技能框架和软件开发方法。](https://github.com/obra/superpowers)  
    <sub>obra/superpowers：An agentic skills framework & software development methodology that works.</sub>  
    <sub>今日 +819 ⭐ · Shell</sub>
 3. [HKUDS/CLI-Anything：“CLI-Anything：使所有软件代理原生” -- CLI-Hub：https://clianything.cc/](https://github.com/HKUDS/CLI-Anything)  
@@ -271,7 +261,7 @@
    <sub>今日 +561 ⭐ · Python</sub>
 4. [jingyaogong/minimind：🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.](https://github.com/jingyaogong/minimind)  
    <sub>今日 +395 ⭐ · Python</sub>
-5. [Cursor/plugins：光标插件规范和官方插件](https://github.com/cursor/plugins)  
+5. [cursor/plugins：光标插件规范和官方插件](https://github.com/cursor/plugins)  
    <sub>cursor/plugins：Cursor plugin specification and official plugins</sub>  
    <sub>今日 +215 ⭐ · TypeScript</sub>
 6. [firecrawl/firecrawl：知识基础设施，让您的代理更聪明。通过一个 API 搜索、抓取和访问 550 多个数据提供商。](https://github.com/firecrawl/firecrawl)  
@@ -353,7 +343,7 @@
    <sub>Samsung is testing a feature that changes the angle of photos you’ve already taken</sub>
 7. [现在购买 Nimble 的可拆分 10,000mAh 移动电源可节省 20 美元](https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale)  
    <sub>You can save $20 on Nimble’s splittable 10,000mAh power bank right now</sub>
-8. [你可以用以前旗舰手机的价格买到一台 Pixel 11 Pro](https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale)  
+8. [你可以花过去旗舰手机的价格买到一台 Pixel 11 Pro](https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale)  
    <sub>You can get a Pixel 11 Pro for what flagship phones used to cost</sub>
 9. [以下是其他 Verge 读者在黑色星期五期间购买的商品](https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday)  
    <sub>Here’s what other Verge readers bought during Black Friday</sub>
@@ -439,24 +429,24 @@
    <sub>価格.comのAI駆動による全面刷新の現在地と振り返り</sub>
 5. [乌克兰一名高中二年级学生开发出不需要GPS的AI无人机自动驾驶系统。泽连斯基总统授予荣誉奖\|技术边缘 技术边缘](https://www.techno-edge.net/article/2026/11/28/5843.html)  
    <sub>ウクライナの高校2年生、GPS不要のAIドローン自動操縦システムを開発。ゼレンスキー大統領が栄誉賞授与 \| テクノエッジ TechnoEdge</sub>
-6. [重新介绍重构——AI时代的价值考量](https://speakerdeck.com/nagise/2026-jjug-ccc-fall)  
+6. [再介绍重构——AI时代的价值考量](https://speakerdeck.com/nagise/2026-jjug-ccc-fall)  
    <sub>リファクタリング再入門 - AI時代の価値考察</sub>
-7. [如何使用 Google Antigravity 构建持久的代理系统：从指令到循环 \|谷歌云官方博客](https://cloud.google.com/blog/ja/topics/developers-practitioners/how-to-build-durable-agentic-systems-with-google-antigravity-from-instructions-to-loops)  
-   <sub>Google Antigravity で耐久性の高いエージェント システムを構築する方法: 指示からループまで \| Google Cloud 公式ブログ</sub>
-8. [一切都是补丁 / YAPC::Tokyo2026](https://speakerdeck.com/fujiwara3/yapc-tokyo2026)  
-   <sub>すべてのものはパッチである / YAPC::Tokyo2026</sub>
-9. [新的拥塞控制技术，支持进一步加速HTTP](https://speakerdeck.com/kazuho/http-no-saranaru-kousokuka-o-sasaeru-atarashii-fukusou-seigyo-gijutsu)  
+7. [新的拥塞控制技术，支持进一步加速HTTP](https://speakerdeck.com/kazuho/http-no-saranaru-kousokuka-o-sasaeru-atarashii-fukusou-seigyo-gijutsu)  
    <sub>HTTPの更なる高速化を支える新しい輻輳制御技術</sub>
+8. [如何使用 Google Antigravity 构建持久的代理系统：从指令到循环 \|谷歌云官方博客](https://cloud.google.com/blog/ja/topics/developers-practitioners/how-to-build-durable-agentic-systems-with-google-antigravity-from-instructions-to-loops)  
+   <sub>Google Antigravity で耐久性の高いエージェント システムを構築する方法: 指示からループまで \| Google Cloud 公式ブログ</sub>
+9. [一切都是补丁 / YAPC::Tokyo2026](https://speakerdeck.com/fujiwara3/yapc-tokyo2026)  
+   <sub>すべてのものはパッチである / YAPC::Tokyo2026</sub>
 10. [ChatGPT 的使用率高达 60%，但为何内部 AI 却“没有被所有人使用”？ Hirogin HD面临的企业文化障碍](https://www.itmedia.co.jp/business/articles/2611/27/news018.html)  
    <sub>ChatGPTは6割使うのに、なぜ内製AIは「みんな使わない」のか？　ひろぎんHDが直面した企業文化の壁</sub>
 11. [我们询问人工智能，“研究证明女性会导致内容过时！”这句话是否属实？](https://anond.hatelabo.jp/20261129001818)  
    <sub>「女がコンテンツを廃らせる原因が研究で証明された！！」の真偽をAIに聞いてみた</sub>
-12. [xsh,没有 API 密钥的 Twitter/X CLI,下载xsh的源码_GitHub_帮酷xsh 是 Twitter/X 的命令行界面，适用于基于 cookie 的身份验证。没有开发者帐户，没有 API 密钥，没有令人头疼的速率限制。只需使用浏览器登录即可。](https://github.com/benoitpetit/xsh)  
-   <sub>GitHub - benoitpetit/xsh: Twitter/X CLI without API keys. xsh is a command-line interface for Twitter/X that works with cookie-based authentication. No developer account, no API keys, no rate limit headaches. Just log in with your browser and go.</sub>
-13. [5年后的世界会是什么样子？追随“AI之父”的担忧\|日本放送协会新闻](https://news.web.nhk/newsweb/na/nd-20261126de81901)  
-   <sub>5年後の世界はどうなる？ 「AIの父」の懸念を追って \| NHKニュース</sub>
-14. [2026-11-11 Tamachi.sre#7 PaC 拯救了基础设施资源的生命。 / PaC 节省基础设施资源寿命](https://speakerdeck.com/masasuzu/2026-11-11-tamachi-sre-7-pac-ni-infura-risosu-no-inochi-o-sukuwaremashita-pac-saves-the-infra-resource-life)  
+12. [2026-11-11 Tamachi.sre#7 PaC 拯救了基础设施资源的生命。 / PaC 节省基础设施资源寿命](https://speakerdeck.com/masasuzu/2026-11-11-tamachi-sre-7-pac-ni-infura-risosu-no-inochi-o-sukuwaremashita-pac-saves-the-infra-resource-life)  
    <sub>2026-11-11 Tamachi.sre#7 PaCにインフラリソースの命を救われました。 / PaC saves the infra resource life</sub>
+13. [xsh,没有 API 密钥的 Twitter/X CLI,下载xsh的源码_GitHub_帮酷xsh 是 Twitter/X 的命令行界面，适用于基于 cookie 的身份验证。没有开发者帐户，没有 API 密钥，没有令人头疼的速率限制。只需使用浏览器登录即可。](https://github.com/benoitpetit/xsh)  
+   <sub>GitHub - benoitpetit/xsh: Twitter/X CLI without API keys. xsh is a command-line interface for Twitter/X that works with cookie-based authentication. No developer account, no API keys, no rate limit headaches. Just log in with your browser and go.</sub>
+14. [5年后的世界会是什么样子？追随“AI之父”的担忧\|日本放送协会新闻](https://news.web.nhk/newsweb/na/nd-20261126de81901)  
+   <sub>5年後の世界はどうなる？ 「AIの父」の懸念を追って \| NHKニュース</sub>
 15. [AWS 上的恶意软件分析：构建安全的环境 \|亚马逊网络服务](https://aws.amazon.com/jp/blogs/news/malware-analysis-on-aws-setting-up-a-secure-environment/)  
    <sub>AWS でのマルウェア解析: 安全な環境の構築 \| Amazon Web Services</sub>
 
@@ -470,7 +460,7 @@
    <sub>Microsoft Copilot Chat の「フェアユース」 公正使用の制限について</sub>
 4. [工程师容易忽视的 5 个输出 - 使用 Qiita 和生成式 AI 的实用方法 -](https://qiita.com/ayatokura/items/bb2c22e6254cd702ab2e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)  
    <sub>エンジニアが見落としがちな5つのアウトプット ～ Qiita・生成AIを活用した実践方法 ～</sub>
-5. [高中生用人工智能重建的函数式语言“Zenith”——关于添加“级别”以删除括号的故事](https://qiita.com/nezumickey/items/7fe0d1630ecff5000e6a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)  
+5. [高中生用人工智能重建的函数式语言“Zenith”——一个关于添加“级别”以消除括号的故事](https://qiita.com/nezumickey/items/7fe0d1630ecff5000e6a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)  
    <sub>高校生がAIと作り直した関数型言語「Zenith」 — 括弧を消すために「レベル」を持たせた話</sub>
 6. [［官方］ Pyxel用户作品集中添加“播放”按钮！您可以立即在浏览器中玩](https://qiita.com/kitao/items/21044c77a6abe10afd80?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)  
    <sub>【公式】Pyxelのユーザー作品集に「Play」ボタン追加！ ブラウザですぐに遊べます</sub>
@@ -488,7 +478,7 @@
    <sub>MarkItDown で Excel の設計書を Claude に渡したら、取り消し線で消した機能を「できます」と答えた話（2026年版）</sub>
 13. [［AWS］ Amazon Neptune 有一个图形会话，所以我尝试了一下，看看它有多便宜。](https://qiita.com/yakumo_09/items/6c1764ee0c216819cd47?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)  
    <sub>【AWS】Amazon Neptuneにグラフセッションが来たので、どれくらい安くなるのか試してみた</sub>
-14. [［对于 Rails 初学者］ 我研究了 Ransack 的日期范围搜索如何检索到结束日期的数据。](https://qiita.com/Iriei/items/1c08ef5a4ba0857d0e9a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)  
+14. [［针对 Rails 初学者］ 我研究了 Ransack 的日期范围搜索如何检索到结束日期的数据。](https://qiita.com/Iriei/items/1c08ef5a4ba0857d0e9a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)  
    <sub>【Rails初学者向け】Ransackの日付範囲検索で、終了日当日のデータまで取得する仕組みを調べてみた</sub>
 15. [整个图像看起来是蓝色或棕色的，这是一个非常具有描述性的图像。](https://qiita.com/rana_kualu/items/f58211eea3fa7186e59a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)  
    <sub>なんか全体的に青とか茶色っぽくてやたら説明臭い画像</sub>
