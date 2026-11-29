@@ -105,6 +105,24 @@ def s_hn():
                  f"[讨论](https://news.ycombinator.com/item?id={h['objectID']})") for h in hits[:N]]
 
 
+def s_nyt_world():
+    return rss("https://rss.nytimes.com/services/xml/rss/nyt/World.xml")
+
+
+def s_techcrunch():
+    return rss("https://techcrunch.com/feed/")
+
+
+def s_verge():
+    return rss("https://www.theverge.com/rss/index.xml")
+
+
+def s_lobsters():
+    d = fetch_json("https://lobste.rs/hottest.json")
+    return [item(p.get("title"), p.get("url") or p.get("comments_url"), f"{p.get('score', 0)} 分",
+                 f"{p.get('comment_count', 0)} 评论 · [讨论]({p.get('comments_url')})") for p in d[:N]]
+
+
 def s_github_trending():
     page = fetch("https://github.com/trending?since=daily")
     out = []
