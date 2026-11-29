@@ -54,20 +54,39 @@ def fmt_num(n):
 
 # ---------------- 各来源 ----------------
 def rss(url, limit=N):
-    root = ET.fromstring(fetch(url, raw=True))
+    """解析 RSS / Atom；XML 不规范时退回正则。"""
+    raw = fetch(url, raw=True)
     out = []
-    for it in root.iter("item"):
-        t = it.findtext("title") or ""
-        link = it.findtext("link") or ""
-        src = it.findtext("source") or ""
-        out.append(item(t, link, extra=src))
-        if len(out) >= limit:
-            break
+    try:
+        root = ET.fromstring(raw)
+        for it in root.iter():
+            tag = it.tag.split("}")[-1]
+            if tag not in ("item", "entry"):
+                continue
+            t = link = src = ""
+            for ch in it:
+                ct = ch.tag.split("}")[-1]
+                if ct == "title":
+                    t = "".join(ch.itertext())
+                elif ct == "link":
+                    link = ch.get("href") or (ch.text or "")
+                elif ct == "source":
+                    src = ch.text or ""
+            out.append(item(html.unescape(t), link.strip(), extra=src))
+            if len(out) >= limit:
+                break
+    except ET.ParseError:
+        text = raw.decode("utf-8", "replace")
+        for blk in re.findall(r"<item>(.*?)</item>", text, re.S)[:limit]:
+            t = re.search(r"<title>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</title>", blk, re.S)
+            link = re.search(r"<link>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</link>", blk, re.S)
+            if t and link:
+                out.append(item(html.unescape(t.group(1)), link.group(1).strip()))
     return out
 
 
 def s_google_news():
-    items = rss("https://news.google.com/rss?hl=zh-CN&gl=CN&ceid=CN:zh-Hans")
+    items = rss("https://news.google.com/rss/headlines/section/topic/WORLD?hl=zh-CN&gl=CN&ceid=CN:zh-Hans")
     for i in items:  # 标题形如 "xxx - 来源"
         if i["extra"] and i["title"].endswith(" - " + i["extra"]):
             i["title"] = i["title"][: -len(i["extra"]) - 3]
@@ -84,24 +103,6 @@ def s_hn():
     return [item(h.get("title"), h.get("url") or f"https://news.ycombinator.com/item?id={h['objectID']}",
                  f"{h.get('points') or 0} 分", f"{h.get('num_comments') or 0} 评论 · "
                  f"[讨论](https://news.ycombinator.com/item?id={h['objectID']})") for h in hits[:N]]
-
-
-def _reddit(sub):
-    d = fetch_json(f"https://www.reddit.com/r/{sub}/top.json?t=day&limit={N}&raw_json=1")
-    out = []
-    for c in d.get("data", {}).get("children", []):
-        p = c["data"]
-        out.append(item(p.get("title"), "https://www.reddit.com" + p.get("permalink", ""),
-                        f"{fmt_num(p.get('ups'))} 赞", f"r/{p.get('subreddit')} · {p.get('num_comments', 0)} 评论"))
-    return out
-
-
-def s_reddit_world():
-    return _reddit("worldnews")
-
-
-def s_reddit_tech():
-    return _reddit("technology")
 
 
 def s_github_trending():
@@ -180,12 +181,14 @@ def s_36kr():
 
 # (key, 名称, 分组, 函数, 是否英文需翻译)
 SOURCES = [
-    ("google_news", "Google 新闻 · 要闻", "🌍 世界大事", s_google_news, False),
-    ("bbc", "BBC World", "🌍 世界大事", s_bbc_world, True),
-    ("reddit_world", "Reddit r/worldnews", "🌍 世界大事", s_reddit_world, True),
+    ("bbc", "BBC 国际新闻", "🌍 世界大事", s_bbc_world, True),
+    ("nyt", "纽约时报 · 国际", "🌍 世界大事", s_nyt_world, True),
+    ("google_news", "Google 新闻 · 国际", "🌍 世界大事", s_google_news, False),
     ("hn", "Hacker News", "💻 科技", s_hn, True),
     ("github", "GitHub Trending", "💻 科技", s_github_trending, True),
-    ("reddit_tech", "Reddit r/technology", "💻 科技", s_reddit_tech, True),
+    ("techcrunch", "TechCrunch", "💻 科技", s_techcrunch, True),
+    ("verge", "The Verge", "💻 科技", s_verge, True),
+    ("lobsters", "Lobsters", "💻 科技", s_lobsters, True),
     ("ithome", "IT之家", "💻 科技", s_ithome, False),
     ("36kr", "36氪", "💻 科技", s_36kr, False),
     ("v2ex", "V2EX 最热", "💻 科技", s_v2ex, False),
@@ -204,15 +207,18 @@ def translate(text):
     return "".join(seg[0] for seg in d[0] if seg and seg[0]).strip()
 
 
+TRANS_ERR = []
+
+
 def add_translations(items):
     def one(i):
         try:
             zh = translate(i["title"][:400])
             if zh and zh != i["title"]:
                 i["zh"] = zh
-        except Exception:
-            pass
-    with cf.ThreadPoolExecutor(8) as ex:
+        except Exception as e:
+            TRANS_ERR.append(repr(e))
+    with cf.ThreadPoolExecutor(3) as ex:
         list(ex.map(one, items))
 
 
@@ -335,6 +341,8 @@ def main():
     data = {"date": date, "updated": now.strftime("%Y-%m-%d %H:%M"), "sources": results}
     ok = sum(1 for r in results if r["items"])
     print(f"成功 {ok}/{len(results)} 个来源")
+    if TRANS_ERR:
+        print(f"[warn] 翻译失败 {len(TRANS_ERR)} 次，例如: {TRANS_ERR[0]}", file=sys.stderr)
     if ok == 0:
         sys.exit("全部来源失败，不更新文件")
 
