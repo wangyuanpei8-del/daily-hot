@@ -1,6 +1,6 @@
 # 🌐 每日全球热点 · 2026-11-29
 
-> 每天自动抓取世界新闻、科技社区和中文热榜，最后更新：**2026-11-29 15:48（北京时间）**。
+> 每天自动抓取世界新闻、科技社区和中文热榜，最后更新：**2026-11-29 15:49（北京时间）**。
 > 🖥️ 网页版更好看：见仓库右侧 About 里的链接。
 
 **目录：** [BBC 国际新闻](#bbc-国际新闻) · [纽约时报 · 国际](#纽约时报--国际) · [Google 新闻 · 国际](#google-新闻--国际) · [Hacker News](#hacker-news) · [GitHub Trending](#github-trending) · [TechCrunch](#techcrunch) · [The Verge](#the-verge) · [Lobsters](#lobsters) · [IT之家](#it之家) · [V2EX 最热](#v2ex-最热) · [微博热搜](#微博热搜) · [知乎热榜](#知乎热榜) · [百度热搜](#百度热搜) · [B站热门](#b站热门)
@@ -233,9 +233,9 @@
 2. [买了 gemini pro 年会员，我后悔了。](https://www.v2ex.com/t/1260623)  
    <sub>31 回复 · 程序员</sub>
 3. [我感觉免费的 Gemini 蛮好用的么，为什么大家还要买收费版](https://www.v2ex.com/t/1260659)  
-   <sub>29 回复 · Google</sub>
+   <sub>30 回复 · Google</sub>
 4. [Claude 现在封号封到杀红眼，但说实话真不怪它......](https://www.v2ex.com/t/1260684)  
-   <sub>21 回复 · Claude</sub>
+   <sub>22 回复 · Claude</sub>
 5. [Claude 付完款就弹 kyc～](https://www.v2ex.com/t/1260687)  
    <sub>18 回复 · Claude</sub>
 6. [最近的 Codex 是不是越来越容易失焦：没规划、丢上下文，越改越偏？](https://www.v2ex.com/t/1260636)  
@@ -252,134 +252,134 @@
 ### 微博热搜
 
 1. [国考多岗位无人报名](https://s.weibo.com/weibo?q=%23%E5%9B%BD%E8%80%83%E5%A4%9A%E5%B2%97%E4%BD%8D%E6%97%A0%E4%BA%BA%E6%8A%A5%E5%90%8D%23)  
-   <sub>129.4万 · 热</sub>
+   <sub>127.1万 · 热</sub>
 2. [厄尔尼诺](https://s.weibo.com/weibo?q=%23%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA%23)  
-   <sub>85.5万 · 新</sub>
+   <sub>87.2万 · 新</sub>
 3. [我国成功发射一箭四星](https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E6%88%90%E5%8A%9F%E5%8F%91%E5%B0%84%E4%B8%80%E7%AE%AD%E5%9B%9B%E6%98%9F%23)  
-   <sub>72.0万 · 新</sub>
-4. [老板让我和分酒器滚出去](https://s.weibo.com/weibo?q=%23%E8%80%81%E6%9D%BF%E8%AE%A9%E6%88%91%E5%92%8C%E5%88%86%E9%85%92%E5%99%A8%E6%BB%9A%E5%87%BA%E5%8E%BB%23)  
-   <sub>54.9万</sub>
-5. [张晚意邀请马思纯上后会友期](https://s.weibo.com/weibo?q=%23%E5%BC%A0%E6%99%9A%E6%84%8F%E9%82%80%E8%AF%B7%E9%A9%AC%E6%80%9D%E7%BA%AF%E4%B8%8A%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%23)  
-   <sub>53.6万 · 新</sub>
-6. [许飞厉娜变现路径](https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E5%8F%98%E7%8E%B0%E8%B7%AF%E5%BE%84%23)  
-   <sub>27.7万 · 新</sub>
-7. [暖冬](https://s.weibo.com/weibo?q=%23%E6%9A%96%E5%86%AC%23)  
-   <sub>21.0万 · 新</sub>
-8. [两京十五日太子回宫](https://s.weibo.com/weibo?q=%23%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E5%A4%AA%E5%AD%90%E5%9B%9E%E5%AE%AB%23)  
-   <sub>20.8万 · 新</sub>
-9. [先出发再说综艺](https://s.weibo.com/weibo?q=%23%E5%85%88%E5%87%BA%E5%8F%91%E5%86%8D%E8%AF%B4%E7%BB%BC%E8%89%BA%23)  
-   <sub>20.1万 · 新</sub>
-10. [曝iG给了ELK顶薪](https://s.weibo.com/weibo?q=%23%E6%9B%9DiG%E7%BB%99%E4%BA%86ELK%E9%A1%B6%E8%96%AA%23)  
-   <sub>20.1万</sub>
+   <sub>67.6万 · 新</sub>
+4. [张晚意邀请马思纯上后会友期](https://s.weibo.com/weibo?q=%23%E5%BC%A0%E6%99%9A%E6%84%8F%E9%82%80%E8%AF%B7%E9%A9%AC%E6%80%9D%E7%BA%AF%E4%B8%8A%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%23)  
+   <sub>55.5万 · 新</sub>
+5. [老板让我和分酒器滚出去](https://s.weibo.com/weibo?q=%23%E8%80%81%E6%9D%BF%E8%AE%A9%E6%88%91%E5%92%8C%E5%88%86%E9%85%92%E5%99%A8%E6%BB%9A%E5%87%BA%E5%8E%BB%23)  
+   <sub>54.1万</sub>
+6. [曝许飞厉娜没和好](https://s.weibo.com/weibo?q=%23%E6%9B%9D%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E6%B2%A1%E5%92%8C%E5%A5%BD%23)  
+   <sub>41.0万 · 新</sub>
+7. [先出发再说综艺](https://s.weibo.com/weibo?q=%23%E5%85%88%E5%87%BA%E5%8F%91%E5%86%8D%E8%AF%B4%E7%BB%BC%E8%89%BA%23)  
+   <sub>22.3万 · 新</sub>
+8. [暖冬](https://s.weibo.com/weibo?q=%23%E6%9A%96%E5%86%AC%23)  
+   <sub>22.0万 · 新</sub>
+9. [两京十五日太子回宫](https://s.weibo.com/weibo?q=%23%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E5%A4%AA%E5%AD%90%E5%9B%9E%E5%AE%AB%23)  
+   <sub>21.6万</sub>
+10. [女主播直播iPhoneDuo内屏漏液迅速扩大](https://s.weibo.com/weibo?q=%23%E5%A5%B3%E4%B8%BB%E6%92%AD%E7%9B%B4%E6%92%ADiPhoneDuo%E5%86%85%E5%B1%8F%E6%BC%8F%E6%B6%B2%E8%BF%85%E9%80%9F%E6%89%A9%E5%A4%A7%23)  
+   <sub>18.4万 · 新</sub>
 11. [女生捡十四万戒指归还后酬谢纠纷](https://s.weibo.com/weibo?q=%23%E5%A5%B3%E7%94%9F%E6%8D%A1%E5%8D%81%E5%9B%9B%E4%B8%87%E6%88%92%E6%8C%87%E5%BD%92%E8%BF%98%E5%90%8E%E9%85%AC%E8%B0%A2%E7%BA%A0%E7%BA%B7%23)  
-   <sub>20.0万 · 热</sub>
-12. [TEC 白小纯](https://s.weibo.com/weibo?q=%23TEC%20%E7%99%BD%E5%B0%8F%E7%BA%AF%23)  
-   <sub>20.0万 · 新</sub>
-13. [麒麟认领白小纯](https://s.weibo.com/weibo?q=%23%E9%BA%92%E9%BA%9F%E8%AE%A4%E9%A2%86%E7%99%BD%E5%B0%8F%E7%BA%AF%23)  
-   <sub>19.9万 · 新</sub>
+   <sub>18.3万 · 热</sub>
+12. [许飞厉娜变现路径](https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E5%8F%98%E7%8E%B0%E8%B7%AF%E5%BE%84%23)  
+   <sub>17.9万 · 新</sub>
+13. [TEC 白小纯](https://s.weibo.com/weibo?q=%23TEC%20%E7%99%BD%E5%B0%8F%E7%BA%AF%23)  
+   <sub>17.3万 · 新</sub>
 14. [娜然拥有传说中可以嫁进豪门的发质](https://s.weibo.com/weibo?q=%23%E5%A8%9C%E7%84%B6%E6%8B%A5%E6%9C%89%E4%BC%A0%E8%AF%B4%E4%B8%AD%E5%8F%AF%E4%BB%A5%E5%AB%81%E8%BF%9B%E8%B1%AA%E9%97%A8%E7%9A%84%E5%8F%91%E8%B4%A8%23)  
-   <sub>19.9万 · 热</sub>
+   <sub>17.0万 · 热</sub>
 15. [木薯 中毒](https://s.weibo.com/weibo?q=%23%E6%9C%A8%E8%96%AF%20%E4%B8%AD%E6%AF%92%23)  
-   <sub>19.8万 · 热</sub>
+   <sub>16.8万 · 热</sub>
 
 ### 知乎热榜
 
 1. [如何评价湖南初二少年刺伤霸凌者被羁押336天，最终获无罪并获国家赔偿、检察院进村贴公告恢复名誉？](https://www.zhihu.com/question/2109260610127009780)  
    <sub>2340 万热度</sub>
 2. [成都 34 米人行横道绿灯仅 12 秒，4 级残疾男子加速通过被撞亡，法院判双方同责依据是什么？](https://www.zhihu.com/question/2108257345096659165)  
-   <sub>809 万热度</sub>
+   <sub>810 万热度</sub>
 3. [肯德基为什么总想下架吮指原味鸡？](https://www.zhihu.com/question/40153529)  
-   <sub>637 万热度</sub>
+   <sub>638 万热度</sub>
 4. [广电要求电视不得插开机广告，小米海信海尔等电视仍有开机广告，小米回应可协助关闭，为何新规难以严格落实？](https://www.zhihu.com/question/2110093786025911195)  
    <sub>471 万热度</sub>
 5. [江苏人民医院一台人形仿真机器人被指吓人，网友称引发「恐怖谷效应」，你怎么看？机器人有必要这么仿真吗？](https://www.zhihu.com/question/2109645395240431801)  
    <sub>306 万热度</sub>
 6. [网约车司机跨37公里送还乘客遗落手机索要100元，收费行为符合法律规定吗？归还遗失物的费用该如何界定？](https://www.zhihu.com/question/2110161846539907822)  
-   <sub>294 万热度</sub>
+   <sub>296 万热度</sub>
 7. [如果没有牛顿，人类真的得等到2687年甚至是11687年才会发现万有引力吗？](https://www.zhihu.com/question/2109932790330418019)  
-   <sub>254 万热度</sub>
+   <sub>255 万热度</sub>
 8. [如何看待长城汽车魏建军称销量排名下滑原因是内卷、资本裹挟、财务造假，排第九内心坦然，他们都睡不着觉？](https://www.zhihu.com/question/2110111503013646948)  
-   <sub>248 万热度</sub>
+   <sub>249 万热度</sub>
 9. [为什么中国人没有使用牙线的习惯？](https://www.zhihu.com/question/23932999)  
-   <sub>237 万热度</sub>
+   <sub>238 万热度</sub>
 10. [如何评价 2027 年度国考行测的题型和难度？你考得怎么样？](https://www.zhihu.com/question/2110286641252103961)  
    <sub>232 万热度</sub>
 11. [Kimi 高级研发工程师唐飞虎宣称将离职，如何看待他的个人选择？](https://www.zhihu.com/question/2110068220581212652)  
-   <sub>229 万热度</sub>
+   <sub>230 万热度</sub>
 12. [韦东奕因攻克百年难题，荣获2025年度北京市杰出青年中关村奖，其相关数学研究成果含金量有多高？](https://www.zhihu.com/question/2107896674739810680)  
-   <sub>227 万热度</sub>
+   <sub>228 万热度</sub>
 13. [50 多人摘走果农数百斤蜜桔仅留 10 元，武汉警方已提级介入调查，这种行为要承担哪些责任？](https://www.zhihu.com/question/2109434725152707392)  
-   <sub>226 万热度</sub>
+   <sub>227 万热度</sub>
 14. [胡兵称50岁后身高从 1 米 89 长到 1 米 92，为啥到了 50 岁还能长高？其他人也能做到吗？](https://www.zhihu.com/question/2109975774170014529)  
-   <sub>216 万热度</sub>
+   <sub>217 万热度</sub>
 15. [「歼-35A」真机降落珠海进驻航展现场，亲眼见到「歼-35A」是一种怎样的感受？](https://www.zhihu.com/question/2109971136511473499)  
    <sub>215 万热度</sub>
 
 ### 百度热搜
 
 1. [匠心护非遗 文脉续新篇](https://www.baidu.com/s?wd=%E5%8C%A0%E5%BF%83%E6%8A%A4%E9%9D%9E%E9%81%97+%E6%96%87%E8%84%89%E7%BB%AD%E6%96%B0%E7%AF%87&sa=fyb_news&rsv_dl=fyb_news)  
-   <sub>790.4万 · 党的十八大以来，我国坚持“保护为主、抢救第一、合理利用、传承发展”的工作方针，推动非遗保护工作在中华大地蓬勃开展，开启了</sub>
+   <sub>790.5万 · 党的十八大以来，我国坚持“保护为主、抢救第一、合理利用、传承发展”的工作方针，推动非遗保护工作在中华大地蓬勃开展，开启了</sub>
 2. [摊主突然离世后 收款提示音响了一夜](https://www.baidu.com/s?wd=%E6%91%8A%E4%B8%BB%E7%AA%81%E7%84%B6%E7%A6%BB%E4%B8%96%E5%90%8E+%E6%94%B6%E6%AC%BE%E6%8F%90%E7%A4%BA%E9%9F%B3%E5%93%8D%E4%BA%86%E4%B8%80%E5%A4%9C&sa=fyb_news&rsv_dl=fyb_news)  
-   <sub>780.8万 · 近日，湖北一摊主李师傅因意外突然离世。摊主微信群里迅速发起了一场不记名的接力捐款，收款提示音响了一夜。此前，李师傅妻子患</sub>
+   <sub>780.9万 · 近日，湖北一摊主李师傅因意外突然离世。摊主微信群里迅速发起了一场不记名的接力捐款，收款提示音响了一夜。此前，李师傅妻子患</sub>
 3. [国考多岗位无人报名](https://www.baidu.com/s?wd=%E5%9B%BD%E8%80%83%E5%A4%9A%E5%B2%97%E4%BD%8D%E6%97%A0%E4%BA%BA%E6%8A%A5%E5%90%8D&sa=fyb_news&rsv_dl=fyb_news)  
-   <sub>771.4万 · 11月29日，国考正式开考。345万人通过资格审查，整体竞争比约97:1。其中最热岗位竞争超6000:1，报名最多的10</sub>
+   <sub>771.2万 · 11月29日，国考正式开考。345万人通过资格审查，整体竞争比约97:1。其中最热岗位竞争超6000:1，报名最多的10</sub>
 4. [神舟飞船这些年都有哪些变化](https://www.baidu.com/s?wd=%E7%A5%9E%E8%88%9F%E9%A3%9E%E8%88%B9%E8%BF%99%E4%BA%9B%E5%B9%B4%E9%83%BD%E6%9C%89%E5%93%AA%E4%BA%9B%E5%8F%98%E5%8C%96&sa=fyb_news&rsv_dl=fyb_news)  
-   <sub>761.7万 · 从1999年神舟一号首次飞行，到今天中外航天员共同乘坐神舟飞船奔赴中国空间站，二十多年来，神舟飞船的外观看起来变化不大，</sub>
+   <sub>761.8万 · 从1999年神舟一号首次飞行，到今天中外航天员共同乘坐神舟飞船奔赴中国空间站，二十多年来，神舟飞船的外观看起来变化不大，</sub>
 5. [A股重要调整 明起实施](https://www.baidu.com/s?wd=A%E8%82%A1%E9%87%8D%E8%A6%81%E8%B0%83%E6%95%B4+%E6%98%8E%E8%B5%B7%E5%AE%9E%E6%96%BD&sa=fyb_news&rsv_dl=fyb_news)  
    <sub>752.4万 · 日前，为加强融资融券逆周期调节，促进融资融券业务健康平稳发展，经中国证监会批准，沪深北交易所发布通知，将融资保证金比例下</sub>
 6. [烂牙根没拔竟拖成口腔癌](https://www.baidu.com/s?wd=%E7%83%82%E7%89%99%E6%A0%B9%E6%B2%A1%E6%8B%94%E7%AB%9F%E6%8B%96%E6%88%90%E5%8F%A3%E8%85%94%E7%99%8C&sa=fyb_news&rsv_dl=fyb_news)  
-   <sub>742.7万 · 近日，话题“烂牙根没拔竟拖成口腔癌”，引发广泛讨论。此前有网友发帖称，一男子因烂牙根长期未拔且爱侧躺压迫，导致同一位置反</sub>
+   <sub>742.5万 · 近日，话题“烂牙根没拔竟拖成口腔癌”，引发广泛讨论。此前有网友发帖称，一男子因烂牙根长期未拔且爱侧躺压迫，导致同一位置反</sub>
 7. [朋友结婚男子欲随礼2万 民警：绝交吧](https://www.baidu.com/s?wd=%E6%9C%8B%E5%8F%8B%E7%BB%93%E5%A9%9A%E7%94%B7%E5%AD%90%E6%AC%B2%E9%9A%8F%E7%A4%BC2%E4%B8%87+%E6%B0%91%E8%AD%A6%EF%BC%9A%E7%BB%9D%E4%BA%A4%E5%90%A7&sa=fyb_news&rsv_dl=fyb_news)  
-   <sub>732.8万 · 近日，一男子取现2万谎称朋友结婚随礼，实为遭交友软件诈骗，客服以“修复数据”为由让其送现金。反诈警员及时赶到劝阻，保住2</sub>
+   <sub>732.9万 · 近日，一男子取现2万谎称朋友结婚随礼，实为遭交友软件诈骗，客服以“修复数据”为由让其送现金。反诈警员及时赶到劝阻，保住2</sub>
 8. [年夜饭预订新花样：吃完直接住下](https://www.baidu.com/s?wd=%E5%B9%B4%E5%A4%9C%E9%A5%AD%E9%A2%84%E8%AE%A2%E6%96%B0%E8%8A%B1%E6%A0%B7%EF%BC%9A%E5%90%83%E5%AE%8C%E7%9B%B4%E6%8E%A5%E4%BD%8F%E4%B8%8B&sa=fyb_news&rsv_dl=fyb_news)  
-   <sub>723.4万 · 今年，浙江省多家度假酒店推出“住宿+年夜饭”组合套餐，预订火爆。杭州、湖州、绍兴等地酒店将年夜饭与客房、文旅活动打包，满</sub>
+   <sub>723.7万 · 今年，浙江省多家度假酒店推出“住宿+年夜饭”组合套餐，预订火爆。杭州、湖州、绍兴等地酒店将年夜饭与客房、文旅活动打包，满</sub>
 9. [运动会100米跨栏以为跨完栏就结束了](https://www.baidu.com/s?wd=%E8%BF%90%E5%8A%A8%E4%BC%9A100%E7%B1%B3%E8%B7%A8%E6%A0%8F%E4%BB%A5%E4%B8%BA%E8%B7%A8%E5%AE%8C%E6%A0%8F%E5%B0%B1%E7%BB%93%E6%9D%9F%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news)  
-   <sub>713.7万 · 近日，重庆一名女生在运动会上参加100米跨栏比赛，该女生以为跨完栏就结束了，没有跑到终点，最终被其他选手超过。网友：演绎</sub>
+   <sub>713.9万 · 近日，重庆一名女生在运动会上参加100米跨栏比赛，该女生以为跨完栏就结束了，没有跑到终点，最终被其他选手超过。网友：演绎</sub>
 10. [399元怎么成了打工人买羽绒服的上限](https://www.baidu.com/s?wd=399%E5%85%83%E6%80%8E%E4%B9%88%E6%88%90%E4%BA%86%E6%89%93%E5%B7%A5%E4%BA%BA%E4%B9%B0%E7%BE%BD%E7%BB%92%E6%9C%8D%E7%9A%84%E4%B8%8A%E9%99%90&sa=fyb_news&rsv_dl=fyb_news)  
-   <sub>704.3万 · 近日，399元成打工人买羽绒服的心理价位，正因大家对羽绒服的期待在变得简单。它不必替人撑起多少体面，只要足够暖和，足够轻</sub>
+   <sub>704.6万 · 近日，399元成打工人买羽绒服的心理价位，正因大家对羽绒服的期待在变得简单。它不必替人撑起多少体面，只要足够暖和，足够轻</sub>
 11. [《父母爱情》江德福父子三人重聚](https://www.baidu.com/s?wd=%E3%80%8A%E7%88%B6%E6%AF%8D%E7%88%B1%E6%83%85%E3%80%8B%E6%B1%9F%E5%BE%B7%E7%A6%8F%E7%88%B6%E5%AD%90%E4%B8%89%E4%BA%BA%E9%87%8D%E8%81%9A&sa=fyb_news&rsv_dl=fyb_news)  
-   <sub>695.3万 · 11月28日，《父母爱情》中江德福父子三人的扮演者在戏外重聚，演员郭涛带着剧中两个“儿子”逛吃游玩。时隔10余年，三人补</sub>
+   <sub>694.7万 · 11月28日，《父母爱情》中江德福父子三人的扮演者在戏外重聚，演员郭涛带着剧中两个“儿子”逛吃游玩。时隔10余年，三人补</sub>
 12. [“20万办篮球二级运动员证”系骗局](https://www.baidu.com/s?wd=%E2%80%9C20%E4%B8%87%E5%8A%9E%E7%AF%AE%E7%90%83%E4%BA%8C%E7%BA%A7%E8%BF%90%E5%8A%A8%E5%91%98%E8%AF%81%E2%80%9D%E7%B3%BB%E9%AA%97%E5%B1%80&sa=fyb_news&rsv_dl=fyb_news)  
-   <sub>684.9万 · 11月28日，河南省球类运动中心发布声明称，网传“20万元代办河南篮球省锦标赛二级运动员证书、预定参赛名额”等均为虚假骗</sub>
+   <sub>684.8万 · 11月28日，河南省球类运动中心发布声明称，网传“20万元代办河南篮球省锦标赛二级运动员证书、预定参赛名额”等均为虚假骗</sub>
 13. [张凯丽删除92岁母亲肾摘除手术视频](https://www.baidu.com/s?wd=%E5%BC%A0%E5%87%AF%E4%B8%BD%E5%88%A0%E9%99%A492%E5%B2%81%E6%AF%8D%E4%BA%B2%E8%82%BE%E6%91%98%E9%99%A4%E6%89%8B%E6%9C%AF%E8%A7%86%E9%A2%91&sa=fyb_news&rsv_dl=fyb_news)  
-   <sub>676.2万 · 近日，张凯丽方面回应称已删除其92岁母亲肾摘除手术视频。此前张凯丽发布该视频初衷为感谢医疗团队，从未提及老人接受肾移植。</sub>
+   <sub>675.5万 · 近日，张凯丽方面回应称已删除其92岁母亲肾摘除手术视频。此前张凯丽发布该视频初衷为感谢医疗团队，从未提及老人接受肾移植。</sub>
 14. [何洁曾不止一次公开吐槽李宇春](https://www.baidu.com/s?wd=%E4%BD%95%E6%B4%81%E6%9B%BE%E4%B8%8D%E6%AD%A2%E4%B8%80%E6%AC%A1%E5%85%AC%E5%BC%80%E5%90%90%E6%A7%BD%E6%9D%8E%E5%AE%87%E6%98%A5&sa=fyb_news&rsv_dl=fyb_news)  
-   <sub>666.6万 · 何洁此前在节目以及采访中曾不止一次公开吐槽李宇春，何洁和李宇春闹掰是因为何洁的婚礼，邀请李宇春没有回复。此外，她还在节目</sub>
+   <sub>666.3万 · 何洁此前在节目以及采访中曾不止一次公开吐槽李宇春，何洁和李宇春闹掰是因为何洁的婚礼，邀请李宇春没有回复。此外，她还在节目</sub>
 15. [印小天方辟谣和柳岩结婚传闻](https://www.baidu.com/s?wd=%E5%8D%B0%E5%B0%8F%E5%A4%A9%E6%96%B9%E8%BE%9F%E8%B0%A3%E5%92%8C%E6%9F%B3%E5%B2%A9%E7%BB%93%E5%A9%9A%E4%BC%A0%E9%97%BB&sa=fyb_news&rsv_dl=fyb_news)  
-   <sub>657.1万 · 11月29日，印小天工作室发文辟谣和柳岩结婚：这也太扯了。</sub>
+   <sub>656.0万 · 11月29日，印小天工作室发文辟谣和柳岩结婚：这也太扯了。</sub>
 
 ### B站热门
 
 1. [陈丹青对谈刘擎：荒于抵达，精于热爱｜【bilibili课堂7周年特辑-夜航船】](https://www.bilibili.com/video/BV1BR1uzxE2C)  
-   <sub>64.7万 播放 · 陈丹青离题而谈</sub>
+   <sub>65.5万 播放 · 陈丹青离题而谈</sub>
 2. [我不仅用了屏障，还修改了Minecraft](https://www.bilibili.com/video/BV1wM1uzZEKe)  
-   <sub>82.0万 播放 · 晓晨Momore</sub>
+   <sub>82.6万 播放 · 晓晨Momore</sub>
 3. [「2027明日方舟：终末地终末回响专场演出-镌宇留声」主题曲制作幕后专访：汉斯·季默｜“星空”与“工业”](https://www.bilibili.com/video/BV1Rs13z9ECY)  
-   <sub>59.7万 播放 · 明日方舟终末地</sub>
+   <sub>60.7万 播放 · 明日方舟终末地</sub>
 4. [【独家】牧神记 第111集 神船](https://www.bilibili.com/video/BV1Zh1KzLEj4)  
-   <sub>69.9万 播放 · 哔哩哔哩国创</sub>
+   <sub>70.0万 播放 · 哔哩哔哩国创</sub>
 5. [“有些缘分命中注定”](https://www.bilibili.com/video/BV1KW1HzKENK)  
-   <sub>295.6万 播放 · 我爱吃派大星</sub>
+   <sub>295.9万 播放 · 我爱吃派大星</sub>
 6. [deepseek翻唱《One Last Kiss》感谢大肥鱼来到我的世界【AI MV大赛】](https://www.bilibili.com/video/BV1iR1TzmEis)  
-   <sub>31.2万 播放 · 星落落_oi</sub>
+   <sub>31.3万 播放 · 星落落_oi</sub>
 7. [长得帅就要被网爆么?](https://www.bilibili.com/video/BV11AyUz6E6h)  
-   <sub>358.8万 播放 · 逗比的雀巢</sub>
+   <sub>358.9万 播放 · 逗比的雀巢</sub>
 8. [狗熊岭决战](https://www.bilibili.com/video/BV18m1KzeEbi)  
    <sub>143.1万 播放 · 怎么转身又是</sub>
 9. [“江 南 负 佳 车”](https://www.bilibili.com/video/BV1xD1sz5EG3)  
    <sub>95.0万 播放 · 我是县里人</sub>
 10. [《顶蜂作案》](https://www.bilibili.com/video/BV1BE1pztEjd)  
-   <sub>140.7万 播放 · 伤心欲茄222</sub>
+   <sub>140.9万 播放 · 伤心欲茄222</sub>
 11. [饥饿站台](https://www.bilibili.com/video/BV1ev14zAEG1)  
-   <sub>93.0万 播放 · Pepper_LBJ</sub>
+   <sub>93.2万 播放 · Pepper_LBJ</sub>
 12. [当主角过于无敌时，如何制造戏剧张力？【叙事解析/罗小黑/芙莉莲】](https://www.bilibili.com/video/BV13A17zPEDP)  
-   <sub>134.4万 播放 · 萌哒里安</sub>
+   <sub>134.6万 播放 · 萌哒里安</sub>
 13. [7秒半的视频做1年？陶阿狗君的幕后有多离谱？](https://www.bilibili.com/video/BV1Ci1Az5EsP)  
-   <sub>273.2万 播放 · 影视飓风</sub>
+   <sub>273.3万 播放 · 影视飓风</sub>
 14. [我最后问一遍，这照片是你吗？](https://www.bilibili.com/video/BV1YC1KzTELU)  
    <sub>53.8万 播放 · 摸鱼佬临风</sub>
 15. [ZTALK \| 挽昼设计幕后](https://www.bilibili.com/video/BV1U5yozNEFb)  
-   <sub>30.4万 播放 · 绝区零</sub>
+   <sub>30.5万 播放 · 绝区零</sub>
 
 <sub>本次未抓到：36氪（网站临时限制，下次会自动重试）</sub>
 
