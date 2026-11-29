@@ -1,6 +1,6 @@
 # 🌐 每日全球热点 · 2026-11-29
 
-> 每天自动抓取国际新闻、日本新闻、科技社区和热搜，最后更新：**2026-11-29 16:53（日本时间）**。
+> 每天自动抓取国际新闻、日本新闻、科技社区和热搜，最后更新：**2026-11-29 17:01（日本时间）**。
 > 🖥️ 网页版更好看：见仓库右侧 About 里的链接。
 
 ## 🌍 世界大事
@@ -73,14 +73,14 @@
 
 ### Yahoo!ニュース 头条
 
-1. [出産費用の無償化 一律価格が焦点](https://news.yahoo.co.jp/pickup/6604409?source=rss)
-2. [宮城の山中に2遺体 別々に死亡か](https://news.yahoo.co.jp/pickup/6604399?source=rss)
-3. [通報後に路上の女性ひかれる 死亡](https://news.yahoo.co.jp/pickup/6604423?source=rss)
-4. [TOTO 半導体ビジネスで急成長](https://news.yahoo.co.jp/pickup/6604401?source=rss)
+1. [与野党 消費減税法案巡り攻防激化](https://news.yahoo.co.jp/pickup/6604426?source=rss)
+2. [出産費用の無償化 一律価格が焦点](https://news.yahoo.co.jp/pickup/6604409?source=rss)
+3. [宮城の山中に2遺体 別々に死亡か](https://news.yahoo.co.jp/pickup/6604399?source=rss)
+4. [通報後に路上の女性ひかれる 死亡](https://news.yahoo.co.jp/pickup/6604423?source=rss)
 5. [「ドパ親」自覚 スマホ離れられず](https://news.yahoo.co.jp/pickup/6604419?source=rss)
-6. [新庄監督 ドラ1菰田に染髪を提案](https://news.yahoo.co.jp/pickup/6604410?source=rss)
+6. [なでしこJ 痛恨のオウンゴール2発](https://news.yahoo.co.jp/pickup/6604424?source=rss)
 7. [宮武学さん死去 3校8度甲子園導く](https://news.yahoo.co.jp/pickup/6604417?source=rss)
-8. [V字回復のAKB 原動力は新エース](https://news.yahoo.co.jp/pickup/6604408?source=rss)
+8. [出口夏希 漢字間違えて照れ笑い](https://news.yahoo.co.jp/pickup/6604407?source=rss)
 
 ### はてな 热门书签
 
@@ -90,38 +90,38 @@
 4. [光が遅すぎて困るという話、星間通信でのタイムラグがわかりやすいが、半導体周りでも課題になる。 今主流のPC用CPUの周波数が5GHz、計算の間隔が0.2ナノ秒。この間に光は6cmしか進めないため、計算結果を置いておくメモリはこの空間内にないといけない。物理的に。→「そりゃそうだわ、深く考えてなかったけど」](https://posfie.com/@kalofollow/p/A3KLKTQ)
 5. [『マインクラフト』で「地球丸ごと1/1スケールで再現」するマルチサーバーが出現。推定“約2ペタバイト”の巨大忠実マップ、みんなの自宅もある - AUTOMATON](https://automaton-media.com/articles/newsjp/20261128-481441/)
 6. [価格.comのAI駆動による全面刷新の現在地と振り返り](https://speakerdeck.com/tkyowa/kakaku-com-ai-driven-system-renewal-202611?slide=41)
-7. [ウクライナの高校2年生、GPS不要のAIドローン自動操縦システムを開発。ゼレンスキー大統領が栄誉賞授与 \| テクノエッジ TechnoEdge](https://www.techno-edge.net/article/2026/11/28/5843.html)
-8. [「引くに引けない状況では…」とヤバそうな事例に見える価格.comの全面刷新、「約960万行のレガシーシステム」を作り直す難しさが伝わってくる](https://togetter.com/li/2776191)
+7. [「引くに引けない状況では…」とヤバそうな事例に見える価格.comの全面刷新、「約960万行のレガシーシステム」を作り直す難しさが伝わってくる](https://togetter.com/li/2776191)
+8. [ウクライナの高校2年生、GPS不要のAIドローン自動操縦システムを開発。ゼレンスキー大統領が栄誉賞授与 \| テクノエッジ TechnoEdge](https://www.techno-edge.net/article/2026/11/28/5843.html)
 9. [10年以上、睡眠に課金してきた私の暫定ベスト。｜ハヤカワ五味](https://note.com/hayakawagomi/n/n682bacc31330)
-10. [プレミアムライトノベルの冒頭を小説編集の経験者が添削したらどうなるか](https://anond.hatelabo.jp/20261128222311)
-11. [「風船おじさん」は「自分で紐を切って飛び立った」…ファンタジー号で米国を目指した52歳男性、生存を信じる妻が出し続けた捜索願 \| デイリー新潮](https://www.dailyshincho.jp/article/2026/11280800/)
+10. [「風船おじさん」は「自分で紐を切って飛び立った」…ファンタジー号で米国を目指した52歳男性、生存を信じる妻が出し続けた捜索願 \| デイリー新潮](https://www.dailyshincho.jp/article/2026/11280800/)
+11. [プレミアムライトノベルの冒頭を小説編集の経験者が添削したらどうなるか](https://anond.hatelabo.jp/20261128222311)
 12. [店員「紅茶はストレートですか？ミルク、レモンご希望ですか？」私「ミルクってクリープとかですか？牛乳ですか？」店員「牛乳です」私「じゃあミルクで」](https://togetter.com/li/2776322)
 13. [キノコの炊き込みごはん〜鳥羽シェフ神レシピの頂点、炊飯器に天照大神が降臨した - 食いだおれ白書](https://food-war-bible.hatenablog.jp/entry/toba-kinoko-rice)
 14. [弱者オタクの逃げ場はついに無くなった](https://anond.hatelabo.jp/20261129100138)
-15. [「乙女ゲーム」という言葉が広まったのは2001～2002年だという2chのログ｜ちゆ12歳](https://note.com/tiyu/n/nf9fff74208ab)
+15. [リファクタリング再入門 - AI時代の価値考察](https://speakerdeck.com/nagise/2026-jjug-ccc-fall)
 
 ### Google 日本热搜
 
-1. [関優太](https://www.google.com/search?q=%E9%96%A2%E5%84%AA%E5%A4%AA)  
-   <sub>200+ 次搜索</sub>
+1. [石川昂弥](https://www.google.com/search?q=%E7%9F%B3%E5%B7%9D%E6%98%82%E5%BC%A5)  
+   <sub>100+ 次搜索</sub>
 2. [persita vs persib bandung](https://www.google.com/search?q=persita%20vs%20persib%20bandung)  
    <sub>200+ 次搜索 · Prediksi Line Up Persita vs Persib Hari Ini: Igor Tolic Balik Main 4-3-3, Adam Alis dan Marc Klok Jadi Kunci Lini Tengah</sub>
-3. [東京大賞典](https://www.google.com/search?q=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E8%B3%9E%E5%85%B8)  
+3. [関優太](https://www.google.com/search?q=%E9%96%A2%E5%84%AA%E5%A4%AA)  
+   <sub>500+ 次搜索</sub>
+4. [東京大賞典](https://www.google.com/search?q=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E8%B3%9E%E5%85%B8)  
    <sub>200+ 次搜索 · 横浜流星さんが東京大賞典の新CMに出演！ 中島美嘉さんの新曲で年末の大一番を彩る（スポーティングニュース日本版）</sub>
-4. [堤聖也](https://www.google.com/search?q=%E5%A0%A4%E8%81%96%E4%B9%9F)  
-   <sub>100+ 次搜索 · 【ボクシング】トリプル世界戦 WBAバンタム級日本人対決王者増田陸VS堤聖也など／速報します</sub>
-5. [安青錦新大](https://www.google.com/search?q=%E5%AE%89%E9%9D%92%E9%8C%A6%E6%96%B0%E5%A4%A7)  
+5. [堤聖也](https://www.google.com/search?q=%E5%A0%A4%E8%81%96%E4%B9%9F)  
+   <sub>100+ 次搜索 · 増田陸vs堤聖也の見どころ｜3年越しの雪辱か、無敗の前王者の王座奪還か（スポーティングニュース日本版）</sub>
+6. [安青錦新大](https://www.google.com/search?q=%E5%AE%89%E9%9D%92%E9%8C%A6%E6%96%B0%E5%A4%A7)  
    <sub>500+ 次搜索 · 「豊昇龍」の9勝を“評価する声”に疑問、「大の里」には落ち着きがあった…横綱中心のV争いは理想だが来年も混戦必至【音羽山親方の九州場所総括】（デイリー新潮）</sub>
-6. [佐藤浩市](https://www.google.com/search?q=%E4%BD%90%E8%97%A4%E6%B5%A9%E5%B8%82)  
+7. [春高校バレー 2027](https://www.google.com/search?q=%E6%98%A5%E9%AB%98%E6%A0%A1%E3%83%90%E3%83%AC%E3%83%BC%202027)  
+   <sub>500+ 次搜索 · 速報＞春高バレー 福島県代表の相馬、郡山女大付の対戦相手決まる（福島民報）</sub>
+8. [佐藤浩市](https://www.google.com/search?q=%E4%BD%90%E8%97%A4%E6%B5%A9%E5%B8%82)  
    <sub>500+ 次搜索 · 井ノ原が白髪姿披露 ドラマ主演</sub>
-7. [高円宮杯 jfa u-18サッカープリンスリーグ](https://www.google.com/search?q=%E9%AB%98%E5%86%86%E5%AE%AE%E6%9D%AF%20jfa%20u-18%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E3%83%97%E3%83%AA%E3%83%B3%E3%82%B9%E3%83%AA%E3%83%BC%E3%82%B0)  
+9. [高円宮杯 jfa u-18サッカープリンスリーグ](https://www.google.com/search?q=%E9%AB%98%E5%86%86%E5%AE%AE%E6%9D%AF%20jfa%20u-18%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E3%83%97%E3%83%AA%E3%83%B3%E3%82%B9%E3%83%AA%E3%83%BC%E3%82%B0)  
    <sub>500+ 次搜索 · 【プレミアプレーオフ】新たに2チームがプレミアPO出場権を獲得（高校サッカードットコム）</sub>
-8. [マリノス 試合](https://www.google.com/search?q=%E3%83%9E%E3%83%AA%E3%83%8E%E3%82%B9%20%E8%A9%A6%E5%90%88)  
+10. [マリノス 試合](https://www.google.com/search?q=%E3%83%9E%E3%83%AA%E3%83%8E%E3%82%B9%20%E8%A9%A6%E5%90%88)  
    <sub>100+ 次搜索 · 11/29（日）F・マリノス ホリデーマーケット開催！</sub>
-9. [イーロン マスク](https://www.google.com/search?q=%E3%82%A4%E3%83%BC%E3%83%AD%E3%83%B3%20%E3%83%9E%E3%82%B9%E3%82%AF)  
-   <sub>500+ 次搜索 · 米軍攻撃にスターリンク使ったイラン軍…「怒ったマスク氏が役員解雇」（中央日報日本語版）</sub>
-10. [河本結](https://www.google.com/search?q=%E6%B2%B3%E6%9C%AC%E7%B5%90)  
-   <sub>500+ 次搜索 · 【写真特集】河本結は入念にウオーミングアップ 政田夢乃はグータッチ／女子ゴルフ最終日</sub>
 
 ## 💻 科技
 
@@ -132,27 +132,27 @@
 2. [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html)  
    <sub>962 分 · 375 评论 · [讨论](https://news.ycombinator.com/item?id=50676390)</sub>
 3. [Silently degrading the model's capabilities is sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063)  
-   <sub>800 分 · 323 评论 · [讨论](https://news.ycombinator.com/item?id=50678901)</sub>
+   <sub>801 分 · 324 评论 · [讨论](https://news.ycombinator.com/item?id=50678901)</sub>
 4. [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/)  
-   <sub>446 分 · 128 评论 · [讨论](https://news.ycombinator.com/item?id=50681616)</sub>
+   <sub>447 分 · 128 评论 · [讨论](https://news.ycombinator.com/item?id=50681616)</sub>
 5. [Gmail "Send as" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing)  
-   <sub>395 分 · 217 评论 · [讨论](https://news.ycombinator.com/item?id=50681509)</sub>
+   <sub>396 分 · 217 评论 · [讨论](https://news.ycombinator.com/item?id=50681509)</sub>
 6. [The importance of understanding what the fuck is going on](https://blog.jsbarretto.com/post/understanding)  
-   <sub>326 分 · 195 评论 · [讨论](https://news.ycombinator.com/item?id=50682381)</sub>
+   <sub>330 分 · 195 评论 · [讨论](https://news.ycombinator.com/item?id=50682381)</sub>
 7. [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)  
    <sub>296 分 · 128 评论 · [讨论](https://news.ycombinator.com/item?id=50682659)</sub>
 8. [Computer Disease (2020)](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/)  
    <sub>236 分 · 90 评论 · [讨论](https://news.ycombinator.com/item?id=50679708)</sub>
 9. [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/)  
-   <sub>227 分 · 62 评论 · [讨论](https://news.ycombinator.com/item?id=50684400)</sub>
+   <sub>229 分 · 62 评论 · [讨论](https://news.ycombinator.com/item?id=50684400)</sub>
 10. [M 5.0 earthquake - 5 km SW of Manhattan Beach, CA](https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive)  
-   <sub>190 分 · 120 评论 · [讨论](https://news.ycombinator.com/item?id=50680175)</sub>
+   <sub>190 分 · 121 评论 · [讨论](https://news.ycombinator.com/item?id=50680175)</sub>
 11. [Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles](https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive)  
    <sub>106 分 · 39 评论 · [讨论](https://news.ycombinator.com/item?id=50637487)</sub>
 12. [What Changes When You Upgrade from PostgreSQL 18 to 19](https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18)  
-   <sub>100 分 · 25 评论 · [讨论](https://news.ycombinator.com/item?id=50658063)</sub>
+   <sub>100 分 · 26 评论 · [讨论](https://news.ycombinator.com/item?id=50658063)</sub>
 13. [Show HN: Archive95, an independent archive of the early web](https://archive95.net/)  
-   <sub>99 分 · 14 评论 · [讨论](https://news.ycombinator.com/item?id=50682132)</sub>
+   <sub>100 分 · 14 评论 · [讨论](https://news.ycombinator.com/item?id=50682132)</sub>
 14. [Optimizing Rustc's next trait solver](https://donsz.nl/blog/optimizing-rustcs-next-trait-solver)  
    <sub>94 分 · 6 评论 · [讨论](https://news.ycombinator.com/item?id=50641990)</sub>
 15. [Tilapia are multi-jawed monsters](https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/)  
@@ -227,7 +227,7 @@
 1. [Knuth: Moratorium on Bug Reports](https://www-cs-faculty.stanford.edu/~knuth/moratorium.html)  
    <sub>40 分 · 4 评论 · [讨论](https://lobste.rs/s/xkvuyy/knuth_moratorium_on_bug_reports)</sub>
 2. [Atari Homebrew Awards Cancelled](https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/)  
-   <sub>49 分 · 21 评论 · [讨论](https://lobste.rs/s/3dinjq/atari_homebrew_awards_cancelled)</sub>
+   <sub>50 分 · 22 评论 · [讨论](https://lobste.rs/s/3dinjq/atari_homebrew_awards_cancelled)</sub>
 3. [BugStage - Git web server and discussions board for single-maintainers](https://bugstage.dev)  
    <sub>13 分 · 2 评论 · [讨论](https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions)</sub>
 4. [How I came to write THAT paper with Leslie Lamport](https://lawrencecpaulson.github.io/2026/08/21/Lamport.html)  
@@ -246,25 +246,25 @@
    <sub>5 分 · 0 评论 · [讨论](https://lobste.rs/s/jmjpzz/verified_garbage_experimental_formally)</sub>
 11. [Hard Drive pricing has gotten bad](https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/)  
    <sub>86 分 · 30 评论 · [讨论](https://lobste.rs/s/96gu7o/hard_drive_pricing_has_gotten_bad)</sub>
-12. [Why optimistic updates are corrosive](https://datastar-instant-intent.ndyg.cross.stream/corrosive/)  
+12. [So You Want to Build a Mainstream Formally Verifiable Language](https://danilafe.com/blog/verifiable_language/)  
+   <sub>2 分 · 0 评论 · [讨论](https://lobste.rs/s/rybx0k/so_you_want_build_mainstream_formally)</sub>
+13. [Why optimistic updates are corrosive](https://datastar-instant-intent.ndyg.cross.stream/corrosive/)  
    <sub>53 分 · 22 评论 · [讨论](https://lobste.rs/s/amjski/why_optimistic_updates_are_corrosive)</sub>
-13. [Objections to .php application being published on ICANN site](https://pub.roddie.digital/3n3aavxi6hc2g)  
+14. [Objections to .php application being published on ICANN site](https://pub.roddie.digital/3n3aavxi6hc2g)  
    <sub>60 分 · 19 评论 · [讨论](https://lobste.rs/s/d0phlt/objections_php_application_being)</sub>
-14. [Rotating bios in Matrix](https://nexy.blog/2026/11/13/which-bio/)  
+15. [Rotating bios in Matrix](https://nexy.blog/2026/11/13/which-bio/)  
    <sub>8 分 · 0 评论 · [讨论](https://lobste.rs/s/lxwds4/rotating_bios_matrix)</sub>
-15. [Spotify September Outage: What we learnt](https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt)  
-   <sub>11 分 · 0 评论 · [讨论](https://lobste.rs/s/tz1uyv/spotify_september_outage_what_we_learnt)</sub>
 
 ### Yahoo!ニュース IT
 
-1. [「ドパ親」自覚 スマホ離れられず](https://news.yahoo.co.jp/pickup/6604419?source=rss)
-2. [自治体ネット安全強化 実証実験へ](https://news.yahoo.co.jp/pickup/6604362?source=rss)
-3. [OpenAIがAppleを反訴 AI巡り対立](https://news.yahoo.co.jp/pickup/6604317?source=rss)
-4. [人間さながらロボ発売へ 中国企業](https://news.yahoo.co.jp/pickup/6604297?source=rss)
-5. [SNS動画 支持獲得を狙い各党注力](https://news.yahoo.co.jp/pickup/6604294?source=rss)
-6. [マイナアプリ 旧Ver.に脆弱性](https://news.yahoo.co.jp/pickup/6604215?source=rss)
-7. [AIの果実を国民へ 米台韓で動き](https://news.yahoo.co.jp/pickup/6604165?source=rss)
-8. [新INFOBAR 日本の若者に刺さるか](https://news.yahoo.co.jp/pickup/6604193?source=rss)
+1. [東京コミコン謝罪 手数料過剰請求](https://news.yahoo.co.jp/pickup/6604427?source=rss)
+2. [「ドパ親」自覚 スマホ離れられず](https://news.yahoo.co.jp/pickup/6604419?source=rss)
+3. [自治体ネット安全強化 実証実験へ](https://news.yahoo.co.jp/pickup/6604362?source=rss)
+4. [OpenAIがAppleを反訴 AI巡り対立](https://news.yahoo.co.jp/pickup/6604317?source=rss)
+5. [人間さながらロボ発売へ 中国企業](https://news.yahoo.co.jp/pickup/6604297?source=rss)
+6. [SNS動画 支持獲得を狙い各党注力](https://news.yahoo.co.jp/pickup/6604294?source=rss)
+7. [マイナアプリ 旧Ver.に脆弱性](https://news.yahoo.co.jp/pickup/6604215?source=rss)
+8. [AIの果実を国民へ 米台韓で動き](https://news.yahoo.co.jp/pickup/6604165?source=rss)
 
 ### はてな IT 热门
 
@@ -276,13 +276,13 @@
 6. [リファクタリング再入門 - AI時代の価値考察](https://speakerdeck.com/nagise/2026-jjug-ccc-fall)
 7. [Google Antigravity で耐久性の高いエージェント システムを構築する方法: 指示からループまで \| Google Cloud 公式ブログ](https://cloud.google.com/blog/ja/topics/developers-practitioners/how-to-build-durable-agentic-systems-with-google-antigravity-from-instructions-to-loops)
 8. [すべてのものはパッチである / YAPC::Tokyo2026](https://speakerdeck.com/fujiwara3/yapc-tokyo2026)
-9. [ChatGPTは6割使うのに、なぜ内製AIは「みんな使わない」のか？　ひろぎんHDが直面した企業文化の壁](https://www.itmedia.co.jp/business/articles/2611/27/news018.html)
-10. [HTTPの更なる高速化を支える新しい輻輳制御技術](https://speakerdeck.com/kazuho/http-no-saranaru-kousokuka-o-sasaeru-atarashii-fukusou-seigyo-gijutsu)
+9. [HTTPの更なる高速化を支える新しい輻輳制御技術](https://speakerdeck.com/kazuho/http-no-saranaru-kousokuka-o-sasaeru-atarashii-fukusou-seigyo-gijutsu)
+10. [ChatGPTは6割使うのに、なぜ内製AIは「みんな使わない」のか？　ひろぎんHDが直面した企業文化の壁](https://www.itmedia.co.jp/business/articles/2611/27/news018.html)
 11. [「女がコンテンツを廃らせる原因が研究で証明された！！」の真偽をAIに聞いてみた](https://anond.hatelabo.jp/20261129001818)
 12. [GitHub - benoitpetit/xsh: Twitter/X CLI without API keys. xsh is a command-line interface for Twitter/X that works with cookie-based authentication. No developer account, no API keys, no rate limit headaches. Just log in with your browser and go.](https://github.com/benoitpetit/xsh)
 13. [5年後の世界はどうなる？ 「AIの父」の懸念を追って \| NHKニュース](https://news.web.nhk/newsweb/na/nd-20261126de81901)
-14. [無料でも使えるゲームエンジン「NeoAxis Engine」が更新。macOS・iOS・Web向けにもビルド可能になり、Vulkanもサポート｜ゲームメーカーズ](https://gamemakers.jp/article/2026_11_27_152083/)
-15. [人類はまだWin+Shift+Tで画像に表示された文字をOCRでコピー出来ることを知らない…ただしMicrosoft PowerToysを入れる必要がある](https://togetter.com/li/2776106)
+14. [2026-11-11 Tamachi.sre#7 PaCにインフラリソースの命を救われました。 / PaC saves the infra resource life](https://speakerdeck.com/masasuzu/2026-11-11-tamachi-sre-7-pac-ni-infura-risosu-no-inochi-o-sukuwaremashita-pac-saves-the-infra-resource-life)
+15. [無料でも使えるゲームエンジン「NeoAxis Engine」が更新。macOS・iOS・Web向けにもビルド可能になり、Vulkanもサポート｜ゲームメーカーズ](https://gamemakers.jp/article/2026_11_27_152083/)
 
 ### Qiita 热门文章
 
@@ -311,7 +311,7 @@
 2. [blake lively](https://www.google.com/search?q=blake%20lively)  
    <sub>100+ 次搜索 · Blake Lively Shares Photos From Her Unexpected and Whimsical Date Night Activity</sub>
 3. [fortnite ending](https://www.google.com/search?q=fortnite%20ending)  
-   <sub>500+ 次搜索 · Fortnite announces ‘Special Treasure Hour’ on Dec. 5 before live event</sub>
+   <sub>500+ 次搜索 · Fortnite Out of Time Live Event Start Time and Free Gold Skins Revealed</sub>
 4. [guardians of the galaxy](https://www.google.com/search?q=guardians%20of%20the%20galaxy)  
    <sub>200+ 次搜索 · Chris Pratt Backs James Gunn Return for Guardians 4</sub>
 5. [arsenal vs man city](https://www.google.com/search?q=arsenal%20vs%20man%20city)  
