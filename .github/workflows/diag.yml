@@ -1,0 +1,8 @@
+name: diag
+on: workflow_dispatch
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for u in "https://edge.microsoft.com/translate/auth" "https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=zh-CN&dt=t&q=hello" "https://translate.google.com/translate_a/single?client=gtx&sl=auto&tl=zh-CN&dt=t&q=hello" "https://clients5.google.com/translate_a/t?client=dict-chrome-ex&sl=auto&tl=zh-CN&q=hello" "https://api.mymemory.translated.net/get?q=hello&langpair=en|zh-CN"; do echo "== $u"; curl -s -A "Mozilla/5.0" -w "\nHTTP %{http_code}\n" "$u" | head -c 300; echo; done
