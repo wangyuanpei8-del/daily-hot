@@ -13,6 +13,7 @@ import re
 import sys
 import urllib.parse
 import urllib.request
+import urllib.error
 import xml.etree.ElementTree as ET
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -218,26 +219,53 @@ SOURCES = [
 
 
 # ---------------- 免 key 翻译（失败就保留原文） ----------------
-def translate(text):
-    url = ("https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=zh-CN&dt=t&q="
-           + urllib.parse.quote(text))
-    d = json.loads(fetch(url))
-    return "".join(seg[0] for seg in d[0] if seg and seg[0]).strip()
-
-
 TRANS_ERR = []
 
 
-def add_translations(items):
-    def one(i):
+def translate_lines(lines):
+    """一次请求翻译多行，返回同样行数的列表；对不上就抛错。"""
+    import time
+    body = urllib.parse.urlencode({"q": "\n".join(lines)}).encode()
+    url = "https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=zh-CN&dt=t"
+    for attempt in range(4):
         try:
-            zh = translate(i["title"][:400])
-            if zh and zh != i["title"]:
-                i["zh"] = zh
+            req = urllib.request.Request(url, data=body, headers={
+                "User-Agent": UA, "Content-Type": "application/x-www-form-urlencoded;charset=utf-8"})
+            with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+                d = json.loads(r.read().decode("utf-8"))
+            out = "".join(seg[0] for seg in d[0] if seg and seg[0]).split("\n")
+            out = [x.strip() for x in out]
+            if len(out) != len(lines):
+                raise ValueError(f"行数不一致 {len(out)} != {len(lines)}")
+            return out
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or attempt == 3:
+                raise
+            time.sleep(5 * (attempt + 1))
+
+
+def add_translations(items):
+    todo = [i for i in items if i["title"]]
+    chunk, size = [], 0
+    chunks = []
+    for i in todo:
+        t = i["title"].replace("\n", " ")[:300]
+        if size + len(t) > 1800 and chunk:
+            chunks.append(chunk)
+            chunk, size = [], 0
+        chunk.append((i, t))
+        size += len(t) + 1
+    if chunk:
+        chunks.append(chunk)
+    for ch in chunks:
+        try:
+            zh = translate_lines([t for _, t in ch])
         except Exception as e:
             TRANS_ERR.append(repr(e))
-    with cf.ThreadPoolExecutor(3) as ex:
-        list(ex.map(one, items))
+            continue
+        for (i, t), z in zip(ch, zh):
+            if z and z != t:
+                i["zh"] = z
 
 
 # ---------------- 主流程 ----------------
@@ -245,8 +273,6 @@ def run_source(s):
     key, name, group, fn, en = s
     try:
         items = [i for i in fn() if i["title"]]
-        if en and TRANSLATE:
-            add_translations(items)
         return {"key": key, "name": name, "group": group, "items": items, "error": None}
     except Exception as e:
         print(f"[warn] {name} 失败: {e!r}", file=sys.stderr)
@@ -356,6 +382,9 @@ def main():
     date = now.strftime("%Y-%m-%d")
     with cf.ThreadPoolExecutor(len(SOURCES)) as ex:
         results = list(ex.map(run_source, SOURCES))
+    if TRANSLATE:
+        en_items = [i for r, src in zip(results, SOURCES) if src[4] for i in r["items"]]
+        add_translations(en_items)
     data = {"date": date, "updated": now.strftime("%Y-%m-%d %H:%M"), "sources": results}
     ok = sum(1 for r in results if r["items"])
     print(f"成功 {ok}/{len(results)} 个来源")
