@@ -1,108 +1,10 @@
 {
  "date": "2026-11-29",
- "updated": "2026-11-29 15:46",
+ "updated": "2026-11-29 15:48",
  "sources": [
   {
-   "key": "google_news",
-   "name": "Google 新闻 · 要闻",
-   "group": "🌍 世界大事",
-   "items": [
-    {
-     "title": "巴基斯坦总理与巴航天员天地通话并问候中国航天员",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hSVhFdHhPRWFRa0w3WFpnZHZmWEZwbjFJOEw5Tk16NFA4QVB4WnE1R18wYnRkU0Rtc1VETXF6eElxcW53YkpKWkJwVTZURUR1SFpMcnN5aEVNbGN1LWFOeTRqazdBMlhzTl84RGc5cw?oc=5",
-     "hot": "",
-     "extra": "中国网"
-    },
-    {
-     "title": "天天学习｜“中国必须有自己特色的大国外交”",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YdWZKaDRWYlpsYjFPMTdFaGZoYTV5aHVsY2tJNWVrTmhUMjVZejRkMDlvSzhkU2FGUkIzWDNsMk9tYlRmT09WQU1SVDI4SHZmaVJ5cDNlWUM0aXhIV2s4Z0lUdWFUZXhHWGF6ZDBJOHRydw?oc=5",
-     "hot": "",
-     "extra": "人民网"
-    },
-    {
-     "title": "弦歌不辍 薪火相传——习近平文化思想引领非物质文化遗产保护传承谱写新篇章",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV1lIUGtBcDFERkVXVTJIa3VYY0hoMTRMYnRFWE1yb2tCYmlqcW1EM1I4SFBQbzF3SFFrNEwzZ245M2pZRmVudHl4a3IwZ0RTckQ5T0wwclVIcUpnRDhIemFTUmowZ0hnLUxFRWE1SUtYOENSVFJlcHNXdTR3SjFOQW5IV3B1Z2d5WjRqY05n?oc=5",
-     "hot": "",
-     "extra": "新华网"
-    },
-    {
-     "title": "内塔尼亚胡将与反对派领导人艾森科特就组阁展开谈判",
-     "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxQSUFfWmprNUF6XzVzMnJCMlZnTU0zX0Z0UzBiV01CVHgyX0ktRjVMVlJVdW8xaEhLazZTb3Bub1N0cUFzd3dkUVo1dldyeVFhY0F2MUYydHlKRWNqZEVhaGlsY3lBLWUtRmtsMkh2YmV1VUhWOXJQZm9LbWF2TjdKTlZuZ1QyNTVpemlDdkN1WHZtM25Gd0FuVk5QWmdxM0h6b0N0eTY3YTVCaGltYmk3b2ZrYk5PWlZhMU9mS0tlaGV0T2R5ZVJ1a05DOWQySnRDbWFxcGthSVZGMUVwLXR1Z2hvRVlxQnc3V011d2JNMVpVcnZNVEUwY2VVVzkwdGtxNnBxaVVsWlZIS3g5N3B3QU96TVh0SzlnNURtd2p3WlRiaTl2c1JZblRVSlJzM09xVmF0NS1nSl9KYnpKaDhhaWVhdzR0Y18xSHQ2ZWxBQUVjZEVQSGxvdUZIbVZ3NXJTSWoxLUswN29pTnl4ZFhGanBHbjVFeXp6U3czb3Y3MA?oc=5",
-     "hot": "",
-     "extra": "RFI"
-    },
-    {
-     "title": "长六丙火箭一箭四星发射成功",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13TFUtUG55MFBobHl6OENsamZCVGxRRGR4Y3N4N1FMYVpUV3liX3JXQjFGWlkyazZ0eTgwSEVWNEFfenNXeDVQamdEZkdzQnVJd01abEl2b1FZQWhzeU1kTXVLRFFrZ0tmd1pxd2FhS3U?oc=5",
-     "hot": "",
-     "extra": "中国科技网"
-    },
-    {
-     "title": "这波小阳春能持续多久 温暖仿若十月天",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZTFVuZ2RMSmdjS2Y3cWNFVDRRWC1Lb0JPVlZhODZDZk1xYzZhLVlQbktPR1B6bmhESTBtN2NhRXhCcmJsNmpmVFJPXzBraUhDVzdrZjZkMW5UYXNMR3VoZkVLSW5TUUoyVUxfeFBjMWI?oc=5",
-     "hot": "",
-     "extra": "中华网"
-    },
-    {
-     "title": "运-20B、运油-20A、空警-500A、歼-16D抵达珠海，将亮相航展",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PQ3VWM2s5VS03RU1qbE9GSmpvcEtXU19PUkQ5UzdQSWZBbW84clB0Zl90bmtNLU40aE8zTVl5OExoSzEzeWM2WV91SlNsRkljSWNPNXlNOU5ueXdSY001bg?oc=5",
-     "hot": "",
-     "extra": "ThePaper.cn"
-    },
-    {
-     "title": "河北省第十一次党代会主席团举行第五次会议",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSmxPVk5QamFacTZ2YVREd2ZsajBpT0cteFA4Njd6bWp2V1ZFcHJqODlIWnQyRzNpdnlqcjgtaDVORWhvUV9YTjFxc29jamltMzI0TFRtdGdVYkxHYkJmY29SbVVpTkNtMER2QXJ6Y1hORW9PdllPSk4tRko3ZXZPR19oUmRaTHljd0E5aUpUQQ?oc=5",
-     "hot": "",
-     "extra": "Sohu"
-    },
-    {
-     "title": "湖南日报头版关注| 谢卫江参加郴州市代表团、永州市代表团讨论时强调：因地制宜发展新质生产力全力以赴推动高质量发展",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FMjc2TjhfaWxaMVFqS2xvLUVQUHJ3TnkyZTJ5U1FRcE9OWktHZVhUdHNtYTdvVGI2VUU4SUwxODlyTmZMazBYY2VDV3J1ak5iMFVDTG1YcGpUWUFvREpF?oc=5",
-     "hot": "",
-     "extra": "新湖南"
-    },
-    {
-     "title": "第21届世界非遗大会将于明日在福建厦门开幕- 民生",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8teXR3OXk2Um5Gd3NpakhNYUtJWFI1WlYxRG01S2poeXEzWXNURXdzV2d1aG5UQ2J4YTVvNlpJZkxUU3Y2ZUZFWDlxMjBQNndmRzA2YkV0Qmp1Y0pLWDQ5ejVINEw3aG4wMkRGMA?oc=5",
-     "hot": "",
-     "extra": "东南网"
-    },
-    {
-     "title": "八国外长发联合声明 呼吁巴勒斯坦于2027年第一季度举行选举",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uTXNHcWRTTVFHR1VrWVVyVW9UM3VQQVJ6WnNsRlR0NVFVYl9CTFYyUFRvTGFPR1lnWUZMR3dnWnhQYVJiNkluaDFHNXRlcXJPc3J2ZUhGakJKLWFEZmdMY2dPQS1rbDU0?oc=5",
-     "hot": "",
-     "extra": "中国新闻网"
-    },
-    {
-     "title": "受厄尔尼诺与洪灾双重冲击 南非水果出口承压",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWUZrcnBJSm5Ebk5ockMyZWU2aGlwNXVRekI5eWx2OXEtX2FxWVE2N294dUhrZ25QX0pGX0FYc1N6SF9FTEZxMzZwQ00zdElURlhzLWFobWtVb3ZWekFUdF83TkRvZ0RyeDJ0RXZqYng3d2hMQkplVUp3VFdCWjZZOTBvMzVqS1YwQjdr?oc=5",
-     "hot": "",
-     "extra": "Sohu"
-    },
-    {
-     "title": "缅甸外交再突破！缅甸当上国际峰会轮值主席，总统与泰国总理在河内会晤",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9pN1BEXzZNVVBnbFpBbzl3UWxNOC1MWHZIWGZJVlVCVC1QVGpuMjFhc1VHMzhyS1hLN0NMdHlTRU5NTUl5bmNBanB3ZVdPZXpzbTNSdlhmTms3VVpBcWRGRDFn?oc=5",
-     "hot": "",
-     "extra": "手机网易网"
-    },
-    {
-     "title": "吉赞炼油厂被袭后，一名尼泊尔工人死亡——红海危机下的‘隐形供应链’正在断裂吗？",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcjMwa21xYzdCblV1b0Q1WHVXbXR2MmZxS0NaNE5MQVF5WVRfdFY4MzhXU3dPQkF6MDhBUGdVXzREQlhiaUtyVU13Wkxod0lBMTFlaWRVY2RlU25UVVRfM1lRZmFSQkpPcDNRNkdZRWtjMWFnTi1kc0xEUUd0NWUzUmwtTQ?oc=5",
-     "hot": "",
-     "extra": "新浪新闻"
-    },
-    {
-     "title": "资本市场再定调：新定位、新举措、新展望 | 中国金融观察",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDa0FJSFR3WmhWME5sLWRuQlhueHdrZ0FjT3ZnbEdIV3luUVNwRURrd0R6YWVvancxOVA1bUJSZkRzYWFVSXM3ZGZoOWZhbHN1enVmYmJpeG80akF0b3I4?oc=5",
-     "hot": "",
-     "extra": "国际金融报"
-    }
-   ],
-   "error": null
-  },
-  {
    "key": "bbc",
-   "name": "BBC World",
+   "name": "BBC 国际新闻",
    "group": "🌍 世界大事",
    "items": [
     {
@@ -199,11 +101,200 @@
    "error": null
   },
   {
-   "key": "reddit_world",
-   "name": "Reddit r/worldnews",
+   "key": "nyt",
+   "name": "纽约时报 · 国际",
    "group": "🌍 世界大事",
-   "items": [],
-   "error": "HTTP Error 403: Blocked"
+   "items": [
+    {
+     "title": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
+     "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "Afrikaners Cry Foul Over White Supremacy Accusations",
+     "url": "https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
+     "url": "https://www.nytimes.com/2026/11/29/world/asia/india-youth-jobs-exams-protests-jharkhand.html",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
+     "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror",
+     "url": "https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+     "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
+     "url": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "Canada’s Arctic Reservists Know the Land. Fewer Young People Do.",
+     "url": "https://www.nytimes.com/2026/11/28/world/canada/canada-rangers-quebec-arctic-military.html",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "Spain’s Election Could Oust Sánchez, a Left-Wing Hero Abroad",
+     "url": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "Argentina Ramps Up Its Claim to the Falklands. Here’s What to Know.",
+     "url": "https://www.nytimes.com/article/falkland-islands-trump-uk-argentina-malvinas.html",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "Violent Protests in Albania: What to Know",
+     "url": "https://www.nytimes.com/2026/10/17/world/europe/albania-protests-what-to-know.html",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
+     "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "FIFA May Scrap the Peace Prize It Gave to Trump",
+     "url": "https://www.nytimes.com/2026/11/28/world/europe/fifa-peace-prize-trump-infantino.html",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say",
+     "url": "https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "Plaque by Plaque, Russia Erases the Memory of the Gulag’s Horrors",
+     "url": "https://www.nytimes.com/2026/11/27/world/europe/russia-gulag-memory.html",
+     "hot": "",
+     "extra": ""
+    }
+   ],
+   "error": null
+  },
+  {
+   "key": "google_news",
+   "name": "Google 新闻 · 国际",
+   "group": "🌍 世界大事",
+   "items": [
+    {
+     "title": "八国外长发联合声明 呼吁巴勒斯坦于2027年第一季度举行选举",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uTXNHcWRTTVFHR1VrWVVyVW9UM3VQQVJ6WnNsRlR0NVFVYl9CTFYyUFRvTGFPR1lnWUZMR3dnWnhQYVJiNkluaDFHNXRlcXJPc3J2ZUhGakJKLWFEZmdMY2dPQS1rbDU0?oc=5",
+     "hot": "",
+     "extra": "中国新闻网"
+    },
+    {
+     "title": "受厄尔尼诺与洪灾双重冲击 南非水果出口承压",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IcmtrSWphXzB1eGdCRkd2RDhlOXROS1FYWEpTU0FyU3NXWGdYdElZSXhaaVg2QnB2Vll4MXBXVnR6RW9uVkpxbTBpSTZlUDh0S3NIYTA2WERCcEJld1FUamk1Y2hza0FF?oc=5",
+     "hot": "",
+     "extra": "中国新闻网"
+    },
+    {
+     "title": "吉赞炼油厂被袭后，一名尼泊尔工人死亡——红海危机下的‘隐形供应链’正在断裂吗？",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcjMwa21xYzdCblV1b0Q1WHVXbXR2MmZxS0NaNE5MQVF5WVRfdFY4MzhXU3dPQkF6MDhBUGdVXzREQlhiaUtyVU13Wkxod0lBMTFlaWRVY2RlU25UVVRfM1lRZmFSQkpPcDNRNkdZRWtjMWFnTi1kc0xEUUd0NWUzUmwtTQ?oc=5",
+     "hot": "",
+     "extra": "新浪新闻_手机新浪网"
+    },
+    {
+     "title": "全球媒体聚焦丨外媒批美关税政策：这是“最糟糕时刻的经济自残”",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZUxUbl81d0U0YzZhbXZvaTJJcUN2ZUpOZ2phaGlHMnpEMjBWYlJmam82bXdCMUtJTTF0bUNyUkJOcl9fNmluUGJTYnhtTkg0OW5DUEJzTE5DaWJ1czFNamJ1QjhPM1FzTWx6RVNiZktqem85Z2Eza0Y5OHhCcC1qZHhSTVhldThU?oc=5",
+     "hot": "",
+     "extra": "Sohu"
+    },
+    {
+     "title": "泽连斯基说谎，梅洛尼当众拆穿",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GeFlyVXpnMmNpaDAzMUpncXMwX2dHM21USEV0SE5ybFBsY0pXcGl1eUFjcjZrc0NWX2tYcDNXZXZuYjd5OHN4UDBhQl9yWFhLdzNlbXNiODd5NUhuVHc?oc=5",
+     "hot": "",
+     "extra": "上观新闻"
+    },
+    {
+     "title": "伊朗称一艘油轮在霍尔木兹海峡触雷起火",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ia3FuckVzRXdORV9kRVN2R1lVNHg5YVBST0FaN1NQbnd0TkRvTk5SQjBSQjBFa3daZ1o1S1MxbGo0RjhIQXJKaXprZy11ZWtNOFZMTFlfNmJ0QV9XMEoyUmp4NXl2LXpiMGVZOXRvTFh4ZjZiREE4d0xYcGpSVTQ?oc=5",
+     "hot": "",
+     "extra": "新华网"
+    },
+    {
+     "title": "内塔尼亚胡：愿让艾森科特先出任联合政府总理",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Wa0tDZC1XaTdVQ3A1STFpSGpZRjFldWctWEdfcS1scXN1cjJManU5Q0dXUGE3dTVlZ3VzVTByRDJHNDljYWRHTnpFNHE2dU9uZjA3dHFtOUI5OTVxQzhPQ0lzMFJCU3VUV2RB?oc=5",
+     "hot": "",
+     "extra": "华龙网"
+    },
+    {
+     "title": "泰国总理抵河内出席第11届伊洛瓦底江—湄南河—湄公河经济合作战峰会推动区域贸易互联与可持续发展",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJbEhmc1dUQlh6Q081QXQ3Z1BZYnZuZEpYVi1kMWNqcExEUGg3QnFYamd5aThHT2FnOGlUQ09LWU5rTlp5amxvY1EtRQ?oc=5",
+     "hot": "",
+     "extra": "东盟头条"
+    },
+    {
+     "title": "美国纽约举行第100届梅西百货感恩节大游行",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tdmFDOXB5U1lWVDBGWUprd3FQbHFfTmZRVmtNLWVJRHJ1TS1UZWczUEMxOG5seWZtaGhOZ1FIZnNKNXphOHE3WnRraFNNbHJ3V1ZiU3p5dm5uNFExLTQwRVY4QWtCQjhVc0NRYUZ4bFY?oc=5",
+     "hot": "",
+     "extra": "中国新闻网"
+    },
+    {
+     "title": "联合国报告：厄尔尼诺现象影响全球多个地区粮食安全",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLSklLUVVnQmhqYnJzTHIwdjV2Ukstb29ETjdUV0w2cTRrdUlKaVdkQURoLXlOakIzTDRFR3FmYUVIeW82VGt0aVZfTUZqYUg5UEFuc215WmFHUQ?oc=5",
+     "hot": "",
+     "extra": "钛媒体"
+    },
+    {
+     "title": "陈茂波率团与荷兰金融及创科界交流",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUExkeDRwR1VmanRWT1lUSmc0XzIyaHRQa3VER3RJS0RIbElWb2x5czVwV2M1d3ZFaFZLTDZ6bnNtMzF1OFdDdnpoVXNRN2ItQUNlUkFOV2Zpa09MUlFfMDdnN2xWSDlsYlZzV2NPRUU2amR3b2hjMjJvRXdROWszOUpvR3Z5emtpNF8wZUxYdHBkemJu?oc=5",
+     "hot": "",
+     "extra": "紫荆网"
+    },
+    {
+     "title": "瓦努阿图维拉港附近海域发生5.1级地震",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5uYWJmUy1mZndhd0VYYUZwUkY1YWVGcEx1TXpQOXU2OURxTnYzaWtmYnJFbUFYVzlfTEszb2NrekVreDc4NzNWMnFWRlRlYll3TnllMEpUZU9jak41MUE?oc=5",
+     "hot": "",
+     "extra": "同花顺"
+    },
+    {
+     "title": "气候资讯｜11月全球前沿气候科学研究&极端天气气候事件",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nc3lHN3JBUDN3ZUl5b1l5d1dlem5XRjZaTExfN0lDdDA2dnd3SWNJM1pxcE42MVZ6LTVzVVZfd2hFR0NJdE9xMHY4RE50X3FRQ3IwQXVVa0I0QzM0ZVJVSQ?oc=5",
+     "hot": "",
+     "extra": "ThePaper.cn"
+    },
+    {
+     "title": "日媒曝高市早苗涉嫌违规收受政治献金",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ORGFlLTVjSE9VVnRWX0YwczJRMXc5VkZMR2tUTk9ibzlGYnpQZVFhdGNQZHBSVG9Qb1pFY0xPOG1hVlphVXNXSzVBdFQ1bDNRdzU1YVZsSWtmdw?oc=5",
+     "hot": "",
+     "extra": "上观新闻"
+    },
+    {
+     "title": "巴基斯坦向沙特阿拉伯派遣部队",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSlV1dEpueWhHVmJSeExvcGlZUEtwa1dRUnBxZVR5ZVdxcThXYWNRTk9QUFNCZ2g5c2NTMWhjejhTRjd0R3hvSTdtdlhYenhFekZZNVRFb3JzWUt3dkZid3ZNWUI3X0xQOWNPMFRDazNyQjFfZ0UtZUpoWTYtMG91WHpFVG0wR2hxbHJlRnlSWmNkWkhxUWYwUFF3?oc=5",
+     "hot": "",
+     "extra": "新华网客户端"
+    }
+   ],
+   "error": null
   },
   {
    "key": "hn",
@@ -213,7 +304,7 @@
     {
      "title": "Audible removes download option for purchased audiobooks",
      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-     "hot": "1294 分",
+     "hot": "1299 分",
      "extra": "479 评论 · [讨论](https://news.ycombinator.com/item?id=50676723)"
     },
     {
@@ -225,37 +316,37 @@
     {
      "title": "Silently degrading the model's capabilities is sabotage",
      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-     "hot": "796 分",
-     "extra": "321 评论 · [讨论](https://news.ycombinator.com/item?id=50678901)"
+     "hot": "798 分",
+     "extra": "322 评论 · [讨论](https://news.ycombinator.com/item?id=50678901)"
     },
     {
      "title": "Show HN: I made a tiny live replica of SFO",
      "url": "https://tinysfo.com/",
-     "hot": "441 分",
+     "hot": "442 分",
      "extra": "127 评论 · [讨论](https://news.ycombinator.com/item?id=50681616)"
     },
     {
      "title": "Gmail \"Send as\" ends January 2027",
      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-     "hot": "389 分",
+     "hot": "391 分",
      "extra": "217 评论 · [讨论](https://news.ycombinator.com/item?id=50681509)"
     },
     {
      "title": "The importance of understanding what the fuck is going on",
      "url": "https://blog.jsbarretto.com/post/understanding",
-     "hot": "320 分",
-     "extra": "193 评论 · [讨论](https://news.ycombinator.com/item?id=50682381)"
+     "hot": "323 分",
+     "extra": "194 评论 · [讨论](https://news.ycombinator.com/item?id=50682381)"
     },
     {
      "title": "PocketBase has moved off GitHub",
      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
      "hot": "294 分",
-     "extra": "124 评论 · [讨论](https://news.ycombinator.com/item?id=50682659)"
+     "extra": "126 评论 · [讨论](https://news.ycombinator.com/item?id=50682659)"
     },
     {
      "title": "Computer Disease (2020)",
      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-     "hot": "234 分",
+     "hot": "235 分",
      "extra": "90 评论 · [讨论](https://news.ycombinator.com/item?id=50679708)"
     },
     {
@@ -279,7 +370,7 @@
     {
      "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
      "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
-     "hot": "98 分",
+     "hot": "99 分",
      "extra": "25 评论 · [讨论](https://news.ycombinator.com/item?id=50658063)"
     },
     {
@@ -297,7 +388,7 @@
     {
      "title": "Tilapia are multi-jawed monsters",
      "url": "https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/",
-     "hot": "77 分",
+     "hot": "78 分",
      "extra": "24 评论 · [讨论](https://news.ycombinator.com/item?id=50642567)"
     }
    ],
@@ -402,17 +493,286 @@
    "error": null
   },
   {
-   "key": "reddit_tech",
-   "name": "Reddit r/technology",
+   "key": "techcrunch",
+   "name": "TechCrunch",
    "group": "💻 科技",
-   "items": [],
-   "error": "HTTP Error 403: Blocked"
+   "items": [
+    {
+     "title": "Iran reportedly used Starlink in military operations against U.S.",
+     "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+     "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+     "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "This new sports app is designed specifically for women’s sports",
+     "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+     "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+     "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "Is Alice Huang a spy or not?",
+     "url": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "X finally gets parental controls after 20 years",
+     "url": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "A month with the iPhone Duo has changed how I use my phone",
+     "url": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+     "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
+     "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "FCC approves SpaceX plan to put AI data centers in space",
+     "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
+     "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
+     "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "The canceled Tesla Cybertruck is the fastest-selling used truck in America",
+     "url": "https://techcrunch.com/2026/11/25/the-canceled-tesla-cybertruck-is-the-fastest-selling-used-truck-in-america/",
+     "hot": "",
+     "extra": ""
+    }
+   ],
+   "error": null
+  },
+  {
+   "key": "verge",
+   "name": "The Verge",
+   "group": "💻 科技",
+   "items": [
+    {
+     "title": "Almost every great Black Friday deal is still available",
+     "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+     "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "A tech girlie’s Black Friday guide to fabulous nails",
+     "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "People are pissed about Shrek 5’s new look",
+     "url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
+     "url": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+     "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
+     "url": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
+     "url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "Here’s what other Verge readers bought during Black Friday",
+     "url": "https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
+     "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+     "hot": "",
+     "extra": ""
+    }
+   ],
+   "error": null
+  },
+  {
+   "key": "lobsters",
+   "name": "Lobsters",
+   "group": "💻 科技",
+   "items": [
+    {
+     "title": "Knuth: Moratorium on Bug Reports",
+     "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+     "hot": "40 分",
+     "extra": "4 评论 · [讨论](https://lobste.rs/s/xkvuyy/knuth_moratorium_on_bug_reports)"
+    },
+    {
+     "title": "Atari Homebrew Awards Cancelled",
+     "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
+     "hot": "49 分",
+     "extra": "21 评论 · [讨论](https://lobste.rs/s/3dinjq/atari_homebrew_awards_cancelled)"
+    },
+    {
+     "title": "BugStage - Git web server and discussions board for single-maintainers",
+     "url": "https://bugstage.dev",
+     "hot": "13 分",
+     "extra": "2 评论 · [讨论](https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions)"
+    },
+    {
+     "title": "How I came to write THAT paper with Leslie Lamport",
+     "url": "https://lawrencecpaulson.github.io/2026/08/21/Lamport.html",
+     "hot": "7 分",
+     "extra": "1 评论 · [讨论](https://lobste.rs/s/h1pcxa/how_i_came_write_paper_with_leslie_lamport)"
+    },
+    {
+     "title": "So, I rewrote my game in C3",
+     "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
+     "hot": "36 分",
+     "extra": "26 评论 · [讨论](https://lobste.rs/s/8djplv/so_i_rewrote_my_game_c3)"
+    },
+    {
+     "title": "Native regions: a borrow-checked sublanguage inside Clojure",
+     "url": "https://yogthos.net/posts/2026-11-28-native-regions.html",
+     "hot": "8 分",
+     "extra": "4 评论 · [讨论](https://lobste.rs/s/vx6ovd/native_regions_borrow_checked)"
+    },
+    {
+     "title": "Optimistic Update vs. Immediate Intent",
+     "url": "https://romshark.github.io/ux-immediate-intent/",
+     "hot": "23 分",
+     "extra": "3 评论 · [讨论](https://lobste.rs/s/brcqm7/optimistic_update_vs_immediate_intent)"
+    },
+    {
+     "title": "Memory Tagging Extension (MTE) exploit mitigation for Mastodon",
+     "url": "https://yawn.net/blog/mte-for-mastodon/",
+     "hot": "10 分",
+     "extra": "1 评论 · [讨论](https://lobste.rs/s/r2bzy3/memory_tagging_extension_mte_exploit)"
+    },
+    {
+     "title": "A story about Minecraft, Bukkit, and the GPL (2020)",
+     "url": "https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl/",
+     "hot": "41 分",
+     "extra": "10 评论 · [讨论](https://lobste.rs/s/rfgkyl/story_about_minecraft_bukkit_gpl_2020)"
+    },
+    {
+     "title": "Verified Garbage: An experimental formally verified cryptography library",
+     "url": "https://verified-garbage.dev/posts/announcing-verified-garbage/",
+     "hot": "5 分",
+     "extra": "0 评论 · [讨论](https://lobste.rs/s/jmjpzz/verified_garbage_experimental_formally)"
+    },
+    {
+     "title": "Hard Drive pricing has gotten bad",
+     "url": "https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/",
+     "hot": "86 分",
+     "extra": "30 评论 · [讨论](https://lobste.rs/s/96gu7o/hard_drive_pricing_has_gotten_bad)"
+    },
+    {
+     "title": "Why optimistic updates are corrosive",
+     "url": "https://datastar-instant-intent.ndyg.cross.stream/corrosive/",
+     "hot": "53 分",
+     "extra": "22 评论 · [讨论](https://lobste.rs/s/amjski/why_optimistic_updates_are_corrosive)"
+    },
+    {
+     "title": "Objections to .php application being published on ICANN site",
+     "url": "https://pub.roddie.digital/3n3aavxi6hc2g",
+     "hot": "60 分",
+     "extra": "19 评论 · [讨论](https://lobste.rs/s/d0phlt/objections_php_application_being)"
+    },
+    {
+     "title": "Rotating bios in Matrix",
+     "url": "https://nexy.blog/2026/11/13/which-bio/",
+     "hot": "8 分",
+     "extra": "0 评论 · [讨论](https://lobste.rs/s/lxwds4/rotating_bios_matrix)"
+    },
+    {
+     "title": "Spotify September Outage: What we learnt",
+     "url": "https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt",
+     "hot": "11 分",
+     "extra": "0 评论 · [讨论](https://lobste.rs/s/tz1uyv/spotify_september_outage_what_we_learnt)"
+    }
+   ],
+   "error": null
   },
   {
    "key": "ithome",
    "name": "IT之家",
    "group": "💻 科技",
    "items": [
+    {
+     "title": "谷歌 DeepMind：AI 自我改进推动近期模型能力跃升，Gemini 4 Neon 创单日使用量新高",
+     "url": "https://www.ithome.com/1/034/132.htm",
+     "hot": "",
+     "extra": ""
+    },
+    {
+     "title": "Waymo 召回近 4500 辆 Robotaxi 自动驾驶车辆，高速运营遭加州官方叫停",
+     "url": "https://www.ithome.com/1/034/131.htm",
+     "hot": "",
+     "extra": ""
+    },
     {
      "title": "Netflix《刺客信条》真人剧集导演承诺：作品将忠于游戏原作世界观",
      "url": "https://www.ithome.com/1/034/129.htm",
@@ -490,18 +850,6 @@
      "url": "https://www.ithome.com/1/034/094.htm",
      "hot": "",
      "extra": ""
-    },
-    {
-     "title": "覆盖人口超 20 亿的印度电子政务平台 DIGIT 曝出严重 SQL 注入漏洞",
-     "url": "https://www.ithome.com/1/034/093.htm",
-     "hot": "",
-     "extra": ""
-    },
-    {
-     "title": "奇瑞捷豹路虎神行者 8 汽车 12 月金融权益公布：2 年 24 期 0 利息，首付 9.99 万元起",
-     "url": "https://www.ithome.com/1/034/092.htm",
-     "hot": "",
-     "extra": ""
     }
    ],
    "error": null
@@ -511,7 +859,7 @@
    "name": "36氪",
    "group": "💻 科技",
    "items": [],
-   "error": "not well-formed (invalid token): line 10, column 168"
+   "error": null
   },
   {
    "key": "v2ex",
@@ -539,7 +887,7 @@
     {
      "title": "Claude 现在封号封到杀红眼，但说实话真不怪它......",
      "url": "https://www.v2ex.com/t/1260684",
-     "hot": "20 回复",
+     "hot": "21 回复",
      "extra": "Claude"
     },
     {
@@ -569,7 +917,7 @@
     {
      "title": "iPhone 上小火箭里的节点不可用，在 WIN 电脑端却可用，这是为什么",
      "url": "https://www.v2ex.com/t/1260661",
-     "hot": "13 回复",
+     "hot": "14 回复",
      "extra": "Apple"
     }
    ],
@@ -583,92 +931,92 @@
     {
      "title": "国考多岗位无人报名",
      "url": "https://s.weibo.com/weibo?q=%23%E5%9B%BD%E8%80%83%E5%A4%9A%E5%B2%97%E4%BD%8D%E6%97%A0%E4%BA%BA%E6%8A%A5%E5%90%8D%23",
-     "hot": "132.3万",
+     "hot": "129.4万",
      "extra": "热"
     },
     {
      "title": "厄尔尼诺",
      "url": "https://s.weibo.com/weibo?q=%23%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA%23",
-     "hot": "88.2万",
+     "hot": "85.5万",
      "extra": "新"
     },
     {
      "title": "我国成功发射一箭四星",
      "url": "https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E6%88%90%E5%8A%9F%E5%8F%91%E5%B0%84%E4%B8%80%E7%AE%AD%E5%9B%9B%E6%98%9F%23",
-     "hot": "70.3万",
+     "hot": "72.0万",
      "extra": "新"
     },
     {
      "title": "老板让我和分酒器滚出去",
      "url": "https://s.weibo.com/weibo?q=%23%E8%80%81%E6%9D%BF%E8%AE%A9%E6%88%91%E5%92%8C%E5%88%86%E9%85%92%E5%99%A8%E6%BB%9A%E5%87%BA%E5%8E%BB%23",
-     "hot": "56.0万",
+     "hot": "54.9万",
      "extra": ""
     },
     {
      "title": "张晚意邀请马思纯上后会友期",
      "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E6%99%9A%E6%84%8F%E9%82%80%E8%AF%B7%E9%A9%AC%E6%80%9D%E7%BA%AF%E4%B8%8A%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%23",
-     "hot": "47.4万",
+     "hot": "53.6万",
      "extra": "新"
     },
     {
      "title": "许飞厉娜变现路径",
      "url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E5%8F%98%E7%8E%B0%E8%B7%AF%E5%BE%84%23",
-     "hot": "29.1万",
-     "extra": "新"
-    },
-    {
-     "title": "麒麟认领白小纯",
-     "url": "https://s.weibo.com/weibo?q=%23%E9%BA%92%E9%BA%9F%E8%AE%A4%E9%A2%86%E7%99%BD%E5%B0%8F%E7%BA%AF%23",
-     "hot": "29.1万",
-     "extra": "新"
-    },
-    {
-     "title": "两京十五日太子回宫",
-     "url": "https://s.weibo.com/weibo?q=%23%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E5%A4%AA%E5%AD%90%E5%9B%9E%E5%AE%AB%23",
-     "hot": "28.9万",
+     "hot": "27.7万",
      "extra": "新"
     },
     {
      "title": "暖冬",
      "url": "https://s.weibo.com/weibo?q=%23%E6%9A%96%E5%86%AC%23",
-     "hot": "28.8万",
+     "hot": "21.0万",
      "extra": "新"
     },
     {
-     "title": "孙颖莎vs渡边劳拉",
-     "url": "https://s.weibo.com/weibo?q=%23%E5%AD%99%E9%A2%96%E8%8E%8Evs%E6%B8%A1%E8%BE%B9%E5%8A%B3%E6%8B%89%23",
-     "hot": "28.8万",
+     "title": "两京十五日太子回宫",
+     "url": "https://s.weibo.com/weibo?q=%23%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E5%A4%AA%E5%AD%90%E5%9B%9E%E5%AE%AB%23",
+     "hot": "20.8万",
+     "extra": "新"
+    },
+    {
+     "title": "先出发再说综艺",
+     "url": "https://s.weibo.com/weibo?q=%23%E5%85%88%E5%87%BA%E5%8F%91%E5%86%8D%E8%AF%B4%E7%BB%BC%E8%89%BA%23",
+     "hot": "20.1万",
+     "extra": "新"
+    },
+    {
+     "title": "曝iG给了ELK顶薪",
+     "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9DiG%E7%BB%99%E4%BA%86ELK%E9%A1%B6%E8%96%AA%23",
+     "hot": "20.1万",
      "extra": ""
     },
     {
      "title": "女生捡十四万戒指归还后酬谢纠纷",
      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E7%94%9F%E6%8D%A1%E5%8D%81%E5%9B%9B%E4%B8%87%E6%88%92%E6%8C%87%E5%BD%92%E8%BF%98%E5%90%8E%E9%85%AC%E8%B0%A2%E7%BA%A0%E7%BA%B7%23",
-     "hot": "28.7万",
+     "hot": "20.0万",
      "extra": "热"
     },
     {
      "title": "TEC 白小纯",
      "url": "https://s.weibo.com/weibo?q=%23TEC%20%E7%99%BD%E5%B0%8F%E7%BA%AF%23",
-     "hot": "28.6万",
+     "hot": "20.0万",
+     "extra": "新"
+    },
+    {
+     "title": "麒麟认领白小纯",
+     "url": "https://s.weibo.com/weibo?q=%23%E9%BA%92%E9%BA%9F%E8%AE%A4%E9%A2%86%E7%99%BD%E5%B0%8F%E7%BA%AF%23",
+     "hot": "19.9万",
      "extra": "新"
     },
     {
      "title": "娜然拥有传说中可以嫁进豪门的发质",
      "url": "https://s.weibo.com/weibo?q=%23%E5%A8%9C%E7%84%B6%E6%8B%A5%E6%9C%89%E4%BC%A0%E8%AF%B4%E4%B8%AD%E5%8F%AF%E4%BB%A5%E5%AB%81%E8%BF%9B%E8%B1%AA%E9%97%A8%E7%9A%84%E5%8F%91%E8%B4%A8%23",
-     "hot": "28.5万",
+     "hot": "19.9万",
      "extra": "热"
     },
     {
-     "title": "最适合去后会友期戴的项链出现了",
-     "url": "https://s.weibo.com/weibo?q=%23%E6%9C%80%E9%80%82%E5%90%88%E5%8E%BB%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E6%88%B4%E7%9A%84%E9%A1%B9%E9%93%BE%E5%87%BA%E7%8E%B0%E4%BA%86%23",
-     "hot": "28.3万",
-     "extra": ""
-    },
-    {
-     "title": "曝iG给了ELK顶薪",
-     "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9DiG%E7%BB%99%E4%BA%86ELK%E9%A1%B6%E8%96%AA%23",
-     "hot": "28.2万",
-     "extra": ""
+     "title": "木薯 中毒",
+     "url": "https://s.weibo.com/weibo?q=%23%E6%9C%A8%E8%96%AF%20%E4%B8%AD%E6%AF%92%23",
+     "hot": "19.8万",
+     "extra": "热"
     }
    ],
    "error": null
@@ -681,13 +1029,13 @@
     {
      "title": "如何评价湖南初二少年刺伤霸凌者被羁押336天，最终获无罪并获国家赔偿、检察院进村贴公告恢复名誉？",
      "url": "https://www.zhihu.com/question/2109260610127009780",
-     "hot": "2341 万热度",
+     "hot": "2340 万热度",
      "extra": ""
     },
     {
      "title": "成都 34 米人行横道绿灯仅 12 秒，4 级残疾男子加速通过被撞亡，法院判双方同责依据是什么？",
      "url": "https://www.zhihu.com/question/2108257345096659165",
-     "hot": "808 万热度",
+     "hot": "809 万热度",
      "extra": ""
     },
     {
@@ -705,25 +1053,25 @@
     {
      "title": "江苏人民医院一台人形仿真机器人被指吓人，网友称引发「恐怖谷效应」，你怎么看？机器人有必要这么仿真吗？",
      "url": "https://www.zhihu.com/question/2109645395240431801",
-     "hot": "305 万热度",
+     "hot": "306 万热度",
      "extra": ""
     },
     {
      "title": "网约车司机跨37公里送还乘客遗落手机索要100元，收费行为符合法律规定吗？归还遗失物的费用该如何界定？",
      "url": "https://www.zhihu.com/question/2110161846539907822",
-     "hot": "293 万热度",
+     "hot": "294 万热度",
      "extra": ""
     },
     {
      "title": "如果没有牛顿，人类真的得等到2687年甚至是11687年才会发现万有引力吗？",
      "url": "https://www.zhihu.com/question/2109932790330418019",
-     "hot": "253 万热度",
+     "hot": "254 万热度",
      "extra": ""
     },
     {
      "title": "如何看待长城汽车魏建军称销量排名下滑原因是内卷、资本裹挟、财务造假，排第九内心坦然，他们都睡不着觉？",
      "url": "https://www.zhihu.com/question/2110111503013646948",
-     "hot": "247 万热度",
+     "hot": "248 万热度",
      "extra": ""
     },
     {
@@ -735,13 +1083,13 @@
     {
      "title": "如何评价 2027 年度国考行测的题型和难度？你考得怎么样？",
      "url": "https://www.zhihu.com/question/2110286641252103961",
-     "hot": "231 万热度",
+     "hot": "232 万热度",
      "extra": ""
     },
     {
      "title": "Kimi 高级研发工程师唐飞虎宣称将离职，如何看待他的个人选择？",
      "url": "https://www.zhihu.com/question/2110068220581212652",
-     "hot": "228 万热度",
+     "hot": "229 万热度",
      "extra": ""
     },
     {
@@ -779,13 +1127,13 @@
     {
      "title": "匠心护非遗 文脉续新篇",
      "url": "https://www.baidu.com/s?wd=%E5%8C%A0%E5%BF%83%E6%8A%A4%E9%9D%9E%E9%81%97+%E6%96%87%E8%84%89%E7%BB%AD%E6%96%B0%E7%AF%87&sa=fyb_news&rsv_dl=fyb_news",
-     "hot": "790.5万",
+     "hot": "790.4万",
      "extra": "党的十八大以来，我国坚持“保护为主、抢救第一、合理利用、传承发展”的工作方针，推动非遗保护工作在中华大地蓬勃开展，开启了"
     },
     {
      "title": "摊主突然离世后 收款提示音响了一夜",
      "url": "https://www.baidu.com/s?wd=%E6%91%8A%E4%B8%BB%E7%AA%81%E7%84%B6%E7%A6%BB%E4%B8%96%E5%90%8E+%E6%94%B6%E6%AC%BE%E6%8F%90%E7%A4%BA%E9%9F%B3%E5%93%8D%E4%BA%86%E4%B8%80%E5%A4%9C&sa=fyb_news&rsv_dl=fyb_news",
-     "hot": "780.9万",
+     "hot": "780.8万",
      "extra": "近日，湖北一摊主李师傅因意外突然离世。摊主微信群里迅速发起了一场不记名的接力捐款，收款提示音响了一夜。此前，李师傅妻子患"
     },
     {
@@ -797,19 +1145,19 @@
     {
      "title": "神舟飞船这些年都有哪些变化",
      "url": "https://www.baidu.com/s?wd=%E7%A5%9E%E8%88%9F%E9%A3%9E%E8%88%B9%E8%BF%99%E4%BA%9B%E5%B9%B4%E9%83%BD%E6%9C%89%E5%93%AA%E4%BA%9B%E5%8F%98%E5%8C%96&sa=fyb_news&rsv_dl=fyb_news",
-     "hot": "761.9万",
+     "hot": "761.7万",
      "extra": "从1999年神舟一号首次飞行，到今天中外航天员共同乘坐神舟飞船奔赴中国空间站，二十多年来，神舟飞船的外观看起来变化不大，"
     },
     {
      "title": "A股重要调整 明起实施",
      "url": "https://www.baidu.com/s?wd=A%E8%82%A1%E9%87%8D%E8%A6%81%E8%B0%83%E6%95%B4+%E6%98%8E%E8%B5%B7%E5%AE%9E%E6%96%BD&sa=fyb_news&rsv_dl=fyb_news",
-     "hot": "752.2万",
+     "hot": "752.4万",
      "extra": "日前，为加强融资融券逆周期调节，促进融资融券业务健康平稳发展，经中国证监会批准，沪深北交易所发布通知，将融资保证金比例下"
     },
     {
      "title": "烂牙根没拔竟拖成口腔癌",
      "url": "https://www.baidu.com/s?wd=%E7%83%82%E7%89%99%E6%A0%B9%E6%B2%A1%E6%8B%94%E7%AB%9F%E6%8B%96%E6%88%90%E5%8F%A3%E8%85%94%E7%99%8C&sa=fyb_news&rsv_dl=fyb_news",
-     "hot": "742.9万",
+     "hot": "742.7万",
      "extra": "近日，话题“烂牙根没拔竟拖成口腔癌”，引发广泛讨论。此前有网友发帖称，一男子因烂牙根长期未拔且爱侧躺压迫，导致同一位置反"
     },
     {
@@ -821,49 +1169,49 @@
     {
      "title": "年夜饭预订新花样：吃完直接住下",
      "url": "https://www.baidu.com/s?wd=%E5%B9%B4%E5%A4%9C%E9%A5%AD%E9%A2%84%E8%AE%A2%E6%96%B0%E8%8A%B1%E6%A0%B7%EF%BC%9A%E5%90%83%E5%AE%8C%E7%9B%B4%E6%8E%A5%E4%BD%8F%E4%B8%8B&sa=fyb_news&rsv_dl=fyb_news",
-     "hot": "723.3万",
+     "hot": "723.4万",
      "extra": "今年，浙江省多家度假酒店推出“住宿+年夜饭”组合套餐，预订火爆。杭州、湖州、绍兴等地酒店将年夜饭与客房、文旅活动打包，满"
-    },
-    {
-     "title": "胡歌说演员就像动物园里的动物",
-     "url": "https://www.baidu.com/s?wd=%E8%83%A1%E6%AD%8C%E8%AF%B4%E6%BC%94%E5%91%98%E5%B0%B1%E5%83%8F%E5%8A%A8%E7%89%A9%E5%9B%AD%E9%87%8C%E7%9A%84%E5%8A%A8%E7%89%A9&sa=fyb_news&rsv_dl=fyb_news",
-     "hot": "713.8万",
-     "extra": "近日，胡歌分享个人感受，感慨演员和动物园里的动物很像。他表示演员工作与生活难有边界，时常感觉时刻被注视。胡歌坦言曾想离开"
     },
     {
      "title": "运动会100米跨栏以为跨完栏就结束了",
      "url": "https://www.baidu.com/s?wd=%E8%BF%90%E5%8A%A8%E4%BC%9A100%E7%B1%B3%E8%B7%A8%E6%A0%8F%E4%BB%A5%E4%B8%BA%E8%B7%A8%E5%AE%8C%E6%A0%8F%E5%B0%B1%E7%BB%93%E6%9D%9F%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
-     "hot": "704.3万",
+     "hot": "713.7万",
      "extra": "近日，重庆一名女生在运动会上参加100米跨栏比赛，该女生以为跨完栏就结束了，没有跑到终点，最终被其他选手超过。网友：演绎"
     },
     {
      "title": "399元怎么成了打工人买羽绒服的上限",
      "url": "https://www.baidu.com/s?wd=399%E5%85%83%E6%80%8E%E4%B9%88%E6%88%90%E4%BA%86%E6%89%93%E5%B7%A5%E4%BA%BA%E4%B9%B0%E7%BE%BD%E7%BB%92%E6%9C%8D%E7%9A%84%E4%B8%8A%E9%99%90&sa=fyb_news&rsv_dl=fyb_news",
-     "hot": "694.9万",
+     "hot": "704.3万",
      "extra": "近日，399元成打工人买羽绒服的心理价位，正因大家对羽绒服的期待在变得简单。它不必替人撑起多少体面，只要足够暖和，足够轻"
+    },
+    {
+     "title": "《父母爱情》江德福父子三人重聚",
+     "url": "https://www.baidu.com/s?wd=%E3%80%8A%E7%88%B6%E6%AF%8D%E7%88%B1%E6%83%85%E3%80%8B%E6%B1%9F%E5%BE%B7%E7%A6%8F%E7%88%B6%E5%AD%90%E4%B8%89%E4%BA%BA%E9%87%8D%E8%81%9A&sa=fyb_news&rsv_dl=fyb_news",
+     "hot": "695.3万",
+     "extra": "11月28日，《父母爱情》中江德福父子三人的扮演者在戏外重聚，演员郭涛带着剧中两个“儿子”逛吃游玩。时隔10余年，三人补"
     },
     {
      "title": "“20万办篮球二级运动员证”系骗局",
      "url": "https://www.baidu.com/s?wd=%E2%80%9C20%E4%B8%87%E5%8A%9E%E7%AF%AE%E7%90%83%E4%BA%8C%E7%BA%A7%E8%BF%90%E5%8A%A8%E5%91%98%E8%AF%81%E2%80%9D%E7%B3%BB%E9%AA%97%E5%B1%80&sa=fyb_news&rsv_dl=fyb_news",
-     "hot": "685.1万",
+     "hot": "684.9万",
      "extra": "11月28日，河南省球类运动中心发布声明称，网传“20万元代办河南篮球省锦标赛二级运动员证书、预定参赛名额”等均为虚假骗"
     },
     {
      "title": "张凯丽删除92岁母亲肾摘除手术视频",
      "url": "https://www.baidu.com/s?wd=%E5%BC%A0%E5%87%AF%E4%B8%BD%E5%88%A0%E9%99%A492%E5%B2%81%E6%AF%8D%E4%BA%B2%E8%82%BE%E6%91%98%E9%99%A4%E6%89%8B%E6%9C%AF%E8%A7%86%E9%A2%91&sa=fyb_news&rsv_dl=fyb_news",
-     "hot": "675.9万",
+     "hot": "676.2万",
      "extra": "近日，张凯丽方面回应称已删除其92岁母亲肾摘除手术视频。此前张凯丽发布该视频初衷为感谢医疗团队，从未提及老人接受肾移植。"
     },
     {
      "title": "何洁曾不止一次公开吐槽李宇春",
      "url": "https://www.baidu.com/s?wd=%E4%BD%95%E6%B4%81%E6%9B%BE%E4%B8%8D%E6%AD%A2%E4%B8%80%E6%AC%A1%E5%85%AC%E5%BC%80%E5%90%90%E6%A7%BD%E6%9D%8E%E5%AE%87%E6%98%A5&sa=fyb_news&rsv_dl=fyb_news",
-     "hot": "665.5万",
+     "hot": "666.6万",
      "extra": "何洁此前在节目以及采访中曾不止一次公开吐槽李宇春，何洁和李宇春闹掰是因为何洁的婚礼，邀请李宇春没有回复。此外，她还在节目"
     },
     {
      "title": "印小天方辟谣和柳岩结婚传闻",
      "url": "https://www.baidu.com/s?wd=%E5%8D%B0%E5%B0%8F%E5%A4%A9%E6%96%B9%E8%BE%9F%E8%B0%A3%E5%92%8C%E6%9F%B3%E5%B2%A9%E7%BB%93%E5%A9%9A%E4%BC%A0%E9%97%BB&sa=fyb_news&rsv_dl=fyb_news",
-     "hot": "656.5万",
+     "hot": "657.1万",
      "extra": "11月29日，印小天工作室发文辟谣和柳岩结婚：这也太扯了。"
     }
    ],
@@ -877,85 +1225,85 @@
     {
      "title": "陈丹青对谈刘擎：荒于抵达，精于热爱｜【bilibili课堂7周年特辑-夜航船】",
      "url": "https://www.bilibili.com/video/BV1BR1uzxE2C",
-     "hot": "63.0万 播放",
+     "hot": "64.7万 播放",
      "extra": "陈丹青离题而谈"
     },
     {
      "title": "我不仅用了屏障，还修改了Minecraft",
      "url": "https://www.bilibili.com/video/BV1wM1uzZEKe",
-     "hot": "81.0万 播放",
+     "hot": "82.0万 播放",
      "extra": "晓晨Momore"
     },
     {
      "title": "「2027明日方舟：终末地终末回响专场演出-镌宇留声」主题曲制作幕后专访：汉斯·季默｜“星空”与“工业”",
      "url": "https://www.bilibili.com/video/BV1Rs13z9ECY",
-     "hot": "57.9万 播放",
+     "hot": "59.7万 播放",
      "extra": "明日方舟终末地"
     },
     {
      "title": "【独家】牧神记 第111集 神船",
      "url": "https://www.bilibili.com/video/BV1Zh1KzLEj4",
-     "hot": "69.7万 播放",
+     "hot": "69.9万 播放",
      "extra": "哔哩哔哩国创"
     },
     {
      "title": "“有些缘分命中注定”",
      "url": "https://www.bilibili.com/video/BV1KW1HzKENK",
-     "hot": "295.0万 播放",
+     "hot": "295.6万 播放",
      "extra": "我爱吃派大星"
     },
     {
      "title": "deepseek翻唱《One Last Kiss》感谢大肥鱼来到我的世界【AI MV大赛】",
      "url": "https://www.bilibili.com/video/BV1iR1TzmEis",
-     "hot": "30.9万 播放",
+     "hot": "31.2万 播放",
      "extra": "星落落_oi"
     },
     {
      "title": "长得帅就要被网爆么?",
      "url": "https://www.bilibili.com/video/BV11AyUz6E6h",
-     "hot": "358.6万 播放",
+     "hot": "358.8万 播放",
      "extra": "逗比的雀巢"
     },
     {
      "title": "狗熊岭决战",
      "url": "https://www.bilibili.com/video/BV18m1KzeEbi",
-     "hot": "142.8万 播放",
+     "hot": "143.1万 播放",
      "extra": "怎么转身又是"
     },
     {
      "title": "“江 南 负 佳 车”",
      "url": "https://www.bilibili.com/video/BV1xD1sz5EG3",
-     "hot": "94.5万 播放",
+     "hot": "95.0万 播放",
      "extra": "我是县里人"
     },
     {
      "title": "《顶蜂作案》",
      "url": "https://www.bilibili.com/video/BV1BE1pztEjd",
-     "hot": "140.5万 播放",
+     "hot": "140.7万 播放",
      "extra": "伤心欲茄222"
     },
     {
      "title": "饥饿站台",
      "url": "https://www.bilibili.com/video/BV1ev14zAEG1",
-     "hot": "92.5万 播放",
+     "hot": "93.0万 播放",
      "extra": "Pepper_LBJ"
     },
     {
      "title": "当主角过于无敌时，如何制造戏剧张力？【叙事解析/罗小黑/芙莉莲】",
      "url": "https://www.bilibili.com/video/BV13A17zPEDP",
-     "hot": "134.0万 播放",
+     "hot": "134.4万 播放",
      "extra": "萌哒里安"
     },
     {
      "title": "7秒半的视频做1年？陶阿狗君的幕后有多离谱？",
      "url": "https://www.bilibili.com/video/BV1Ci1Az5EsP",
-     "hot": "272.8万 播放",
+     "hot": "273.2万 播放",
      "extra": "影视飓风"
     },
     {
      "title": "我最后问一遍，这照片是你吗？",
      "url": "https://www.bilibili.com/video/BV1YC1KzTELU",
-     "hot": "53.6万 播放",
+     "hot": "53.8万 播放",
      "extra": "摸鱼佬临风"
     },
     {
