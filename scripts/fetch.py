@@ -22,6 +22,7 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
 TIMEOUT = 20
 N = 15  # 每个来源最多条数
+OWNER, _, REPO = os.environ.get("GITHUB_REPOSITORY", "wangyuanpei8-del/daily-hot").partition("/")
 TRANSLATE = os.environ.get("TRANSLATE", "1") == "1"
 
 
@@ -199,7 +200,7 @@ SOURCES = [
     ("nhk", "NHK 主要新闻", "🗾 日本", s_nhk, True),
     ("yahoo_jp", "Yahoo!ニュース 头条", "🗾 日本", s_yahoo_jp, True),
     ("hatena", "はてな 热门书签", "🗾 日本", s_hatena, True),
-    ("trends_jp", "Google 日本热搜", "🗾 日本", s_trends_jp, True),
+    ("trends_jp", "Google 日本热搜", "🗾 日本", s_trends_jp, False),
     ("hn", "Hacker News", "💻 科技", s_hn, True),
     ("github", "GitHub Trending", "💻 科技", s_github_trending, True),
     ("techcrunch", "TechCrunch", "💻 科技", s_techcrunch, True),
@@ -300,7 +301,7 @@ def to_markdown(data, archive_links):
     now = data["updated"]
     lines = [f"# 🌐 每日全球热点 · {data['date']}", "",
              f"> 每天自动抓取国际新闻、日本新闻、科技社区和热搜，最后更新：**{now}（日本时间）**。",
-             "> 🖥️ 网页版更好看：见仓库右侧 About 里的链接。", ""]
+             f"> 🖥️ 网页版更好看：https://{OWNER}.github.io/{REPO}/", ""]
     groups = []
     for s in data["sources"]:
         if s["group"] not in groups:
@@ -394,6 +395,12 @@ def main():
     if TRANSLATE:
         en_items = [i for r, src in zip(results, SOURCES) if src[4] for i in r["items"]]
         add_translations(en_items)
+        for r in results:  # GitHub 仓库名不翻译
+            if r["key"] == "github":
+                for i in r["items"]:
+                    repo = i["url"].split("github.com/")[-1]
+                    if i.get("zh") and "：" in i["zh"]:
+                        i["zh"] = repo + "：" + i["zh"].split("：", 1)[1]
     data = {"date": date, "updated": now.strftime("%Y-%m-%d %H:%M"), "sources": results}
     ok = sum(1 for r in results if r["items"])
     print(f"成功 {ok}/{len(results)} 个来源")
