@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "updated": "2026-11-29 17:01",
+ "updated": "2026-11-29 17:10",
  "sources": [
   {
    "key": "bbc",
@@ -11,91 +11,106 @@
      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "以色列领导对手将举行重要会谈以打破选举僵局"
     },
     {
      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
      "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "“他们只是继续杀人”：前总统谋杀案审判重新开启暴力毒品战争的记忆"
     },
     {
      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
      "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "台湾反对派抵挡北京批评人士保住台北市长职位"
     },
     {
      "title": "Google halts 'illegal construction' of Belgian AI data centre",
      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "谷歌停止“非法建设”比利时人工智能数据中心"
     },
     {
      "title": "Argentina's bid to stop Falklands oil drilling rejected",
      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "阿根廷停止福克兰群岛石油钻探的提议被拒绝"
     },
     {
      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
      "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "缅甸军事袭击婚礼场地和学校造成数十人死亡"
     },
     {
      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
      "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "梅西百货感恩节大游行在历史性推迟后迎来第 100 周年"
     },
     {
      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "无国界医生表示，以色列对加沙医疗诊所的袭击造成两名工作人员死亡"
     },
     {
      "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
      "url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "哥斯达黎加禁止联合国特别报告员入境领奖"
     },
     {
      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "OpenAI 反诉苹果涉嫌窃取商业机密"
     },
     {
      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "阿富汗爆炸造成10名学生死亡、100多人受伤"
     },
     {
      "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
      "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "WWE称澳大利亚摔跤手布朗森·里德去世，享年38岁"
     },
     {
      "title": "Watch: Flight aborts landing at LAX due to earthquake",
      "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "观看：航班因地震而中止在洛杉矶国际机场降落"
     },
     {
      "title": "Severe Thanksgiving storms leave roads flooded and trees fallen",
      "url": "https://www.bbc.co.uk/news/videos/ckvg20y511p4o?at_medium=RSS&at_campaign=rss",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "感恩节严重暴风雨导致道路被淹、树木倒塌"
     },
     {
      "title": "'It's impossible': Spain's young people on housing ahead of Sunday's election",
      "url": "https://www.bbc.co.uk/news/videos/cm9w9y8947xqo?at_medium=RSS&at_campaign=rss",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "“这是不可能的”：西班牙年轻人在周日大选前讨论住房问题"
     }
    ],
    "error": null
@@ -109,91 +124,106 @@
      "title": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
      "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "西班牙极右翼可能在周日的选举中取得突破：需要了解什么"
     },
     {
      "title": "Afrikaners Cry Foul Over White Supremacy Accusations",
      "url": "https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "南非荷兰人对白人至上主义指控大喊大叫"
     },
     {
      "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
      "url": "https://www.nytimes.com/2026/11/29/world/asia/india-youth-jobs-exams-protests-jharkhand.html",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "她花了很多年才在印度找到一份政府工作。然后它被取消了。"
     },
     {
      "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
      "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "内塔尼亚胡在压力下在联合政府中提供竞争领先优势"
     },
     {
      "title": "Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror",
      "url": "https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "从臭名昭著的叙利亚监狱获释，但仍被恐怖所困"
     },
     {
      "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
      "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "乌克兰的深度打击在俄罗斯及其他地区的规模和范围不断扩大"
     },
     {
      "title": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
      "url": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "北京的批评者在台湾关键市长选举中落败"
     },
     {
      "title": "Canada’s Arctic Reservists Know the Land. Fewer Young People Do.",
      "url": "https://www.nytimes.com/2026/11/28/world/canada/canada-rangers-quebec-arctic-military.html",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "加拿大的北极预备役军人了解这片土地。这样做的年轻人越来越少。"
     },
     {
      "title": "Spain’s Election Could Oust Sánchez, a Left-Wing Hero Abroad",
      "url": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "西班牙大选可能会驱逐海外左翼英雄桑切斯"
     },
     {
      "title": "Argentina Ramps Up Its Claim to the Falklands. Here’s What to Know.",
      "url": "https://www.nytimes.com/article/falkland-islands-trump-uk-argentina-malvinas.html",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "阿根廷加大对福克兰群岛的主权声索。以下是您需要了解的内容。"
     },
     {
      "title": "Violent Protests in Albania: What to Know",
      "url": "https://www.nytimes.com/2026/10/17/world/europe/albania-protests-what-to-know.html",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "阿尔巴尼亚的暴力抗议：须知"
     },
     {
      "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
      "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "无国界医生组织称以色列罢工导致加沙诊所两名工人死亡"
     },
     {
      "title": "FIFA May Scrap the Peace Prize It Gave to Trump",
      "url": "https://www.nytimes.com/2026/11/28/world/europe/fifa-peace-prize-trump-infantino.html",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "国际足联可能会废除授予特朗普的和平奖"
     },
     {
      "title": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say",
      "url": "https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "官员称极右义务警员加剧了法国的骚乱"
     },
     {
-     "title": "Plaque by Plaque, Russia Erases the Memory of the Gulag’s Horrors",
-     "url": "https://www.nytimes.com/2026/11/27/world/europe/russia-gulag-memory.html",
+     "title": "Retail Therapy",
+     "url": "https://www.nytimes.com/2026/11/28/briefing/retail-therapy.html",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "零售疗法"
     }
    ],
    "error": null
@@ -207,91 +237,106 @@
      "title": "Mad about mara: the DIY dance movement helping young Nigerians escape the daily grind",
      "url": "https://www.theguardian.com/world/2026/nov/27/mad-about-mara-the-diy-dance-movement-helping-young-nigerians-escape-the-daily-grind",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "为玛拉而疯狂：DIY 舞蹈运动帮助尼日利亚年轻人摆脱日常琐事"
     },
     {
      "title": "‘I’m no longer a UAE official’: UN hopeful Lana Nusseibeh tries to shake off Sudan record",
      "url": "https://www.theguardian.com/world/2026/nov/26/lana-nusseibeh-uae-sudan-un-secretary-general",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "“我不再是阿联酋官员”：联合国候选人拉娜·努赛贝试图摆脱苏丹记录"
     },
     {
      "title": "At least 31 killed as fuel tanker crash ignites large fire on Cairo highway",
      "url": "https://www.theguardian.com/world/2026/nov/25/people-killed-fuel-tanker-crash-ignites-large-fire-cairo-highway",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "开罗高速公路油罐车相撞引发大火 至少31人死亡"
     },
     {
      "title": "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
      "url": "https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "瑞士游客在喀麦隆被大象杀死，英国人和美国人受伤"
     },
     {
      "title": "Sri Lankan asylum seeker killed himself after being sent by UK to Eswatini",
      "url": "https://www.theguardian.com/uk-news/2026/nov/25/sri-lanka-asylum-seeker-convicted-sexual-assault-uk-kills-himself-eswatini",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "斯里兰卡寻求庇护者被英国送往斯威士兰后自杀"
     },
     {
      "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
      "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "厄尔尼诺现象严重，秘鲁和厄瓜多尔河流泛滥"
     },
     {
      "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
      "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "哥斯达黎加禁止联合国巴勒斯坦领土问题报告员入境"
     },
     {
      "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
      "url": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "特朗普的镇压行动粉碎了美国对因气候危机而流离失所的危地马拉人的希望"
     },
     {
      "title": "Argentina fails to block oil drilling off Falkland Islands",
      "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "阿根廷未能阻止福克兰群岛附近的石油钻探"
     },
     {
      "title": "‘Abusive and insulting to Canadians’: campaign to oust US ambassador presented to parliament",
      "url": "https://www.theguardian.com/world/2026/nov/27/pete-hoekstra-canada-us-ambassador-petition",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "“辱骂和侮辱加拿大人”：向议会提出驱逐美国大使的运动"
     },
     {
      "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
      "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "国际刑事法院开始审判罗德里戈·杜特尔特，菲律宾前总统面临反人类罪指控"
     },
     {
      "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
      "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "“民主的胜利”：台湾执政党取得十年来最好成绩"
     },
     {
      "title": "New Zealand election: final results show ruling coalition needs minor party to govern",
      "url": "https://www.theguardian.com/world/2026/nov/27/new-zealand-nz-election-2026-final-results",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "新西兰大选：最终结果显示执政联盟需要小党执政"
     },
     {
      "title": "Threat from China looms large over Taiwan’s local elections",
      "url": "https://www.theguardian.com/world/2026/nov/27/threat-from-china-looms-large-over-taiwan-local-elections",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "台湾地方选举面临来自中国的巨大威胁"
     },
     {
      "title": "China reserves right to take ‘necessary measures’ after Trump’s new tariff proposals",
      "url": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "特朗普提出新关税建议后，中国保留采取“必要措施”的权利"
     }
    ],
    "error": null
@@ -305,43 +350,50 @@
      "title": "台風13号 影響は長時間続く 警戒を 台風15号の動きは?",
      "url": "http://www3.nhk.or.jp/news/html/20260808/k10015199841000.html",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "13号台风：影响持续时间较长。当心。 15号台风的动向如何？"
     },
     {
      "title": "北日本と東日本中心 9日も大気の状態が非常に不安定の見込み",
      "url": "http://www3.nhk.or.jp/news/html/20260808/k10015200211000.html",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "预计9日大气状况仍将极其不稳定，主要是日本北部和东部地区。"
     },
     {
      "title": "愛知県内で水難事故相次ぐ 2人死亡",
      "url": "http://www3.nhk.or.jp/news/html/20260808/k10015200261000.html",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "爱知县发生连环水事故 两人死亡"
     },
     {
      "title": "熊本地震 10年前の地震と隣り合う領域で発生か 専門家分析",
      "url": "http://www3.nhk.or.jp/news/html/20260808/k10015200121000.html",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "熊本地震：是否发生在10年前地震的邻近地区？专家分析"
     },
     {
      "title": "ラグビーリーグワン フィジー出身選手が死亡 熱中症疑いで搬送",
      "url": "http://www3.nhk.or.jp/news/html/20260808/k10015200291000.html",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "橄榄球联盟一名斐济球员因疑似中暑在转运途中死亡"
     },
     {
      "title": "「韓国サッカー協会が外国人審判員に性的接待」韓国メディア",
      "url": "http://www3.nhk.or.jp/news/html/20260808/k10015200271000.html",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "“韩国足协向外国裁判提供性娱乐”韩媒"
     },
     {
      "title": "イチローさん マリナーズOBのホームラン競争でファンわかせる",
      "url": "http://www3.nhk.or.jp/news/html/20260808/k10015200331000.html",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "一郎通过水手队校友的本垒打比赛让球迷兴奋不已"
     }
    ],
    "error": null
@@ -355,49 +407,57 @@
      "title": "与野党 消費減税法案巡り攻防激化",
      "url": "https://news.yahoo.co.jp/pickup/6604426?source=rss",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "朝野围绕消费税减免法案展开激烈争斗"
     },
     {
      "title": "出産費用の無償化 一律価格が焦点",
      "url": "https://news.yahoo.co.jp/pickup/6604409?source=rss",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "分娩费用全免，专注平价"
     },
     {
      "title": "宮城の山中に2遺体 別々に死亡か",
      "url": "https://news.yahoo.co.jp/pickup/6604399?source=rss",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "宫城山区发现两具尸体，可能是分别死亡？"
     },
     {
      "title": "通報後に路上の女性ひかれる 死亡",
      "url": "https://news.yahoo.co.jp/pickup/6604423?source=rss",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "女子报案后当街被撞身亡"
     },
     {
      "title": "「ドパ親」自覚 スマホ離れられず",
      "url": "https://news.yahoo.co.jp/pickup/6604419?source=rss",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "有自我意识的父母不能离开她的智能手机"
     },
     {
      "title": "なでしこJ 痛恨のオウンゴール2発",
      "url": "https://news.yahoo.co.jp/pickup/6604424?source=rss",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "Nadeshiko J：2个痛苦的乌龙球"
     },
     {
      "title": "宮武学さん死去 3校8度甲子園導く",
      "url": "https://news.yahoo.co.jp/pickup/6604417?source=rss",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "宫武学去世，带领3所学校8次前往甲子园"
     },
     {
      "title": "出口夏希 漢字間違えて照れ笑い",
      "url": "https://news.yahoo.co.jp/pickup/6604407?source=rss",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "口口夏希写错汉字后害羞地笑了"
     }
    ],
    "error": null
@@ -411,91 +471,106 @@
      "title": "会計事務所勤務の私が感じる富裕層との格差｜たけ",
      "url": "https://note.com/take1029tomar/n/necbf91c49751",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "作为一个在会计师事务所工作的人，我感受到了富人与富人之间的差距｜以"
     },
     {
      "title": "ルールを増やすな、検証を自動化しろ",
      "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "不添加更多规则，自动验证"
     },
     {
      "title": "一億総“標的”時代　Googleアカウントを「高度な保護」で死守する",
      "url": "https://www.watch.impress.co.jp/docs/topic/2158618.html",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "“针对”一亿人的时代，用“高级保护”保护你的Google账户"
     },
     {
      "title": "光が遅すぎて困るという話、星間通信でのタイムラグがわかりやすいが、半導体周りでも課題になる。 今主流のPC用CPUの周波数が5GHz、計算の間隔が0.2ナノ秒。この間に光は6cmしか進めないため、計算結果を置いておくメモリはこの空間内にないといけない。物理的に。→「そりゃそうだわ、深く考えてなかったけど」",
      "url": "https://posfie.com/@kalofollow/p/A3KLKTQ",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "很容易理解，星际通信中的时滞是一个问题，因为光太慢了，但这也是半导体领域的一个问题。目前主流PC CPU频率为5GHz，计算间隔为0.2纳秒。在此期间，光仅传播6厘米，因此存储计算结果的存储器必须在这个空间内。身体上。 →“是啊，我还真没想过。”"
     },
     {
      "title": "『マインクラフト』で「地球丸ごと1/1スケールで再現」するマルチサーバーが出現。推定“約2ペタバイト”の巨大忠実マップ、みんなの自宅もある - AUTOMATON",
      "url": "https://automaton-media.com/articles/newsjp/20261128-481441/",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "Minecraft 中出现了以 1/1 比例再现整个地球的多服务器。巨大的忠实地图估计约为 2 PB，包括每个人的家 - AUTOMATON"
     },
     {
      "title": "価格.comのAI駆動による全面刷新の現在地と振り返り",
      "url": "https://speakerdeck.com/tkyowa/kakaku-com-ai-driven-system-renewal-202611?slide=41",
      "hot": "",
-     "extra": ""
-    },
-    {
-     "title": "「引くに引けない状況では…」とヤバそうな事例に見える価格.comの全面刷新、「約960万行のレガシーシステム」を作り直す難しさが伝わってくる",
-     "url": "https://togetter.com/li/2776191",
-     "hot": "",
-     "extra": ""
-    },
-    {
-     "title": "ウクライナの高校2年生、GPS不要のAIドローン自動操縦システムを開発。ゼレンスキー大統領が栄誉賞授与 | テクノエッジ TechnoEdge",
-     "url": "https://www.techno-edge.net/article/2026/11/28/5843.html",
-     "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "卡卡库AI驱动全面改造现状与回顾"
     },
     {
      "title": "10年以上、睡眠に課金してきた私の暫定ベスト。｜ハヤカワ五味",
      "url": "https://note.com/hayakawagomi/n/n682bacc31330",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "这是我为睡眠付费 10 多年后的临时最好成绩。 ｜早川五味"
+    },
+    {
+     "title": "「引くに引けない状況では…」とヤバそうな事例に見える価格.comの全面刷新、「約960万行のレガシーシステム」を作り直す難しさが伝わってくる",
+     "url": "https://togetter.com/li/2776191",
+     "hot": "",
+     "extra": "",
+     "zh": "Kakaku.com的彻底检修，看似一个危险的案例，说“在无法逆转的情况下……”，传达了重建“约960万行的遗留系统”的难度。"
+    },
+    {
+     "title": "ウクライナの高校2年生、GPS不要のAIドローン自動操縦システムを開発。ゼレンスキー大統領が栄誉賞授与 | テクノエッジ TechnoEdge",
+     "url": "https://www.techno-edge.net/article/2026/11/28/5843.html",
+     "hot": "",
+     "extra": "",
+     "zh": "乌克兰一名高中二年级学生开发出不需要GPS的AI无人机自动驾驶系统。泽连斯基总统授予荣誉奖|技术边缘 技术边缘"
     },
     {
      "title": "「風船おじさん」は「自分で紐を切って飛び立った」…ファンタジー号で米国を目指した52歳男性、生存を信じる妻が出し続けた捜索願 | デイリー新潮",
      "url": "https://www.dailyshincho.jp/article/2026/11280800/",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "「气球大叔」「自己割断绳子起飞」……乘坐幻想号前往美国的52岁男子，相信自己能活下来的妻子继续寻找他 |每日新潮"
     },
     {
      "title": "プレミアムライトノベルの冒頭を小説編集の経験者が添削したらどうなるか",
      "url": "https://anond.hatelabo.jp/20261128222311",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "如果一位经验丰富的小说编辑修改了一本优质轻小说的开头，会发生什么？"
     },
     {
      "title": "店員「紅茶はストレートですか？ミルク、レモンご希望ですか？」私「ミルクってクリープとかですか？牛乳ですか？」店員「牛乳です」私「じゃあミルクで」",
      "url": "https://togetter.com/li/2776322",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "店员：“茶是纯茶吗？”你想要牛奶还是柠檬？” 我：“牛奶令人毛骨悚然吗？牛奶？” 店员：“牛奶。” 我：“那么，牛奶。”"
     },
     {
      "title": "キノコの炊き込みごはん〜鳥羽シェフ神レシピの頂点、炊飯器に天照大神が降臨した - 食いだおれ白書",
      "url": "https://food-war-bible.hatenablog.jp/entry/toba-kinoko-rice",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "蘑菇饭 - 鸟羽厨师神菜巅峰之作，天照降临电饭锅 - 食倒白皮书"
+    },
+    {
+     "title": "海外旅行者が「日本旅行は宿に入ってからが本当の始まり」とコンビニ飯の写真を投稿→日本でドラッグが他の国と比べて流行らないのは飯がうますぎるからなのでは？",
+     "url": "https://togetter.com/li/2776353",
+     "hot": "",
+     "extra": "",
+     "zh": "一位海外游客贴出一张便利店食物的照片，并说道：“真正的日本之旅，从进入酒店的那一刻起就开始了。” → 日本毒品不像其他国家那么受欢迎，原因不就是因为食物太美味了吗？"
     },
     {
      "title": "弱者オタクの逃げ場はついに無くなった",
      "url": "https://anond.hatelabo.jp/20261129100138",
      "hot": "",
-     "extra": ""
-    },
-    {
-     "title": "リファクタリング再入門 - AI時代の価値考察",
-     "url": "https://speakerdeck.com/nagise/2026-jjug-ccc-fall",
-     "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "弱者终于无路可逃。"
     }
    ],
    "error": null
@@ -506,64 +581,74 @@
    "group": "🗾 日本",
    "items": [
     {
+     "title": "ヒコロヒー",
+     "url": "https://www.google.com/search?q=%E3%83%92%E3%82%B3%E3%83%AD%E3%83%92%E3%83%BC",
+     "hot": "500+ 次搜索",
+     "extra": "吉瀬美智子＞子どもと行く「スシロー」で「いつも頼む」すしネタを明かす 吉瀬流チョイスがテレビ番組で明らかに（毎日キレイ）",
+     "zh": "彦"
+    },
+    {
+     "title": "二宮和也",
+     "url": "https://www.google.com/search?q=%E4%BA%8C%E5%AE%AE%E5%92%8C%E4%B9%9F",
+     "hot": "500+ 次搜索",
+     "extra": "",
+     "zh": "二宫和也"
+    },
+    {
+     "title": "熊本 対 fc大阪",
+     "url": "https://www.google.com/search?q=%E7%86%8A%E6%9C%AC%20%E5%AF%BE%20fc%E5%A4%A7%E9%98%AA",
+     "hot": "500+ 次搜索",
+     "extra": "11月29日（日） 明治安田J3リーグ 第20節 vs.ロアッソ熊本 試合情報",
+     "zh": "熊本 vs 大阪FC"
+    },
+    {
      "title": "石川昂弥",
      "url": "https://www.google.com/search?q=%E7%9F%B3%E5%B7%9D%E6%98%82%E5%BC%A5",
      "hot": "100+ 次搜索",
-     "extra": ""
+     "extra": "",
+     "zh": "石川宏也"
     },
     {
      "title": "persita vs persib bandung",
      "url": "https://www.google.com/search?q=persita%20vs%20persib%20bandung",
-     "hot": "200+ 次搜索",
-     "extra": "Prediksi Line Up Persita vs Persib Hari Ini: Igor Tolic Balik Main 4-3-3, Adam Alis dan Marc Klok Jadi Kunci Lini Tengah"
+     "hot": "500+ 次搜索",
+     "extra": "Prediksi Line Up Persita vs Persib Hari Ini: Igor Tolic Balik Main 4-3-3, Adam Alis dan Marc Klok Jadi Kunci Lini Tengah",
+     "zh": "佩西塔 vs 万隆佩西布历史战绩"
     },
     {
      "title": "関優太",
      "url": "https://www.google.com/search?q=%E9%96%A2%E5%84%AA%E5%A4%AA",
      "hot": "500+ 次搜索",
-     "extra": ""
+     "extra": "",
+     "zh": "关雄太"
+    },
+    {
+     "title": "堤聖也",
+     "url": "https://www.google.com/search?q=%E5%A0%A4%E8%81%96%E4%B9%9F",
+     "hot": "200+ 次搜索",
+     "extra": "増田陸vs堤聖也の見どころ｜3年越しの雪辱か、無敗の前王者の王座奪還か（スポーティングニュース日本版）",
+     "zh": "堤圣也"
     },
     {
      "title": "東京大賞典",
      "url": "https://www.google.com/search?q=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E8%B3%9E%E5%85%B8",
      "hot": "200+ 次搜索",
-     "extra": "横浜流星さんが東京大賞典の新CMに出演！ 中島美嘉さんの新曲で年末の大一番を彩る（スポーティングニュース日本版）"
-    },
-    {
-     "title": "堤聖也",
-     "url": "https://www.google.com/search?q=%E5%A0%A4%E8%81%96%E4%B9%9F",
-     "hot": "100+ 次搜索",
-     "extra": "増田陸vs堤聖也の見どころ｜3年越しの雪辱か、無敗の前王者の王座奪還か（スポーティングニュース日本版）"
+     "extra": "横浜流星さんが東京大賞典の新CMに出演！ 中島美嘉さんの新曲で年末の大一番を彩る（スポーティングニュース日本版）",
+     "zh": "东京大奖"
     },
     {
      "title": "安青錦新大",
      "url": "https://www.google.com/search?q=%E5%AE%89%E9%9D%92%E9%8C%A6%E6%96%B0%E5%A4%A7",
-     "hot": "500+ 次搜索",
-     "extra": "「豊昇龍」の9勝を“評価する声”に疑問、「大の里」には落ち着きがあった…横綱中心のV争いは理想だが来年も混戦必至【音羽山親方の九州場所総括】（デイリー新潮）"
+     "hot": "1000+ 次搜索",
+     "extra": "「豊昇龍」の9勝を“評価する声”に疑問、「大の里」には落ち着きがあった…横綱中心のV争いは理想だが来年も混戦必至【音羽山親方の九州場所総括】（デイリー新潮）",
+     "zh": "安青锦新大"
     },
     {
      "title": "春高校バレー 2027",
      "url": "https://www.google.com/search?q=%E6%98%A5%E9%AB%98%E6%A0%A1%E3%83%90%E3%83%AC%E3%83%BC%202027",
      "hot": "500+ 次搜索",
-     "extra": "速報＞春高バレー 福島県代表の相馬、郡山女大付の対戦相手決まる（福島民報）"
-    },
-    {
-     "title": "佐藤浩市",
-     "url": "https://www.google.com/search?q=%E4%BD%90%E8%97%A4%E6%B5%A9%E5%B8%82",
-     "hot": "500+ 次搜索",
-     "extra": "井ノ原が白髪姿披露 ドラマ主演"
-    },
-    {
-     "title": "高円宮杯 jfa u-18サッカープリンスリーグ",
-     "url": "https://www.google.com/search?q=%E9%AB%98%E5%86%86%E5%AE%AE%E6%9D%AF%20jfa%20u-18%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E3%83%97%E3%83%AA%E3%83%B3%E3%82%B9%E3%83%AA%E3%83%BC%E3%82%B0",
-     "hot": "500+ 次搜索",
-     "extra": "【プレミアプレーオフ】新たに2チームがプレミアPO出場権を獲得（高校サッカードットコム）"
-    },
-    {
-     "title": "マリノス 試合",
-     "url": "https://www.google.com/search?q=%E3%83%9E%E3%83%AA%E3%83%8E%E3%82%B9%20%E8%A9%A6%E5%90%88",
-     "hot": "100+ 次搜索",
-     "extra": "11/29（日）F・マリノス ホリデーマーケット開催！"
+     "extra": "速報＞春高バレー 福島県代表の相馬、郡山女大付の対戦相手決まる（福島民報）",
+     "zh": "2027 年春季高中排球"
     }
    ],
    "error": null
@@ -576,92 +661,107 @@
     {
      "title": "Audible removes download option for purchased audiobooks",
      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-     "hot": "1300 分",
-     "extra": "481 评论 · [讨论](https://news.ycombinator.com/item?id=50676723)"
+     "hot": "1306 分",
+     "extra": "481 评论 · [讨论](https://news.ycombinator.com/item?id=50676723)",
+     "zh": "Audible 删除了已购买有声读物的下载选项"
     },
     {
      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-     "hot": "962 分",
-     "extra": "375 评论 · [讨论](https://news.ycombinator.com/item?id=50676390)"
+     "hot": "963 分",
+     "extra": "375 评论 · [讨论](https://news.ycombinator.com/item?id=50676390)",
+     "zh": "任务框架会改变克劳德代码的工作方式吗？初步研究"
     },
     {
      "title": "Silently degrading the model's capabilities is sabotage",
      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-     "hot": "801 分",
-     "extra": "324 评论 · [讨论](https://news.ycombinator.com/item?id=50678901)"
+     "hot": "807 分",
+     "extra": "327 评论 · [讨论](https://news.ycombinator.com/item?id=50678901)",
+     "zh": "默默地降低模型的能力是破坏行为"
     },
     {
      "title": "Show HN: I made a tiny live replica of SFO",
      "url": "https://tinysfo.com/",
-     "hot": "447 分",
-     "extra": "128 评论 · [讨论](https://news.ycombinator.com/item?id=50681616)"
+     "hot": "449 分",
+     "extra": "130 评论 · [讨论](https://news.ycombinator.com/item?id=50681616)",
+     "zh": "Show HN：我做了一个 SFO 的小型实时复制品"
     },
     {
      "title": "Gmail \"Send as\" ends January 2027",
      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-     "hot": "396 分",
-     "extra": "217 评论 · [讨论](https://news.ycombinator.com/item?id=50681509)"
+     "hot": "402 分",
+     "extra": "222 评论 · [讨论](https://news.ycombinator.com/item?id=50681509)",
+     "zh": "Gmail“发送方式”将于 2027 年 1 月结束"
     },
     {
      "title": "The importance of understanding what the fuck is going on",
      "url": "https://blog.jsbarretto.com/post/understanding",
-     "hot": "330 分",
-     "extra": "195 评论 · [讨论](https://news.ycombinator.com/item?id=50682381)"
+     "hot": "340 分",
+     "extra": "197 评论 · [讨论](https://news.ycombinator.com/item?id=50682381)",
+     "zh": "了解到底发生了什么很重要"
     },
     {
      "title": "PocketBase has moved off GitHub",
      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-     "hot": "296 分",
-     "extra": "128 评论 · [讨论](https://news.ycombinator.com/item?id=50682659)"
+     "hot": "299 分",
+     "extra": "131 评论 · [讨论](https://news.ycombinator.com/item?id=50682659)",
+     "zh": "PocketBase 已从 GitHub 上移出"
     },
     {
      "title": "Computer Disease (2020)",
      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-     "hot": "236 分",
-     "extra": "90 评论 · [讨论](https://news.ycombinator.com/item?id=50679708)"
+     "hot": "237 分",
+     "extra": "91 评论 · [讨论](https://news.ycombinator.com/item?id=50679708)",
+     "zh": "电脑病 (2020)"
     },
     {
      "title": "Attention Kmart shoppers – music played over the store PA",
      "url": "https://www.attentionshoppers.net/",
-     "hot": "229 分",
-     "extra": "62 评论 · [讨论](https://news.ycombinator.com/item?id=50684400)"
+     "hot": "233 分",
+     "extra": "64 评论 · [讨论](https://news.ycombinator.com/item?id=50684400)",
+     "zh": "凯马特购物者请注意——商店 PA 播放音乐"
     },
     {
      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-     "hot": "190 分",
-     "extra": "121 评论 · [讨论](https://news.ycombinator.com/item?id=50680175)"
+     "hot": "192 分",
+     "extra": "121 评论 · [讨论](https://news.ycombinator.com/item?id=50680175)",
+     "zh": "里氏 5.0 级地震 - 加利福尼亚州曼哈顿海滩西南 5 公里"
     },
     {
      "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
      "url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
-     "hot": "106 分",
-     "extra": "39 评论 · [讨论](https://news.ycombinator.com/item?id=50637487)"
+     "hot": "107 分",
+     "extra": "39 评论 · [讨论](https://news.ycombinator.com/item?id=50637487)",
+     "zh": "Rez Dreamcast，它的原型：当迷幻游戏来到游戏机时"
     },
     {
      "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
      "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
-     "hot": "100 分",
-     "extra": "26 评论 · [讨论](https://news.ycombinator.com/item?id=50658063)"
+     "hot": "102 分",
+     "extra": "26 评论 · [讨论](https://news.ycombinator.com/item?id=50658063)",
+     "zh": "从 PostgreSQL 18 升级到 19 时会发生什么变化"
     },
     {
      "title": "Show HN: Archive95, an independent archive of the early web",
      "url": "https://archive95.net/",
-     "hot": "100 分",
-     "extra": "14 评论 · [讨论](https://news.ycombinator.com/item?id=50682132)"
+     "hot": "102 分",
+     "extra": "14 评论 · [讨论](https://news.ycombinator.com/item?id=50682132)",
+     "zh": "Show HN：Archive95，早期网络的独立存档"
     },
     {
      "title": "Optimizing Rustc's next trait solver",
      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-     "hot": "94 分",
-     "extra": "6 评论 · [讨论](https://news.ycombinator.com/item?id=50641990)"
+     "hot": "96 分",
+     "extra": "7 评论 · [讨论](https://news.ycombinator.com/item?id=50641990)",
+     "zh": "优化 Rustc 的下一个特征求解器"
     },
     {
-     "title": "Tilapia are multi-jawed monsters",
-     "url": "https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/",
-     "hot": "79 分",
-     "extra": "24 评论 · [讨论](https://news.ycombinator.com/item?id=50642567)"
+     "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+     "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+     "hot": "82 分",
+     "extra": "31 评论 · [讨论](https://news.ycombinator.com/item?id=50683972)",
+     "zh": "服务器机房里的大象：> 50% 的 WordPress 网站运行 PHP，Jan 已停产"
     }
    ],
    "error": null
@@ -675,19 +775,22 @@
      "title": "elementalsouls/Claude-BugHunter：A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
      "url": "https://github.com/elementalsouls/Claude-BugHunter",
      "hot": "今日 +1,367 ⭐",
-     "extra": "Python"
+     "extra": "Python",
+     "zh": "elementalsoouls/Claude-BugHunter：用于错误搜寻和外部红队工作的 Claude Code 技能包 - 85 项技能、16 个斜线命令、涵盖 24 个核心漏洞类别的 681 个披露报告模式，以及企业身份 + 基础设施攻击矩阵。"
     },
     {
      "title": "obra/superpowers：An agentic skills framework & software development methodology that works.",
      "url": "https://github.com/obra/superpowers",
      "hot": "今日 +819 ⭐",
-     "extra": "Shell"
+     "extra": "Shell",
+     "zh": "obra/superpowers：一种有效的代理技能框架和软件开发方法。"
     },
     {
      "title": "HKUDS/CLI-Anything：\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
      "url": "https://github.com/HKUDS/CLI-Anything",
      "hot": "今日 +561 ⭐",
-     "extra": "Python"
+     "extra": "Python",
+     "zh": "HKUDS/CLI-Anything：“CLI-Anything：使所有软件代理原生” -- CLI-Hub：https://clianything.cc/"
     },
     {
      "title": "jingyaogong/minimind：🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
@@ -699,61 +802,71 @@
      "title": "cursor/plugins：Cursor plugin specification and official plugins",
      "url": "https://github.com/cursor/plugins",
      "hot": "今日 +215 ⭐",
-     "extra": "TypeScript"
+     "extra": "TypeScript",
+     "zh": "Cursor/plugins：光标插件规范和官方插件"
     },
     {
      "title": "firecrawl/firecrawl：Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
      "url": "https://github.com/firecrawl/firecrawl",
      "hot": "今日 +717 ⭐",
-     "extra": "TypeScript"
+     "extra": "TypeScript",
+     "zh": "firecrawl/firecrawl：知识基础设施，让您的代理更聪明。通过一个 API 搜索、抓取和访问 550 多个数据提供商。"
     },
     {
      "title": "nginx/nginx：The official NGINX Open Source repository.",
      "url": "https://github.com/nginx/nginx",
      "hot": "今日 +135 ⭐",
-     "extra": "C"
+     "extra": "C",
+     "zh": "nginx/nginx：官方 NGINX 开源存储库。"
     },
     {
      "title": "openvinotoolkit/openvino：OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
      "url": "https://github.com/openvinotoolkit/openvino",
      "hot": "今日 +113 ⭐",
-     "extra": "C++"
+     "extra": "C++",
+     "zh": "openvinotoolkit/openvino：OpenVINO™是一个用于优化和部署AI推理的开源工具包"
     },
     {
      "title": "cathrynlavery/diagram-design：Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
      "url": "https://github.com/cathrynlavery/diagram-design",
      "hot": "今日 +495 ⭐",
-     "extra": "HTML"
+     "extra": "HTML",
+     "zh": "cathrynlavery/diagram-design：Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑图设计。 52 种图表类型。独立的 HTML + SVG。没有阴影。没有美人鱼污水。"
     },
     {
      "title": "mvanhorn/last30days-skill：AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
      "url": "https://github.com/mvanhorn/last30days-skill",
      "hot": "今日 +513 ⭐",
-     "extra": "Python"
+     "extra": "Python",
+     "zh": "mvanhorn/last30days-skill：人工智能代理技能，研究 Reddit、X、YouTube、HN、Polymarket 和网络上的任何主题 - 然后综合一个有依据的摘要"
     },
     {
      "title": "google-labs-code/stitch-skills：A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
      "url": "https://github.com/google-labs-code/stitch-skills",
      "hot": "今日 +293 ⭐",
-     "extra": "TypeScript"
+     "extra": "TypeScript",
+     "zh": "google-labs-code/stitch-skills：旨在与 Stitch MCP 服务器配合使用的代理技能库。每个技能都遵循 Agent Skills 开放标准，以便与 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理兼容。"
     },
     {
      "title": "mjmirza/app-store-compliance：Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
      "url": "https://github.com/mjmirza/app-store-compliance",
      "hot": "今日 +908 ⭐",
-     "extra": "Shell"
+     "extra": "Shell",
+     "zh": "mjmirza/app-store-compliance：避免常见的 App Store 和 Google Play 拒绝。开放的剧本和提交前保护，包含 128 个记录的拒绝模式和修复、隐私清单和数据安全检查、117 个跟踪的截止日期（欧盟人工智能法案、DSA、COPPA、年龄法）以及人工智能编码代理的技能。"
     },
     {
      "title": "Tracer-Cloud/opensre：The open-source agent for CI/CD reliability.",
      "url": "https://github.com/Tracer-Cloud/opensre",
      "hot": "今日 +272 ⭐",
-     "extra": "Python"
+     "extra": "Python",
+     "zh": "Tracer-Cloud/opensre：CI/CD可靠性的开源代理。"
     },
     {
      "title": "toeverything/AFFiNE：There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
      "url": "https://github.com/toeverything/AFFiNE",
      "hot": "今日 +498 ⭐",
-     "extra": "TypeScript"
+     "extra": "TypeScript",
+     "zh": "toeverything/AFFiNE：不止Notion和Miro。 AFFiNE（发音为 [ə‘fain]）是一个集规划、分类和创建于一体的下一代知识库。隐私第一、开源、可定制且随时可用。"
     },
     {
      "title": "XiaoYouChR/Ghost-Downloader-3：The only downloader you need. 下载器的集大成者。",
@@ -773,91 +886,106 @@
      "title": "Iran reportedly used Starlink in military operations against U.S.",
      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "据报道，伊朗在针对美国的军事行动中使用了星链"
     },
     {
      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "人类否认克劳德“受过破坏工作的训练”"
     },
     {
      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "OpenAI 的新反诉指控苹果“非法向供应商施压”"
     },
     {
      "title": "This new sports app is designed specifically for women’s sports",
      "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "这款新的运动应用程序专为女性运动而设计"
     },
     {
      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "Sakana AI 首席执行官表示，其本土模型不仅仅关乎日本国家安全"
     },
     {
      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "英伟达暂停向东南亚供应芯片"
     },
     {
      "title": "Is Alice Huang a spy or not?",
      "url": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "黄爱丽到底是不是间谍？"
     },
     {
      "title": "X finally gets parental controls after 20 years",
      "url": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "X 20年后终于获得家长控制"
     },
     {
      "title": "A month with the iPhone Duo has changed how I use my phone",
      "url": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "使用 iPhone Duo 的一个月改变了我使用手机的方式"
     },
     {
      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "Grand Theft Auto VI 证明了为什么效率不是一种美德"
     },
     {
      "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
      "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "标准普尔考虑因治理和“关键人物”风险而下调英伟达信用评级"
     },
     {
      "title": "FCC approves SpaceX plan to put AI data centers in space",
      "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "FCC 批准 SpaceX 将人工智能数据中心送入太空的计划"
     },
     {
      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "OpenAI 表示，随着 Chat 和 Work 的合并，ChatGPT 的大量用户可能会更快达到极限"
     },
     {
      "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
      "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "黄仁勋违反了英伟达的行为准则，他的员工可能不会忘记"
     },
     {
      "title": "The canceled Tesla Cybertruck is the fastest-selling used truck in America",
      "url": "https://techcrunch.com/2026/11/25/the-canceled-tesla-cybertruck-is-the-fastest-selling-used-truck-in-america/",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "被取消的特斯拉 Cyber​​truck 是美国销量最快的二手卡车"
     }
    ],
    "error": null
@@ -871,61 +999,71 @@
      "title": "Almost every great Black Friday deal is still available",
      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "几乎所有黑色星期五优惠仍然有效"
     },
     {
      "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
      "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "Govee 的智能户外灯在假期期间享受 30% 的折扣"
     },
     {
      "title": "A tech girlie’s Black Friday guide to fabulous nails",
      "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "科技女孩的黑色星期五美甲指南"
     },
     {
      "title": "People are pissed about Shrek 5’s new look",
      "url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "人们对《怪物史莱克 5》的新外观感到愤怒"
     },
     {
      "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
      "url": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "Birdbuddy 最新的智能喂食器仍保持黑色星期五低价"
     },
     {
      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "三星正在测试一项可以改变已拍摄照片角度的功能"
     },
     {
      "title": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
      "url": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "现在购买 Nimble 的可拆分 10,000mAh 移动电源可节省 20 美元"
     },
     {
      "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
      "url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "你可以用以前旗舰手机的价格买到一台 Pixel 11 Pro"
     },
     {
      "title": "Here’s what other Verge readers bought during Black Friday",
      "url": "https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "以下是其他 Verge 读者在黑色星期五期间购买的商品"
     },
     {
      "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
      "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "据报道，印度警察向 Meta 办公室外的抗议者开水枪"
     }
    ],
    "error": null
@@ -939,91 +1077,106 @@
      "title": "Knuth: Moratorium on Bug Reports",
      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
      "hot": "40 分",
-     "extra": "4 评论 · [讨论](https://lobste.rs/s/xkvuyy/knuth_moratorium_on_bug_reports)"
+     "extra": "4 评论 · [讨论](https://lobste.rs/s/xkvuyy/knuth_moratorium_on_bug_reports)",
+     "zh": "Knuth：暂停错误报告"
     },
     {
      "title": "Atari Homebrew Awards Cancelled",
      "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
      "hot": "50 分",
-     "extra": "22 评论 · [讨论](https://lobste.rs/s/3dinjq/atari_homebrew_awards_cancelled)"
+     "extra": "22 评论 · [讨论](https://lobste.rs/s/3dinjq/atari_homebrew_awards_cancelled)",
+     "zh": "雅达利自制软件奖取消"
     },
     {
      "title": "BugStage - Git web server and discussions board for single-maintainers",
      "url": "https://bugstage.dev",
      "hot": "13 分",
-     "extra": "2 评论 · [讨论](https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions)"
+     "extra": "2 评论 · [讨论](https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions)",
+     "zh": "BugStage - Git Web 服务器和单一维护人员的讨论板"
     },
     {
      "title": "How I came to write THAT paper with Leslie Lamport",
      "url": "https://lawrencecpaulson.github.io/2026/08/21/Lamport.html",
      "hot": "7 分",
-     "extra": "1 评论 · [讨论](https://lobste.rs/s/h1pcxa/how_i_came_write_paper_with_leslie_lamport)"
+     "extra": "1 评论 · [讨论](https://lobste.rs/s/h1pcxa/how_i_came_write_paper_with_leslie_lamport)",
+     "zh": "我是如何和莱斯利·兰波特一起写那篇论文的"
     },
     {
      "title": "So, I rewrote my game in C3",
      "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
      "hot": "36 分",
-     "extra": "26 评论 · [讨论](https://lobste.rs/s/8djplv/so_i_rewrote_my_game_c3)"
+     "extra": "26 评论 · [讨论](https://lobste.rs/s/8djplv/so_i_rewrote_my_game_c3)",
+     "zh": "所以，我用C3重写了我的游戏"
     },
     {
      "title": "Native regions: a borrow-checked sublanguage inside Clojure",
      "url": "https://yogthos.net/posts/2026-11-28-native-regions.html",
      "hot": "8 分",
-     "extra": "4 评论 · [讨论](https://lobste.rs/s/vx6ovd/native_regions_borrow_checked)"
+     "extra": "4 评论 · [讨论](https://lobste.rs/s/vx6ovd/native_regions_borrow_checked)",
+     "zh": "Native Regions：Clojure 中的借用检查子语言"
     },
     {
      "title": "Optimistic Update vs. Immediate Intent",
      "url": "https://romshark.github.io/ux-immediate-intent/",
      "hot": "23 分",
-     "extra": "3 评论 · [讨论](https://lobste.rs/s/brcqm7/optimistic_update_vs_immediate_intent)"
+     "extra": "3 评论 · [讨论](https://lobste.rs/s/brcqm7/optimistic_update_vs_immediate_intent)",
+     "zh": "乐观更新与即时意图"
     },
     {
      "title": "Memory Tagging Extension (MTE) exploit mitigation for Mastodon",
      "url": "https://yawn.net/blog/mte-for-mastodon/",
      "hot": "10 分",
-     "extra": "1 评论 · [讨论](https://lobste.rs/s/r2bzy3/memory_tagging_extension_mte_exploit)"
+     "extra": "1 评论 · [讨论](https://lobste.rs/s/r2bzy3/memory_tagging_extension_mte_exploit)",
+     "zh": "Mastodon 的内存标记扩展 (MTE) 漏洞利用缓解措施"
     },
     {
      "title": "A story about Minecraft, Bukkit, and the GPL (2020)",
      "url": "https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl/",
      "hot": "41 分",
-     "extra": "10 评论 · [讨论](https://lobste.rs/s/rfgkyl/story_about_minecraft_bukkit_gpl_2020)"
+     "extra": "10 评论 · [讨论](https://lobste.rs/s/rfgkyl/story_about_minecraft_bukkit_gpl_2020)",
+     "zh": "关于 Minecraft、Bukkit 和 GPL 的故事 (2020)"
+    },
+    {
+     "title": "AT Protocol Spaces: A Field Guide",
+     "url": "https://atproto.how/atproto-spaces-field-guide",
+     "hot": "2 分",
+     "extra": "0 评论 · [讨论](https://lobste.rs/s/eyiwej/at_protocol_spaces_field_guide)",
+     "zh": "AT 协议空间：现场指南"
     },
     {
      "title": "Verified Garbage: An experimental formally verified cryptography library",
      "url": "https://verified-garbage.dev/posts/announcing-verified-garbage/",
      "hot": "5 分",
-     "extra": "0 评论 · [讨论](https://lobste.rs/s/jmjpzz/verified_garbage_experimental_formally)"
+     "extra": "0 评论 · [讨论](https://lobste.rs/s/jmjpzz/verified_garbage_experimental_formally)",
+     "zh": "Verified Garbage：一个实验性的正​​式验证的密码学库"
     },
     {
      "title": "Hard Drive pricing has gotten bad",
      "url": "https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/",
      "hot": "86 分",
-     "extra": "30 评论 · [讨论](https://lobste.rs/s/96gu7o/hard_drive_pricing_has_gotten_bad)"
+     "extra": "30 评论 · [讨论](https://lobste.rs/s/96gu7o/hard_drive_pricing_has_gotten_bad)",
+     "zh": "硬盘价格已经变得很糟糕"
     },
     {
      "title": "So You Want to Build a Mainstream Formally Verifiable Language",
      "url": "https://danilafe.com/blog/verifiable_language/",
      "hot": "2 分",
-     "extra": "0 评论 · [讨论](https://lobste.rs/s/rybx0k/so_you_want_build_mainstream_formally)"
+     "extra": "0 评论 · [讨论](https://lobste.rs/s/rybx0k/so_you_want_build_mainstream_formally)",
+     "zh": "所以你想构建一种主流的、可正式验证的语言"
     },
     {
      "title": "Why optimistic updates are corrosive",
      "url": "https://datastar-instant-intent.ndyg.cross.stream/corrosive/",
      "hot": "53 分",
-     "extra": "22 评论 · [讨论](https://lobste.rs/s/amjski/why_optimistic_updates_are_corrosive)"
+     "extra": "22 评论 · [讨论](https://lobste.rs/s/amjski/why_optimistic_updates_are_corrosive)",
+     "zh": "为什么乐观的更新具有腐蚀性"
     },
     {
      "title": "Objections to .php application being published on ICANN site",
      "url": "https://pub.roddie.digital/3n3aavxi6hc2g",
      "hot": "60 分",
-     "extra": "19 评论 · [讨论](https://lobste.rs/s/d0phlt/objections_php_application_being)"
-    },
-    {
-     "title": "Rotating bios in Matrix",
-     "url": "https://nexy.blog/2026/11/13/which-bio/",
-     "hot": "8 分",
-     "extra": "0 评论 · [讨论](https://lobste.rs/s/lxwds4/rotating_bios_matrix)"
+     "extra": "19 评论 · [讨论](https://lobste.rs/s/d0phlt/objections_php_application_being)",
+     "zh": "反对在 ICANN 网站上发布 .php 申请"
     }
    ],
    "error": null
@@ -1037,49 +1190,57 @@
      "title": "東京コミコン謝罪 手数料過剰請求",
      "url": "https://news.yahoo.co.jp/pickup/6604427?source=rss",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "东京动漫展就过高收费道歉"
     },
     {
      "title": "「ドパ親」自覚 スマホ離れられず",
      "url": "https://news.yahoo.co.jp/pickup/6604419?source=rss",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "有自我意识的父母不能离开她的智能手机"
     },
     {
      "title": "自治体ネット安全強化 実証実験へ",
      "url": "https://news.yahoo.co.jp/pickup/6604362?source=rss",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "加强地方政府互联网安全示范试点"
     },
     {
      "title": "OpenAIがAppleを反訴 AI巡り対立",
      "url": "https://news.yahoo.co.jp/pickup/6604317?source=rss",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "OpenAI 反诉苹果在人工智能方面的冲突"
     },
     {
      "title": "人間さながらロボ発売へ 中国企業",
      "url": "https://news.yahoo.co.jp/pickup/6604297?source=rss",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "中国公司将推出看起来像人类的机器人"
     },
     {
      "title": "SNS動画 支持獲得を狙い各党注力",
      "url": "https://news.yahoo.co.jp/pickup/6604294?source=rss",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "SNS视频：各方重点争取支持"
     },
     {
      "title": "マイナアプリ 旧Ver.に脆弱性",
      "url": "https://news.yahoo.co.jp/pickup/6604215?source=rss",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "旧版本次要应用程序中的漏洞"
     },
     {
      "title": "AIの果実を国民へ 米台韓で動き",
      "url": "https://news.yahoo.co.jp/pickup/6604165?source=rss",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "将人工智能的成果带给人们：美国、台湾和韩国的行动"
     }
    ],
    "error": null
@@ -1093,91 +1254,106 @@
      "title": "ルールを増やすな、検証を自動化しろ",
      "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "不添加更多规则，自动验证"
     },
     {
      "title": "一億総“標的”時代　Googleアカウントを「高度な保護」で死守する",
      "url": "https://www.watch.impress.co.jp/docs/topic/2158618.html",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "“针对”一亿人的时代，用“高级保护”保护你的Google账户"
     },
     {
      "title": "光が遅すぎて困るという話、星間通信でのタイムラグがわかりやすいが、半導体周りでも課題になる。 今主流のPC用CPUの周波数が5GHz、計算の間隔が0.2ナノ秒。この間に光は6cmしか進めないため、計算結果を置いておくメモリはこの空間内にないといけない。物理的に。→「そりゃそうだわ、深く考えてなかったけど」",
      "url": "https://posfie.com/@kalofollow/p/A3KLKTQ",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "很容易理解，星际通信中的时滞是一个问题，因为光太慢了，但这也是半导体领域的一个问题。目前主流PC CPU频率为5GHz，计算间隔为0.2纳秒。在此期间，光仅传播6厘米，因此存储计算结果的存储器必须在这个空间内。身体上。 →“是啊，我还真没想过。”"
     },
     {
      "title": "価格.comのAI駆動による全面刷新の現在地と振り返り",
      "url": "https://speakerdeck.com/tkyowa/kakaku-com-ai-driven-system-renewal-202611?slide=41",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "卡卡库AI驱动全面改造现状与回顾"
     },
     {
      "title": "ウクライナの高校2年生、GPS不要のAIドローン自動操縦システムを開発。ゼレンスキー大統領が栄誉賞授与 | テクノエッジ TechnoEdge",
      "url": "https://www.techno-edge.net/article/2026/11/28/5843.html",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "乌克兰一名高中二年级学生开发出不需要GPS的AI无人机自动驾驶系统。泽连斯基总统授予荣誉奖|技术边缘 技术边缘"
     },
     {
      "title": "リファクタリング再入門 - AI時代の価値考察",
      "url": "https://speakerdeck.com/nagise/2026-jjug-ccc-fall",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "重新介绍重构——AI时代的价值考量"
     },
     {
      "title": "Google Antigravity で耐久性の高いエージェント システムを構築する方法: 指示からループまで | Google Cloud 公式ブログ",
      "url": "https://cloud.google.com/blog/ja/topics/developers-practitioners/how-to-build-durable-agentic-systems-with-google-antigravity-from-instructions-to-loops",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "如何使用 Google Antigravity 构建持久的代理系统：从指令到循环 |谷歌云官方博客"
     },
     {
      "title": "すべてのものはパッチである / YAPC::Tokyo2026",
      "url": "https://speakerdeck.com/fujiwara3/yapc-tokyo2026",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "一切都是补丁 / YAPC::Tokyo2026"
     },
     {
      "title": "HTTPの更なる高速化を支える新しい輻輳制御技術",
      "url": "https://speakerdeck.com/kazuho/http-no-saranaru-kousokuka-o-sasaeru-atarashii-fukusou-seigyo-gijutsu",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "新的拥塞控制技术，支持进一步加速HTTP"
     },
     {
      "title": "ChatGPTは6割使うのに、なぜ内製AIは「みんな使わない」のか？　ひろぎんHDが直面した企業文化の壁",
      "url": "https://www.itmedia.co.jp/business/articles/2611/27/news018.html",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "ChatGPT 的使用率高达 60%，但为何内部 AI 却“没有被所有人使用”？ Hirogin HD面临的企业文化障碍"
     },
     {
      "title": "「女がコンテンツを廃らせる原因が研究で証明された！！」の真偽をAIに聞いてみた",
      "url": "https://anond.hatelabo.jp/20261129001818",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "我们询问人工智能，“研究证明女性会导致内容过时！”这句话是否属实？"
     },
     {
      "title": "GitHub - benoitpetit/xsh: Twitter/X CLI without API keys. xsh is a command-line interface for Twitter/X that works with cookie-based authentication. No developer account, no API keys, no rate limit headaches. Just log in with your browser and go.",
      "url": "https://github.com/benoitpetit/xsh",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "xsh,没有 API 密钥的 Twitter/X CLI,下载xsh的源码_GitHub_帮酷xsh 是 Twitter/X 的命令行界面，适用于基于 cookie 的身份验证。没有开发者帐户，没有 API 密钥，没有令人头疼的速率限制。只需使用浏览器登录即可。"
     },
     {
      "title": "5年後の世界はどうなる？ 「AIの父」の懸念を追って | NHKニュース",
      "url": "https://news.web.nhk/newsweb/na/nd-20261126de81901",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "5年后的世界会是什么样子？追随“AI之父”的担忧|日本放送协会新闻"
     },
     {
      "title": "2026-11-11 Tamachi.sre#7 PaCにインフラリソースの命を救われました。 / PaC saves the infra resource life",
      "url": "https://speakerdeck.com/masasuzu/2026-11-11-tamachi-sre-7-pac-ni-infura-risosu-no-inochi-o-sukuwaremashita-pac-saves-the-infra-resource-life",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "2026-11-11 Tamachi.sre#7 PaC 拯救了基础设施资源的生命。 / PaC 节省基础设施资源寿命"
     },
     {
-     "title": "無料でも使えるゲームエンジン「NeoAxis Engine」が更新。macOS・iOS・Web向けにもビルド可能になり、Vulkanもサポート｜ゲームメーカーズ",
-     "url": "https://gamemakers.jp/article/2026_11_27_152083/",
+     "title": "AWS でのマルウェア解析: 安全な環境の構築 | Amazon Web Services",
+     "url": "https://aws.amazon.com/jp/blogs/news/malware-analysis-on-aws-setting-up-a-secure-environment/",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "AWS 上的恶意软件分析：构建安全的环境 |亚马逊网络服务"
     }
    ],
    "error": null
@@ -1191,91 +1367,106 @@
      "title": "勉強しているのに成長しない？20代エンジニアが「経験」と「体験」を混同してはいけない理由【権力シリーズA】",
      "url": "https://qiita.com/Nao52/items/3151b515e4bf81e97349?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "你在学习但没有成长吗？为什么20多岁的工程师不应该将“经验”与“经验”混为一谈【Power Series A】"
     },
     {
      "title": "初心者がダイエットアプリ作ってみた【個人開発】",
      "url": "https://qiita.com/admin2026/items/88d7bf6922da95f2d1c2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "初学者尝试制作一个饮食应用程序[个人发展]"
     },
     {
      "title": "Microsoft Copilot Chat の「フェアユース」 公正使用の制限について",
      "url": "https://qiita.com/makinono/items/2a224ce24f6674bc27f1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "Microsoft Copilot 聊天的“合理使用”合理使用限制"
     },
     {
      "title": "エンジニアが見落としがちな5つのアウトプット ～ Qiita・生成AIを活用した実践方法 ～",
      "url": "https://qiita.com/ayatokura/items/bb2c22e6254cd702ab2e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "工程师容易忽视的 5 个输出 - 使用 Qiita 和生成式 AI 的实用方法 -"
     },
     {
      "title": "高校生がAIと作り直した関数型言語「Zenith」 — 括弧を消すために「レベル」を持たせた話",
      "url": "https://qiita.com/nezumickey/items/7fe0d1630ecff5000e6a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "高中生用人工智能重建的函数式语言“Zenith”——关于添加“级别”以删除括号的故事"
     },
     {
      "title": "【公式】Pyxelのユーザー作品集に「Play」ボタン追加！ ブラウザですぐに遊べます",
      "url": "https://qiita.com/kitao/items/21044c77a6abe10afd80?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "[官方] Pyxel用户作品集中添加“播放”按钮！您可以立即在浏览器中玩"
     },
     {
      "title": "初めての re:Invent に行ってきます！",
      "url": "https://qiita.com/s_moriyama/items/201f4b9bc5a3dab28a98?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "我要去参加我的第一次 re:Invent！"
     },
     {
      "title": "Microsoft 365 Copilotで Skill が使えない環境でも無理くり Skill を使ったろうやないか！",
      "url": "https://qiita.com/yuyanz/items/293c2da6563e53cce85d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "即使在 Microsoft 365 Copilot 中无法使用技能的环境中，为什么不使用技能呢！"
     },
     {
      "title": "Claude Code GitHub Actionsが便利だしBedrockでも使えるし",
      "url": "https://qiita.com/moritalous/items/acbd691de2c262dbbd08?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "Claude Code GitHub Actions 很方便，也可以与 Bedrock 一起使用。"
     },
     {
      "title": "「自分でやった方が早い」が部下を育てない ― 新人リーダーの壁と「自分を超える部下」のつくりかた【権力シリーズB】",
      "url": "https://qiita.com/Nao52/items/44e3911cb090e90768d9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "“自己做更快”并不能培养你的下属——新领导的围墙以及如何打造“超越你的下属”【权力系列B】"
     },
     {
      "title": "ClaudeCodeのOpus 5.5が英語で喋りだす問題、みのるんさんの「claude-code-japanese-guard」を使ったらほぼ解決した",
      "url": "https://qiita.com/inoyu-qiita/items/e3469857e012a23ed8fb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "ClaudeCode 的 Opus 5.5 开始说英文的问题，几乎用 Minorun 的“claude-code-japanese-guard”解决了"
     },
     {
      "title": "MarkItDown で Excel の設計書を Claude に渡したら、取り消し線で消した機能を「できます」と答えた話（2026年版）",
      "url": "https://qiita.com/ntaka329/items/2cfccd4bb5476e61ebe4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "当我使用MarkItDown将Excel设计文档交给Claude时，他对我划掉的功能说“我能做到”的故事（2026版）"
     },
     {
      "title": "【AWS】Amazon Neptuneにグラフセッションが来たので、どれくらい安くなるのか試してみた",
      "url": "https://qiita.com/yakumo_09/items/6c1764ee0c216819cd47?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "[AWS] Amazon Neptune 有一个图形会话，所以我尝试了一下，看看它有多便宜。"
     },
     {
      "title": "【Rails初学者向け】Ransackの日付範囲検索で、終了日当日のデータまで取得する仕組みを調べてみた",
      "url": "https://qiita.com/Iriei/items/1c08ef5a4ba0857d0e9a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "[对于 Rails 初学者] 我研究了 Ransack 的日期范围搜索如何检索到结束日期的数据。"
     },
     {
      "title": "なんか全体的に青とか茶色っぽくてやたら説明臭い画像",
      "url": "https://qiita.com/rana_kualu/items/f58211eea3fa7186e59a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
      "hot": "",
-     "extra": ""
+     "extra": "",
+     "zh": "整个图像看起来是蓝色或棕色的，这是一个非常具有描述性的图像。"
     }
    ],
    "error": null
@@ -1286,64 +1477,74 @@
    "group": "🔥 热搜榜",
    "items": [
     {
+     "title": "la perle gta 6",
+     "url": "https://www.google.com/search?q=la%20perle%20gta%206",
+     "hot": "100+ 次搜索",
+     "extra": "Where to find Auntie's Place in La Perle in GTA 6",
+     "zh": "珍珠侠 6"
+    },
+    {
+     "title": "weather winter storm warning",
+     "url": "https://www.google.com/search?q=weather%20winter%20storm%20warning",
+     "hot": "5000+ 次搜索",
+     "extra": "Thousands without power in Denver as winter storm brings winds, snow",
+     "zh": "天气冬季风暴警报"
+    },
+    {
      "title": "alexandra daddario",
      "url": "https://www.google.com/search?q=alexandra%20daddario",
      "hot": "1000+ 次搜索",
-     "extra": "Alexandra Daddario Says Becoming a Mom Helped Her Connect with ‘Heartbreaking’ Infertility Storyline in Hershey (Exclusive)"
+     "extra": "Alexandra Daddario Says Becoming a Mom Helped Her Connect with ‘Heartbreaking’ Infertility Storyline in Hershey (Exclusive)",
+     "zh": "亚历山德拉·达达里奥"
     },
     {
      "title": "blake lively",
      "url": "https://www.google.com/search?q=blake%20lively",
      "hot": "100+ 次搜索",
-     "extra": "Blake Lively Shares Photos From Her Unexpected and Whimsical Date Night Activity"
+     "extra": "Blake Lively Shares Photos From Her Unexpected and Whimsical Date Night Activity",
+     "zh": "布莱克·莱弗"
     },
     {
      "title": "fortnite ending",
      "url": "https://www.google.com/search?q=fortnite%20ending",
      "hot": "500+ 次搜索",
-     "extra": "Fortnite Out of Time Live Event Start Time and Free Gold Skins Revealed"
+     "extra": "Fortnite Out of Time Live Event Start Time and Free Gold Skins Revealed",
+     "zh": "堡垒之夜结局"
     },
     {
      "title": "guardians of the galaxy",
      "url": "https://www.google.com/search?q=guardians%20of%20the%20galaxy",
      "hot": "200+ 次搜索",
-     "extra": "Chris Pratt Backs James Gunn Return for Guardians 4"
+     "extra": "Chris Pratt Backs James Gunn Return for Guardians 4",
+     "zh": "银河护卫队"
     },
     {
      "title": "arsenal vs man city",
      "url": "https://www.google.com/search?q=arsenal%20vs%20man%20city",
      "hot": "200+ 次搜索",
-     "extra": "Arsenal v Man City: The title showdown that probably doesn't matter"
+     "extra": "Arsenal v Man City: The title showdown that probably doesn't matter",
+     "zh": "阿森纳 vs 曼城"
     },
     {
      "title": "symbols",
      "url": "https://www.google.com/search?q=symbols",
      "hot": "200+ 次搜索",
-     "extra": "Quebec Can Keep Its Ban on Religious Symbols, Canada’s Top Court Rules"
+     "extra": "Quebec Can Keep Its Ban on Religious Symbols, Canada’s Top Court Rules",
+     "zh": "符号"
     },
     {
      "title": "elon musk starlink iran",
      "url": "https://www.google.com/search?q=elon%20musk%20starlink%20iran",
      "hot": "5000+ 次搜索",
-     "extra": "Iran used Elon Musk’s Starlink to help wage attacks against U.S."
+     "extra": "Iran used Elon Musk’s Starlink to help wage attacks against U.S.",
+     "zh": "埃隆·马斯克 星链 伊朗"
     },
     {
      "title": "powerball lottery",
      "url": "https://www.google.com/search?q=powerball%20lottery",
      "hot": "1000+ 次搜索",
-     "extra": "Ohio Lottery Powerball, Pick 3 Midday winning numbers for Nov. 28, 2026"
-    },
-    {
-     "title": "qantas boeing 787",
-     "url": "https://www.google.com/search?q=qantas%20boeing%20787",
-     "hot": "2000+ 次搜索",
-     "extra": "Qantas Boeing 787 returned to Melbourne after 8.5-hour flight to nowhere following runway debris discovery"
-    },
-    {
-     "title": "chadwick boseman",
-     "url": "https://www.google.com/search?q=chadwick%20boseman",
-     "hot": "500+ 次搜索",
-     "extra": "Chadwick Boseman’s Father, Leroy, Dies After ‘Brief Illness’ at 82"
+     "extra": "Powerball winning numbers, results for Saturday, Nov. 28, 2026",
+     "zh": "强力球彩票"
     }
    ],
    "error": null
