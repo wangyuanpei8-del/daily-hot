@@ -1,9 +1,7 @@
 # 🌐 每日全球热点 · 2026-11-29
 
-> 每天自动抓取世界新闻、科技社区和中文热榜，最后更新：**2026-11-29 15:49（北京时间）**。
+> 每天自动抓取国际新闻、日本新闻、科技社区和热搜，最后更新：**2026-11-29 16:53（日本时间）**。
 > 🖥️ 网页版更好看：见仓库右侧 About 里的链接。
-
-**目录：** [BBC 国际新闻](#bbc-国际新闻) · [纽约时报 · 国际](#纽约时报--国际) · [Google 新闻 · 国际](#google-新闻--国际) · [Hacker News](#hacker-news) · [GitHub Trending](#github-trending) · [TechCrunch](#techcrunch) · [The Verge](#the-verge) · [Lobsters](#lobsters) · [IT之家](#it之家) · [V2EX 最热](#v2ex-最热) · [微博热搜](#微博热搜) · [知乎热榜](#知乎热榜) · [百度热搜](#百度热搜) · [B站热门](#b站热门)
 
 ## 🌍 世界大事
 
@@ -43,73 +41,122 @@
 14. [Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say](https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html)
 15. [Plaque by Plaque, Russia Erases the Memory of the Gulag’s Horrors](https://www.nytimes.com/2026/11/27/world/europe/russia-gulag-memory.html)
 
-### Google 新闻 · 国际
+### 卫报 · 国际
 
-1. [八国外长发联合声明 呼吁巴勒斯坦于2027年第一季度举行选举](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uTXNHcWRTTVFHR1VrWVVyVW9UM3VQQVJ6WnNsRlR0NVFVYl9CTFYyUFRvTGFPR1lnWUZMR3dnWnhQYVJiNkluaDFHNXRlcXJPc3J2ZUhGakJKLWFEZmdMY2dPQS1rbDU0?oc=5)  
-   <sub>中国新闻网</sub>
-2. [受厄尔尼诺与洪灾双重冲击 南非水果出口承压](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IcmtrSWphXzB1eGdCRkd2RDhlOXROS1FYWEpTU0FyU3NXWGdYdElZSXhaaVg2QnB2Vll4MXBXVnR6RW9uVkpxbTBpSTZlUDh0S3NIYTA2WERCcEJld1FUamk1Y2hza0FF?oc=5)  
-   <sub>中国新闻网</sub>
-3. [吉赞炼油厂被袭后，一名尼泊尔工人死亡——红海危机下的‘隐形供应链’正在断裂吗？](https://news.google.com/rss/articles/CBMigwFBVV95cUxOcjMwa21xYzdCblV1b0Q1WHVXbXR2MmZxS0NaNE5MQVF5WVRfdFY4MzhXU3dPQkF6MDhBUGdVXzREQlhiaUtyVU13Wkxod0lBMTFlaWRVY2RlU25UVVRfM1lRZmFSQkpPcDNRNkdZRWtjMWFnTi1kc0xEUUd0NWUzUmwtTQ?oc=5)  
-   <sub>新浪新闻_手机新浪网</sub>
-4. [全球媒体聚焦丨外媒批美关税政策：这是“最糟糕时刻的经济自残”](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZUxUbl81d0U0YzZhbXZvaTJJcUN2ZUpOZ2phaGlHMnpEMjBWYlJmam82bXdCMUtJTTF0bUNyUkJOcl9fNmluUGJTYnhtTkg0OW5DUEJzTE5DaWJ1czFNamJ1QjhPM1FzTWx6RVNiZktqem85Z2Eza0Y5OHhCcC1qZHhSTVhldThU?oc=5)  
-   <sub>Sohu</sub>
-5. [泽连斯基说谎，梅洛尼当众拆穿](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GeFlyVXpnMmNpaDAzMUpncXMwX2dHM21USEV0SE5ybFBsY0pXcGl1eUFjcjZrc0NWX2tYcDNXZXZuYjd5OHN4UDBhQl9yWFhLdzNlbXNiODd5NUhuVHc?oc=5)  
-   <sub>上观新闻</sub>
-6. [伊朗称一艘油轮在霍尔木兹海峡触雷起火](https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ia3FuckVzRXdORV9kRVN2R1lVNHg5YVBST0FaN1NQbnd0TkRvTk5SQjBSQjBFa3daZ1o1S1MxbGo0RjhIQXJKaXprZy11ZWtNOFZMTFlfNmJ0QV9XMEoyUmp4NXl2LXpiMGVZOXRvTFh4ZjZiREE4d0xYcGpSVTQ?oc=5)  
-   <sub>新华网</sub>
-7. [内塔尼亚胡：愿让艾森科特先出任联合政府总理](https://news.google.com/rss/articles/CBMia0FVX3lxTE9Wa0tDZC1XaTdVQ3A1STFpSGpZRjFldWctWEdfcS1scXN1cjJManU5Q0dXUGE3dTVlZ3VzVTByRDJHNDljYWRHTnpFNHE2dU9uZjA3dHFtOUI5OTVxQzhPQ0lzMFJCU3VUV2RB?oc=5)  
-   <sub>华龙网</sub>
-8. [泰国总理抵河内出席第11届伊洛瓦底江—湄南河—湄公河经济合作战峰会推动区域贸易互联与可持续发展](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJbEhmc1dUQlh6Q081QXQ3Z1BZYnZuZEpYVi1kMWNqcExEUGg3QnFYamd5aThHT2FnOGlUQ09LWU5rTlp5amxvY1EtRQ?oc=5)  
-   <sub>东盟头条</sub>
-9. [美国纽约举行第100届梅西百货感恩节大游行](https://news.google.com/rss/articles/CBMicEFVX3lxTE0tdmFDOXB5U1lWVDBGWUprd3FQbHFfTmZRVmtNLWVJRHJ1TS1UZWczUEMxOG5seWZtaGhOZ1FIZnNKNXphOHE3WnRraFNNbHJ3V1ZiU3p5dm5uNFExLTQwRVY4QWtCQjhVc0NRYUZ4bFY?oc=5)  
-   <sub>中国新闻网</sub>
-10. [联合国报告：厄尔尼诺现象影响全球多个地区粮食安全](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLSklLUVVnQmhqYnJzTHIwdjV2Ukstb29ETjdUV0w2cTRrdUlKaVdkQURoLXlOakIzTDRFR3FmYUVIeW82VGt0aVZfTUZqYUg5UEFuc215WmFHUQ?oc=5)  
-   <sub>钛媒体</sub>
-11. [陈茂波率团与荷兰金融及创科界交流](https://news.google.com/rss/articles/CBMilAFBVV95cUxOUExkeDRwR1VmanRWT1lUSmc0XzIyaHRQa3VER3RJS0RIbElWb2x5czVwV2M1d3ZFaFZLTDZ6bnNtMzF1OFdDdnpoVXNRN2ItQUNlUkFOV2Zpa09MUlFfMDdnN2xWSDlsYlZzV2NPRUU2amR3b2hjMjJvRXdROWszOUpvR3Z5emtpNF8wZUxYdHBkemJu?oc=5)  
-   <sub>紫荆网</sub>
-12. [瓦努阿图维拉港附近海域发生5.1级地震](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5uYWJmUy1mZndhd0VYYUZwUkY1YWVGcEx1TXpQOXU2OURxTnYzaWtmYnJFbUFYVzlfTEszb2NrekVreDc4NzNWMnFWRlRlYll3TnllMEpUZU9jak41MUE?oc=5)  
-   <sub>同花顺</sub>
-13. [气候资讯｜11月全球前沿气候科学研究&极端天气气候事件](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nc3lHN3JBUDN3ZUl5b1l5d1dlem5XRjZaTExfN0lDdDA2dnd3SWNJM1pxcE42MVZ6LTVzVVZfd2hFR0NJdE9xMHY4RE50X3FRQ3IwQXVVa0I0QzM0ZVJVSQ?oc=5)  
-   <sub>ThePaper.cn</sub>
-14. [日媒曝高市早苗涉嫌违规收受政治献金](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ORGFlLTVjSE9VVnRWX0YwczJRMXc5VkZMR2tUTk9ibzlGYnpQZVFhdGNQZHBSVG9Qb1pFY0xPOG1hVlphVXNXSzVBdFQ1bDNRdzU1YVZsSWtmdw?oc=5)  
-   <sub>上观新闻</sub>
-15. [巴基斯坦向沙特阿拉伯派遣部队](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSlV1dEpueWhHVmJSeExvcGlZUEtwa1dRUnBxZVR5ZVdxcThXYWNRTk9QUFNCZ2g5c2NTMWhjejhTRjd0R3hvSTdtdlhYenhFekZZNVRFb3JzWUt3dkZid3ZNWUI3X0xQOWNPMFRDazNyQjFfZ0UtZUpoWTYtMG91WHpFVG0wR2hxbHJlRnlSWmNkWkhxUWYwUFF3?oc=5)  
-   <sub>新华网客户端</sub>
+1. [Mad about mara: the DIY dance movement helping young Nigerians escape the daily grind](https://www.theguardian.com/world/2026/nov/27/mad-about-mara-the-diy-dance-movement-helping-young-nigerians-escape-the-daily-grind)
+2. [‘I’m no longer a UAE official’: UN hopeful Lana Nusseibeh tries to shake off Sudan record](https://www.theguardian.com/world/2026/nov/26/lana-nusseibeh-uae-sudan-un-secretary-general)
+3. [At least 31 killed as fuel tanker crash ignites large fire on Cairo highway](https://www.theguardian.com/world/2026/nov/25/people-killed-fuel-tanker-crash-ignites-large-fire-cairo-highway)
+4. [Swiss tourist killed and British and Americans injured by elephants in Cameroon](https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon)
+5. [Sri Lankan asylum seeker killed himself after being sent by UK to Eswatini](https://www.theguardian.com/uk-news/2026/nov/25/sri-lanka-asylum-seeker-convicted-sexual-assault-uk-kills-himself-eswatini)
+6. [Rivers overflow in Peru and Ecuador as powerful El Niño drenches region](https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region)
+7. [Costa Rica bars UN rapporteur on Palestinian territories from entering the country](https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories)
+8. [Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis](https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown)
+9. [Argentina fails to block oil drilling off Falkland Islands](https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal)
+10. [‘Abusive and insulting to Canadians’: campaign to oust US ambassador presented to parliament](https://www.theguardian.com/world/2026/nov/27/pete-hoekstra-canada-us-ambassador-petition)
+11. [Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges](https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs)
+12. [‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade](https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china)
+13. [New Zealand election: final results show ruling coalition needs minor party to govern](https://www.theguardian.com/world/2026/nov/27/new-zealand-nz-election-2026-final-results)
+14. [Threat from China looms large over Taiwan’s local elections](https://www.theguardian.com/world/2026/nov/27/threat-from-china-looms-large-over-taiwan-local-elections)
+15. [China reserves right to take ‘necessary measures’ after Trump’s new tariff proposals](https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat)
+
+## 🗾 日本
+
+### NHK 主要新闻
+
+1. [台風13号 影響は長時間続く 警戒を 台風15号の動きは?](http://www3.nhk.or.jp/news/html/20260808/k10015199841000.html)
+2. [北日本と東日本中心 9日も大気の状態が非常に不安定の見込み](http://www3.nhk.or.jp/news/html/20260808/k10015200211000.html)
+3. [愛知県内で水難事故相次ぐ 2人死亡](http://www3.nhk.or.jp/news/html/20260808/k10015200261000.html)
+4. [熊本地震 10年前の地震と隣り合う領域で発生か 専門家分析](http://www3.nhk.or.jp/news/html/20260808/k10015200121000.html)
+5. [ラグビーリーグワン フィジー出身選手が死亡 熱中症疑いで搬送](http://www3.nhk.or.jp/news/html/20260808/k10015200291000.html)
+6. [「韓国サッカー協会が外国人審判員に性的接待」韓国メディア](http://www3.nhk.or.jp/news/html/20260808/k10015200271000.html)
+7. [イチローさん マリナーズOBのホームラン競争でファンわかせる](http://www3.nhk.or.jp/news/html/20260808/k10015200331000.html)
+
+### Yahoo!ニュース 头条
+
+1. [出産費用の無償化 一律価格が焦点](https://news.yahoo.co.jp/pickup/6604409?source=rss)
+2. [宮城の山中に2遺体 別々に死亡か](https://news.yahoo.co.jp/pickup/6604399?source=rss)
+3. [通報後に路上の女性ひかれる 死亡](https://news.yahoo.co.jp/pickup/6604423?source=rss)
+4. [TOTO 半導体ビジネスで急成長](https://news.yahoo.co.jp/pickup/6604401?source=rss)
+5. [「ドパ親」自覚 スマホ離れられず](https://news.yahoo.co.jp/pickup/6604419?source=rss)
+6. [新庄監督 ドラ1菰田に染髪を提案](https://news.yahoo.co.jp/pickup/6604410?source=rss)
+7. [宮武学さん死去 3校8度甲子園導く](https://news.yahoo.co.jp/pickup/6604417?source=rss)
+8. [V字回復のAKB 原動力は新エース](https://news.yahoo.co.jp/pickup/6604408?source=rss)
+
+### はてな 热门书签
+
+1. [会計事務所勤務の私が感じる富裕層との格差｜たけ](https://note.com/take1029tomar/n/necbf91c49751)
+2. [ルールを増やすな、検証を自動化しろ](https://zenn.dev/karamage/articles/506ee10c5fdc59)
+3. [一億総“標的”時代　Googleアカウントを「高度な保護」で死守する](https://www.watch.impress.co.jp/docs/topic/2158618.html)
+4. [光が遅すぎて困るという話、星間通信でのタイムラグがわかりやすいが、半導体周りでも課題になる。 今主流のPC用CPUの周波数が5GHz、計算の間隔が0.2ナノ秒。この間に光は6cmしか進めないため、計算結果を置いておくメモリはこの空間内にないといけない。物理的に。→「そりゃそうだわ、深く考えてなかったけど」](https://posfie.com/@kalofollow/p/A3KLKTQ)
+5. [『マインクラフト』で「地球丸ごと1/1スケールで再現」するマルチサーバーが出現。推定“約2ペタバイト”の巨大忠実マップ、みんなの自宅もある - AUTOMATON](https://automaton-media.com/articles/newsjp/20261128-481441/)
+6. [価格.comのAI駆動による全面刷新の現在地と振り返り](https://speakerdeck.com/tkyowa/kakaku-com-ai-driven-system-renewal-202611?slide=41)
+7. [ウクライナの高校2年生、GPS不要のAIドローン自動操縦システムを開発。ゼレンスキー大統領が栄誉賞授与 \| テクノエッジ TechnoEdge](https://www.techno-edge.net/article/2026/11/28/5843.html)
+8. [「引くに引けない状況では…」とヤバそうな事例に見える価格.comの全面刷新、「約960万行のレガシーシステム」を作り直す難しさが伝わってくる](https://togetter.com/li/2776191)
+9. [10年以上、睡眠に課金してきた私の暫定ベスト。｜ハヤカワ五味](https://note.com/hayakawagomi/n/n682bacc31330)
+10. [プレミアムライトノベルの冒頭を小説編集の経験者が添削したらどうなるか](https://anond.hatelabo.jp/20261128222311)
+11. [「風船おじさん」は「自分で紐を切って飛び立った」…ファンタジー号で米国を目指した52歳男性、生存を信じる妻が出し続けた捜索願 \| デイリー新潮](https://www.dailyshincho.jp/article/2026/11280800/)
+12. [店員「紅茶はストレートですか？ミルク、レモンご希望ですか？」私「ミルクってクリープとかですか？牛乳ですか？」店員「牛乳です」私「じゃあミルクで」](https://togetter.com/li/2776322)
+13. [キノコの炊き込みごはん〜鳥羽シェフ神レシピの頂点、炊飯器に天照大神が降臨した - 食いだおれ白書](https://food-war-bible.hatenablog.jp/entry/toba-kinoko-rice)
+14. [弱者オタクの逃げ場はついに無くなった](https://anond.hatelabo.jp/20261129100138)
+15. [「乙女ゲーム」という言葉が広まったのは2001～2002年だという2chのログ｜ちゆ12歳](https://note.com/tiyu/n/nf9fff74208ab)
+
+### Google 日本热搜
+
+1. [関優太](https://www.google.com/search?q=%E9%96%A2%E5%84%AA%E5%A4%AA)  
+   <sub>200+ 次搜索</sub>
+2. [persita vs persib bandung](https://www.google.com/search?q=persita%20vs%20persib%20bandung)  
+   <sub>200+ 次搜索 · Prediksi Line Up Persita vs Persib Hari Ini: Igor Tolic Balik Main 4-3-3, Adam Alis dan Marc Klok Jadi Kunci Lini Tengah</sub>
+3. [東京大賞典](https://www.google.com/search?q=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E8%B3%9E%E5%85%B8)  
+   <sub>200+ 次搜索 · 横浜流星さんが東京大賞典の新CMに出演！ 中島美嘉さんの新曲で年末の大一番を彩る（スポーティングニュース日本版）</sub>
+4. [堤聖也](https://www.google.com/search?q=%E5%A0%A4%E8%81%96%E4%B9%9F)  
+   <sub>100+ 次搜索 · 【ボクシング】トリプル世界戦 WBAバンタム級日本人対決王者増田陸VS堤聖也など／速報します</sub>
+5. [安青錦新大](https://www.google.com/search?q=%E5%AE%89%E9%9D%92%E9%8C%A6%E6%96%B0%E5%A4%A7)  
+   <sub>500+ 次搜索 · 「豊昇龍」の9勝を“評価する声”に疑問、「大の里」には落ち着きがあった…横綱中心のV争いは理想だが来年も混戦必至【音羽山親方の九州場所総括】（デイリー新潮）</sub>
+6. [佐藤浩市](https://www.google.com/search?q=%E4%BD%90%E8%97%A4%E6%B5%A9%E5%B8%82)  
+   <sub>500+ 次搜索 · 井ノ原が白髪姿披露 ドラマ主演</sub>
+7. [高円宮杯 jfa u-18サッカープリンスリーグ](https://www.google.com/search?q=%E9%AB%98%E5%86%86%E5%AE%AE%E6%9D%AF%20jfa%20u-18%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E3%83%97%E3%83%AA%E3%83%B3%E3%82%B9%E3%83%AA%E3%83%BC%E3%82%B0)  
+   <sub>500+ 次搜索 · 【プレミアプレーオフ】新たに2チームがプレミアPO出場権を獲得（高校サッカードットコム）</sub>
+8. [マリノス 試合](https://www.google.com/search?q=%E3%83%9E%E3%83%AA%E3%83%8E%E3%82%B9%20%E8%A9%A6%E5%90%88)  
+   <sub>100+ 次搜索 · 11/29（日）F・マリノス ホリデーマーケット開催！</sub>
+9. [イーロン マスク](https://www.google.com/search?q=%E3%82%A4%E3%83%BC%E3%83%AD%E3%83%B3%20%E3%83%9E%E3%82%B9%E3%82%AF)  
+   <sub>500+ 次搜索 · 米軍攻撃にスターリンク使ったイラン軍…「怒ったマスク氏が役員解雇」（中央日報日本語版）</sub>
+10. [河本結](https://www.google.com/search?q=%E6%B2%B3%E6%9C%AC%E7%B5%90)  
+   <sub>500+ 次搜索 · 【写真特集】河本結は入念にウオーミングアップ 政田夢乃はグータッチ／女子ゴルフ最終日</sub>
 
 ## 💻 科技
 
 ### Hacker News
 
 1. [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks)  
-   <sub>1299 分 · 479 评论 · [讨论](https://news.ycombinator.com/item?id=50676723)</sub>
+   <sub>1300 分 · 481 评论 · [讨论](https://news.ycombinator.com/item?id=50676723)</sub>
 2. [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html)  
-   <sub>961 分 · 375 评论 · [讨论](https://news.ycombinator.com/item?id=50676390)</sub>
+   <sub>962 分 · 375 评论 · [讨论](https://news.ycombinator.com/item?id=50676390)</sub>
 3. [Silently degrading the model's capabilities is sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063)  
-   <sub>798 分 · 322 评论 · [讨论](https://news.ycombinator.com/item?id=50678901)</sub>
+   <sub>800 分 · 323 评论 · [讨论](https://news.ycombinator.com/item?id=50678901)</sub>
 4. [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/)  
-   <sub>442 分 · 127 评论 · [讨论](https://news.ycombinator.com/item?id=50681616)</sub>
+   <sub>446 分 · 128 评论 · [讨论](https://news.ycombinator.com/item?id=50681616)</sub>
 5. [Gmail "Send as" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing)  
-   <sub>391 分 · 217 评论 · [讨论](https://news.ycombinator.com/item?id=50681509)</sub>
+   <sub>395 分 · 217 评论 · [讨论](https://news.ycombinator.com/item?id=50681509)</sub>
 6. [The importance of understanding what the fuck is going on](https://blog.jsbarretto.com/post/understanding)  
-   <sub>323 分 · 194 评论 · [讨论](https://news.ycombinator.com/item?id=50682381)</sub>
+   <sub>326 分 · 195 评论 · [讨论](https://news.ycombinator.com/item?id=50682381)</sub>
 7. [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)  
-   <sub>294 分 · 126 评论 · [讨论](https://news.ycombinator.com/item?id=50682659)</sub>
+   <sub>296 分 · 128 评论 · [讨论](https://news.ycombinator.com/item?id=50682659)</sub>
 8. [Computer Disease (2020)](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/)  
-   <sub>235 分 · 90 评论 · [讨论](https://news.ycombinator.com/item?id=50679708)</sub>
+   <sub>236 分 · 90 评论 · [讨论](https://news.ycombinator.com/item?id=50679708)</sub>
 9. [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/)  
-   <sub>224 分 · 62 评论 · [讨论](https://news.ycombinator.com/item?id=50684400)</sub>
+   <sub>227 分 · 62 评论 · [讨论](https://news.ycombinator.com/item?id=50684400)</sub>
 10. [M 5.0 earthquake - 5 km SW of Manhattan Beach, CA](https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive)  
-   <sub>188 分 · 120 评论 · [讨论](https://news.ycombinator.com/item?id=50680175)</sub>
+   <sub>190 分 · 120 评论 · [讨论](https://news.ycombinator.com/item?id=50680175)</sub>
 11. [Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles](https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive)  
-   <sub>105 分 · 39 评论 · [讨论](https://news.ycombinator.com/item?id=50637487)</sub>
+   <sub>106 分 · 39 评论 · [讨论](https://news.ycombinator.com/item?id=50637487)</sub>
 12. [What Changes When You Upgrade from PostgreSQL 18 to 19](https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18)  
-   <sub>99 分 · 25 评论 · [讨论](https://news.ycombinator.com/item?id=50658063)</sub>
+   <sub>100 分 · 25 评论 · [讨论](https://news.ycombinator.com/item?id=50658063)</sub>
 13. [Show HN: Archive95, an independent archive of the early web](https://archive95.net/)  
-   <sub>98 分 · 14 评论 · [讨论](https://news.ycombinator.com/item?id=50682132)</sub>
+   <sub>99 分 · 14 评论 · [讨论](https://news.ycombinator.com/item?id=50682132)</sub>
 14. [Optimizing Rustc's next trait solver](https://donsz.nl/blog/optimizing-rustcs-next-trait-solver)  
-   <sub>93 分 · 6 评论 · [讨论](https://news.ycombinator.com/item?id=50641990)</sub>
+   <sub>94 分 · 6 评论 · [讨论](https://news.ycombinator.com/item?id=50641990)</sub>
 15. [Tilapia are multi-jawed monsters](https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/)  
-   <sub>78 分 · 24 评论 · [讨论](https://news.ycombinator.com/item?id=50642567)</sub>
+   <sub>79 分 · 24 评论 · [讨论](https://news.ycombinator.com/item?id=50642567)</sub>
 
 ### GitHub Trending
 
@@ -208,180 +255,77 @@
 15. [Spotify September Outage: What we learnt](https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt)  
    <sub>11 分 · 0 评论 · [讨论](https://lobste.rs/s/tz1uyv/spotify_september_outage_what_we_learnt)</sub>
 
-### IT之家
+### Yahoo!ニュース IT
 
-1. [谷歌 DeepMind：AI 自我改进推动近期模型能力跃升，Gemini 4 Neon 创单日使用量新高](https://www.ithome.com/1/034/132.htm)
-2. [Waymo 召回近 4500 辆 Robotaxi 自动驾驶车辆，高速运营遭加州官方叫停](https://www.ithome.com/1/034/131.htm)
-3. [Netflix《刺客信条》真人剧集导演承诺：作品将忠于游戏原作世界观](https://www.ithome.com/1/034/129.htm)
-4. [江波龙：公司企业级存储产品已导入头部互联网企业供应链体系](https://www.ithome.com/1/034/128.htm)
-5. [直 20 家族再添新成员：我国海军舰载反潜直升机直-20F 抵达珠海，航展期间首次公开亮相](https://www.ithome.com/1/034/127.htm)
-6. [欧洲两家企业达成合作，研究从轨道投放武器的可行性](https://www.ithome.com/1/034/126.htm)
-7. [腾讯官宣明日发布 AI 原生语音助手 Chatterfly，号称“能动口绝不动手”](https://www.ithome.com/1/034/109.htm)
-8. [马斯克再谈 SpaceX 算力对外租赁，嘲讽对手是“伪超大规模厂商”](https://www.ithome.com/1/034/103.htm)
-9. [索泰推出 Zbox Edge M1658、M1678 迷你主机，酷睿 Ultra 5 335/Ultra 7 365 处理器](https://www.ithome.com/1/034/101.htm)
-10. [优必选发布全新一代工业人形机器人 Walker S3，号称“更轻、更快、更强壮、更聪明”](https://www.ithome.com/1/034/100.htm)
-11. [《恶意不息》游戏 12 月 17 日开启公开测试，提供 24 种职业 +384 种特质](https://www.ithome.com/1/034/099.htm)
-12. [R 星：《GTA 6》希望改变旧有设计，前作“凭空掏出火箭筒”等设定的乐趣很短暂](https://www.ithome.com/1/034/098.htm)
-13. [微软解释 Win11 资源管理器为何卡顿：主线程被不当任务阻塞](https://www.ithome.com/1/034/097.htm)
-14. [银河航天两颗智能 SAR 卫星发射成功，单星算力超 200TOPS](https://www.ithome.com/1/034/095.htm)
-15. [2026 贺岁档票房破亿，《魔法秘境》《泥面人》《饥饿游戏：收获日出》暂列前三](https://www.ithome.com/1/034/094.htm)
+1. [「ドパ親」自覚 スマホ離れられず](https://news.yahoo.co.jp/pickup/6604419?source=rss)
+2. [自治体ネット安全強化 実証実験へ](https://news.yahoo.co.jp/pickup/6604362?source=rss)
+3. [OpenAIがAppleを反訴 AI巡り対立](https://news.yahoo.co.jp/pickup/6604317?source=rss)
+4. [人間さながらロボ発売へ 中国企業](https://news.yahoo.co.jp/pickup/6604297?source=rss)
+5. [SNS動画 支持獲得を狙い各党注力](https://news.yahoo.co.jp/pickup/6604294?source=rss)
+6. [マイナアプリ 旧Ver.に脆弱性](https://news.yahoo.co.jp/pickup/6604215?source=rss)
+7. [AIの果実を国民へ 米台韓で動き](https://news.yahoo.co.jp/pickup/6604165?source=rss)
+8. [新INFOBAR 日本の若者に刺さるか](https://news.yahoo.co.jp/pickup/6604193?source=rss)
 
-### V2EX 最热
+### はてな IT 热门
 
-1. [指纹浏览器这个词是什么时候开始出现的? 好奇怪的叫法](https://www.v2ex.com/t/1260584)  
-   <sub>34 回复 · 程序员</sub>
-2. [买了 gemini pro 年会员，我后悔了。](https://www.v2ex.com/t/1260623)  
-   <sub>31 回复 · 程序员</sub>
-3. [我感觉免费的 Gemini 蛮好用的么，为什么大家还要买收费版](https://www.v2ex.com/t/1260659)  
-   <sub>30 回复 · Google</sub>
-4. [Claude 现在封号封到杀红眼，但说实话真不怪它......](https://www.v2ex.com/t/1260684)  
-   <sub>22 回复 · Claude</sub>
-5. [Claude 付完款就弹 kyc～](https://www.v2ex.com/t/1260687)  
-   <sub>18 回复 · Claude</sub>
-6. [最近的 Codex 是不是越来越容易失焦：没规划、丢上下文，越改越偏？](https://www.v2ex.com/t/1260636)  
-   <sub>16 回复 · OpenAI</sub>
-7. [几个月没关注，GPT 已经跟国模坐一桌了吗？](https://www.v2ex.com/t/1260648)  
-   <sub>15 回复 · 问与答</sub>
-8. [折腾了半天 Jellyfin 动漫刮削，发现我要看的动漫直接 B 站就能搜到，而且还不用会员直接就能看](https://www.v2ex.com/t/1260691)  
-   <sub>15 回复 · NAS</sub>
-9. [iPhone 上小火箭里的节点不可用，在 WIN 电脑端却可用，这是为什么](https://www.v2ex.com/t/1260661)  
-   <sub>14 回复 · Apple</sub>
+1. [ルールを増やすな、検証を自動化しろ](https://zenn.dev/karamage/articles/506ee10c5fdc59)
+2. [一億総“標的”時代　Googleアカウントを「高度な保護」で死守する](https://www.watch.impress.co.jp/docs/topic/2158618.html)
+3. [光が遅すぎて困るという話、星間通信でのタイムラグがわかりやすいが、半導体周りでも課題になる。 今主流のPC用CPUの周波数が5GHz、計算の間隔が0.2ナノ秒。この間に光は6cmしか進めないため、計算結果を置いておくメモリはこの空間内にないといけない。物理的に。→「そりゃそうだわ、深く考えてなかったけど」](https://posfie.com/@kalofollow/p/A3KLKTQ)
+4. [価格.comのAI駆動による全面刷新の現在地と振り返り](https://speakerdeck.com/tkyowa/kakaku-com-ai-driven-system-renewal-202611?slide=41)
+5. [ウクライナの高校2年生、GPS不要のAIドローン自動操縦システムを開発。ゼレンスキー大統領が栄誉賞授与 \| テクノエッジ TechnoEdge](https://www.techno-edge.net/article/2026/11/28/5843.html)
+6. [リファクタリング再入門 - AI時代の価値考察](https://speakerdeck.com/nagise/2026-jjug-ccc-fall)
+7. [Google Antigravity で耐久性の高いエージェント システムを構築する方法: 指示からループまで \| Google Cloud 公式ブログ](https://cloud.google.com/blog/ja/topics/developers-practitioners/how-to-build-durable-agentic-systems-with-google-antigravity-from-instructions-to-loops)
+8. [すべてのものはパッチである / YAPC::Tokyo2026](https://speakerdeck.com/fujiwara3/yapc-tokyo2026)
+9. [ChatGPTは6割使うのに、なぜ内製AIは「みんな使わない」のか？　ひろぎんHDが直面した企業文化の壁](https://www.itmedia.co.jp/business/articles/2611/27/news018.html)
+10. [HTTPの更なる高速化を支える新しい輻輳制御技術](https://speakerdeck.com/kazuho/http-no-saranaru-kousokuka-o-sasaeru-atarashii-fukusou-seigyo-gijutsu)
+11. [「女がコンテンツを廃らせる原因が研究で証明された！！」の真偽をAIに聞いてみた](https://anond.hatelabo.jp/20261129001818)
+12. [GitHub - benoitpetit/xsh: Twitter/X CLI without API keys. xsh is a command-line interface for Twitter/X that works with cookie-based authentication. No developer account, no API keys, no rate limit headaches. Just log in with your browser and go.](https://github.com/benoitpetit/xsh)
+13. [5年後の世界はどうなる？ 「AIの父」の懸念を追って \| NHKニュース](https://news.web.nhk/newsweb/na/nd-20261126de81901)
+14. [無料でも使えるゲームエンジン「NeoAxis Engine」が更新。macOS・iOS・Web向けにもビルド可能になり、Vulkanもサポート｜ゲームメーカーズ](https://gamemakers.jp/article/2026_11_27_152083/)
+15. [人類はまだWin+Shift+Tで画像に表示された文字をOCRでコピー出来ることを知らない…ただしMicrosoft PowerToysを入れる必要がある](https://togetter.com/li/2776106)
 
-## 🔥 中文社区热榜
+### Qiita 热门文章
 
-### 微博热搜
+1. [勉強しているのに成長しない？20代エンジニアが「経験」と「体験」を混同してはいけない理由【権力シリーズA】](https://qiita.com/Nao52/items/3151b515e4bf81e97349?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)
+2. [初心者がダイエットアプリ作ってみた【個人開発】](https://qiita.com/admin2026/items/88d7bf6922da95f2d1c2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)
+3. [Microsoft Copilot Chat の「フェアユース」 公正使用の制限について](https://qiita.com/makinono/items/2a224ce24f6674bc27f1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)
+4. [エンジニアが見落としがちな5つのアウトプット ～ Qiita・生成AIを活用した実践方法 ～](https://qiita.com/ayatokura/items/bb2c22e6254cd702ab2e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)
+5. [高校生がAIと作り直した関数型言語「Zenith」 — 括弧を消すために「レベル」を持たせた話](https://qiita.com/nezumickey/items/7fe0d1630ecff5000e6a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)
+6. [【公式】Pyxelのユーザー作品集に「Play」ボタン追加！ ブラウザですぐに遊べます](https://qiita.com/kitao/items/21044c77a6abe10afd80?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)
+7. [初めての re:Invent に行ってきます！](https://qiita.com/s_moriyama/items/201f4b9bc5a3dab28a98?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)
+8. [Microsoft 365 Copilotで Skill が使えない環境でも無理くり Skill を使ったろうやないか！](https://qiita.com/yuyanz/items/293c2da6563e53cce85d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)
+9. [Claude Code GitHub Actionsが便利だしBedrockでも使えるし](https://qiita.com/moritalous/items/acbd691de2c262dbbd08?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)
+10. [「自分でやった方が早い」が部下を育てない ― 新人リーダーの壁と「自分を超える部下」のつくりかた【権力シリーズB】](https://qiita.com/Nao52/items/44e3911cb090e90768d9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)
+11. [ClaudeCodeのOpus 5.5が英語で喋りだす問題、みのるんさんの「claude-code-japanese-guard」を使ったらほぼ解決した](https://qiita.com/inoyu-qiita/items/e3469857e012a23ed8fb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)
+12. [MarkItDown で Excel の設計書を Claude に渡したら、取り消し線で消した機能を「できます」と答えた話（2026年版）](https://qiita.com/ntaka329/items/2cfccd4bb5476e61ebe4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)
+13. [【AWS】Amazon Neptuneにグラフセッションが来たので、どれくらい安くなるのか試してみた](https://qiita.com/yakumo_09/items/6c1764ee0c216819cd47?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)
+14. [【Rails初学者向け】Ransackの日付範囲検索で、終了日当日のデータまで取得する仕組みを調べてみた](https://qiita.com/Iriei/items/1c08ef5a4ba0857d0e9a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)
+15. [なんか全体的に青とか茶色っぽくてやたら説明臭い画像](https://qiita.com/rana_kualu/items/f58211eea3fa7186e59a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)
 
-1. [国考多岗位无人报名](https://s.weibo.com/weibo?q=%23%E5%9B%BD%E8%80%83%E5%A4%9A%E5%B2%97%E4%BD%8D%E6%97%A0%E4%BA%BA%E6%8A%A5%E5%90%8D%23)  
-   <sub>127.1万 · 热</sub>
-2. [厄尔尼诺](https://s.weibo.com/weibo?q=%23%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA%23)  
-   <sub>87.2万 · 新</sub>
-3. [我国成功发射一箭四星](https://s.weibo.com/weibo?q=%23%E6%88%91%E5%9B%BD%E6%88%90%E5%8A%9F%E5%8F%91%E5%B0%84%E4%B8%80%E7%AE%AD%E5%9B%9B%E6%98%9F%23)  
-   <sub>67.6万 · 新</sub>
-4. [张晚意邀请马思纯上后会友期](https://s.weibo.com/weibo?q=%23%E5%BC%A0%E6%99%9A%E6%84%8F%E9%82%80%E8%AF%B7%E9%A9%AC%E6%80%9D%E7%BA%AF%E4%B8%8A%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%23)  
-   <sub>55.5万 · 新</sub>
-5. [老板让我和分酒器滚出去](https://s.weibo.com/weibo?q=%23%E8%80%81%E6%9D%BF%E8%AE%A9%E6%88%91%E5%92%8C%E5%88%86%E9%85%92%E5%99%A8%E6%BB%9A%E5%87%BA%E5%8E%BB%23)  
-   <sub>54.1万</sub>
-6. [曝许飞厉娜没和好](https://s.weibo.com/weibo?q=%23%E6%9B%9D%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E6%B2%A1%E5%92%8C%E5%A5%BD%23)  
-   <sub>41.0万 · 新</sub>
-7. [先出发再说综艺](https://s.weibo.com/weibo?q=%23%E5%85%88%E5%87%BA%E5%8F%91%E5%86%8D%E8%AF%B4%E7%BB%BC%E8%89%BA%23)  
-   <sub>22.3万 · 新</sub>
-8. [暖冬](https://s.weibo.com/weibo?q=%23%E6%9A%96%E5%86%AC%23)  
-   <sub>22.0万 · 新</sub>
-9. [两京十五日太子回宫](https://s.weibo.com/weibo?q=%23%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E5%A4%AA%E5%AD%90%E5%9B%9E%E5%AE%AB%23)  
-   <sub>21.6万</sub>
-10. [女主播直播iPhoneDuo内屏漏液迅速扩大](https://s.weibo.com/weibo?q=%23%E5%A5%B3%E4%B8%BB%E6%92%AD%E7%9B%B4%E6%92%ADiPhoneDuo%E5%86%85%E5%B1%8F%E6%BC%8F%E6%B6%B2%E8%BF%85%E9%80%9F%E6%89%A9%E5%A4%A7%23)  
-   <sub>18.4万 · 新</sub>
-11. [女生捡十四万戒指归还后酬谢纠纷](https://s.weibo.com/weibo?q=%23%E5%A5%B3%E7%94%9F%E6%8D%A1%E5%8D%81%E5%9B%9B%E4%B8%87%E6%88%92%E6%8C%87%E5%BD%92%E8%BF%98%E5%90%8E%E9%85%AC%E8%B0%A2%E7%BA%A0%E7%BA%B7%23)  
-   <sub>18.3万 · 热</sub>
-12. [许飞厉娜变现路径](https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E5%8F%98%E7%8E%B0%E8%B7%AF%E5%BE%84%23)  
-   <sub>17.9万 · 新</sub>
-13. [TEC 白小纯](https://s.weibo.com/weibo?q=%23TEC%20%E7%99%BD%E5%B0%8F%E7%BA%AF%23)  
-   <sub>17.3万 · 新</sub>
-14. [娜然拥有传说中可以嫁进豪门的发质](https://s.weibo.com/weibo?q=%23%E5%A8%9C%E7%84%B6%E6%8B%A5%E6%9C%89%E4%BC%A0%E8%AF%B4%E4%B8%AD%E5%8F%AF%E4%BB%A5%E5%AB%81%E8%BF%9B%E8%B1%AA%E9%97%A8%E7%9A%84%E5%8F%91%E8%B4%A8%23)  
-   <sub>17.0万 · 热</sub>
-15. [木薯 中毒](https://s.weibo.com/weibo?q=%23%E6%9C%A8%E8%96%AF%20%E4%B8%AD%E6%AF%92%23)  
-   <sub>16.8万 · 热</sub>
+## 🔥 热搜榜
 
-### 知乎热榜
+### Google 美国热搜
 
-1. [如何评价湖南初二少年刺伤霸凌者被羁押336天，最终获无罪并获国家赔偿、检察院进村贴公告恢复名誉？](https://www.zhihu.com/question/2109260610127009780)  
-   <sub>2340 万热度</sub>
-2. [成都 34 米人行横道绿灯仅 12 秒，4 级残疾男子加速通过被撞亡，法院判双方同责依据是什么？](https://www.zhihu.com/question/2108257345096659165)  
-   <sub>810 万热度</sub>
-3. [肯德基为什么总想下架吮指原味鸡？](https://www.zhihu.com/question/40153529)  
-   <sub>638 万热度</sub>
-4. [广电要求电视不得插开机广告，小米海信海尔等电视仍有开机广告，小米回应可协助关闭，为何新规难以严格落实？](https://www.zhihu.com/question/2110093786025911195)  
-   <sub>471 万热度</sub>
-5. [江苏人民医院一台人形仿真机器人被指吓人，网友称引发「恐怖谷效应」，你怎么看？机器人有必要这么仿真吗？](https://www.zhihu.com/question/2109645395240431801)  
-   <sub>306 万热度</sub>
-6. [网约车司机跨37公里送还乘客遗落手机索要100元，收费行为符合法律规定吗？归还遗失物的费用该如何界定？](https://www.zhihu.com/question/2110161846539907822)  
-   <sub>296 万热度</sub>
-7. [如果没有牛顿，人类真的得等到2687年甚至是11687年才会发现万有引力吗？](https://www.zhihu.com/question/2109932790330418019)  
-   <sub>255 万热度</sub>
-8. [如何看待长城汽车魏建军称销量排名下滑原因是内卷、资本裹挟、财务造假，排第九内心坦然，他们都睡不着觉？](https://www.zhihu.com/question/2110111503013646948)  
-   <sub>249 万热度</sub>
-9. [为什么中国人没有使用牙线的习惯？](https://www.zhihu.com/question/23932999)  
-   <sub>238 万热度</sub>
-10. [如何评价 2027 年度国考行测的题型和难度？你考得怎么样？](https://www.zhihu.com/question/2110286641252103961)  
-   <sub>232 万热度</sub>
-11. [Kimi 高级研发工程师唐飞虎宣称将离职，如何看待他的个人选择？](https://www.zhihu.com/question/2110068220581212652)  
-   <sub>230 万热度</sub>
-12. [韦东奕因攻克百年难题，荣获2025年度北京市杰出青年中关村奖，其相关数学研究成果含金量有多高？](https://www.zhihu.com/question/2107896674739810680)  
-   <sub>228 万热度</sub>
-13. [50 多人摘走果农数百斤蜜桔仅留 10 元，武汉警方已提级介入调查，这种行为要承担哪些责任？](https://www.zhihu.com/question/2109434725152707392)  
-   <sub>227 万热度</sub>
-14. [胡兵称50岁后身高从 1 米 89 长到 1 米 92，为啥到了 50 岁还能长高？其他人也能做到吗？](https://www.zhihu.com/question/2109975774170014529)  
-   <sub>217 万热度</sub>
-15. [「歼-35A」真机降落珠海进驻航展现场，亲眼见到「歼-35A」是一种怎样的感受？](https://www.zhihu.com/question/2109971136511473499)  
-   <sub>215 万热度</sub>
-
-### 百度热搜
-
-1. [匠心护非遗 文脉续新篇](https://www.baidu.com/s?wd=%E5%8C%A0%E5%BF%83%E6%8A%A4%E9%9D%9E%E9%81%97+%E6%96%87%E8%84%89%E7%BB%AD%E6%96%B0%E7%AF%87&sa=fyb_news&rsv_dl=fyb_news)  
-   <sub>790.5万 · 党的十八大以来，我国坚持“保护为主、抢救第一、合理利用、传承发展”的工作方针，推动非遗保护工作在中华大地蓬勃开展，开启了</sub>
-2. [摊主突然离世后 收款提示音响了一夜](https://www.baidu.com/s?wd=%E6%91%8A%E4%B8%BB%E7%AA%81%E7%84%B6%E7%A6%BB%E4%B8%96%E5%90%8E+%E6%94%B6%E6%AC%BE%E6%8F%90%E7%A4%BA%E9%9F%B3%E5%93%8D%E4%BA%86%E4%B8%80%E5%A4%9C&sa=fyb_news&rsv_dl=fyb_news)  
-   <sub>780.9万 · 近日，湖北一摊主李师傅因意外突然离世。摊主微信群里迅速发起了一场不记名的接力捐款，收款提示音响了一夜。此前，李师傅妻子患</sub>
-3. [国考多岗位无人报名](https://www.baidu.com/s?wd=%E5%9B%BD%E8%80%83%E5%A4%9A%E5%B2%97%E4%BD%8D%E6%97%A0%E4%BA%BA%E6%8A%A5%E5%90%8D&sa=fyb_news&rsv_dl=fyb_news)  
-   <sub>771.2万 · 11月29日，国考正式开考。345万人通过资格审查，整体竞争比约97:1。其中最热岗位竞争超6000:1，报名最多的10</sub>
-4. [神舟飞船这些年都有哪些变化](https://www.baidu.com/s?wd=%E7%A5%9E%E8%88%9F%E9%A3%9E%E8%88%B9%E8%BF%99%E4%BA%9B%E5%B9%B4%E9%83%BD%E6%9C%89%E5%93%AA%E4%BA%9B%E5%8F%98%E5%8C%96&sa=fyb_news&rsv_dl=fyb_news)  
-   <sub>761.8万 · 从1999年神舟一号首次飞行，到今天中外航天员共同乘坐神舟飞船奔赴中国空间站，二十多年来，神舟飞船的外观看起来变化不大，</sub>
-5. [A股重要调整 明起实施](https://www.baidu.com/s?wd=A%E8%82%A1%E9%87%8D%E8%A6%81%E8%B0%83%E6%95%B4+%E6%98%8E%E8%B5%B7%E5%AE%9E%E6%96%BD&sa=fyb_news&rsv_dl=fyb_news)  
-   <sub>752.4万 · 日前，为加强融资融券逆周期调节，促进融资融券业务健康平稳发展，经中国证监会批准，沪深北交易所发布通知，将融资保证金比例下</sub>
-6. [烂牙根没拔竟拖成口腔癌](https://www.baidu.com/s?wd=%E7%83%82%E7%89%99%E6%A0%B9%E6%B2%A1%E6%8B%94%E7%AB%9F%E6%8B%96%E6%88%90%E5%8F%A3%E8%85%94%E7%99%8C&sa=fyb_news&rsv_dl=fyb_news)  
-   <sub>742.5万 · 近日，话题“烂牙根没拔竟拖成口腔癌”，引发广泛讨论。此前有网友发帖称，一男子因烂牙根长期未拔且爱侧躺压迫，导致同一位置反</sub>
-7. [朋友结婚男子欲随礼2万 民警：绝交吧](https://www.baidu.com/s?wd=%E6%9C%8B%E5%8F%8B%E7%BB%93%E5%A9%9A%E7%94%B7%E5%AD%90%E6%AC%B2%E9%9A%8F%E7%A4%BC2%E4%B8%87+%E6%B0%91%E8%AD%A6%EF%BC%9A%E7%BB%9D%E4%BA%A4%E5%90%A7&sa=fyb_news&rsv_dl=fyb_news)  
-   <sub>732.9万 · 近日，一男子取现2万谎称朋友结婚随礼，实为遭交友软件诈骗，客服以“修复数据”为由让其送现金。反诈警员及时赶到劝阻，保住2</sub>
-8. [年夜饭预订新花样：吃完直接住下](https://www.baidu.com/s?wd=%E5%B9%B4%E5%A4%9C%E9%A5%AD%E9%A2%84%E8%AE%A2%E6%96%B0%E8%8A%B1%E6%A0%B7%EF%BC%9A%E5%90%83%E5%AE%8C%E7%9B%B4%E6%8E%A5%E4%BD%8F%E4%B8%8B&sa=fyb_news&rsv_dl=fyb_news)  
-   <sub>723.7万 · 今年，浙江省多家度假酒店推出“住宿+年夜饭”组合套餐，预订火爆。杭州、湖州、绍兴等地酒店将年夜饭与客房、文旅活动打包，满</sub>
-9. [运动会100米跨栏以为跨完栏就结束了](https://www.baidu.com/s?wd=%E8%BF%90%E5%8A%A8%E4%BC%9A100%E7%B1%B3%E8%B7%A8%E6%A0%8F%E4%BB%A5%E4%B8%BA%E8%B7%A8%E5%AE%8C%E6%A0%8F%E5%B0%B1%E7%BB%93%E6%9D%9F%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news)  
-   <sub>713.9万 · 近日，重庆一名女生在运动会上参加100米跨栏比赛，该女生以为跨完栏就结束了，没有跑到终点，最终被其他选手超过。网友：演绎</sub>
-10. [399元怎么成了打工人买羽绒服的上限](https://www.baidu.com/s?wd=399%E5%85%83%E6%80%8E%E4%B9%88%E6%88%90%E4%BA%86%E6%89%93%E5%B7%A5%E4%BA%BA%E4%B9%B0%E7%BE%BD%E7%BB%92%E6%9C%8D%E7%9A%84%E4%B8%8A%E9%99%90&sa=fyb_news&rsv_dl=fyb_news)  
-   <sub>704.6万 · 近日，399元成打工人买羽绒服的心理价位，正因大家对羽绒服的期待在变得简单。它不必替人撑起多少体面，只要足够暖和，足够轻</sub>
-11. [《父母爱情》江德福父子三人重聚](https://www.baidu.com/s?wd=%E3%80%8A%E7%88%B6%E6%AF%8D%E7%88%B1%E6%83%85%E3%80%8B%E6%B1%9F%E5%BE%B7%E7%A6%8F%E7%88%B6%E5%AD%90%E4%B8%89%E4%BA%BA%E9%87%8D%E8%81%9A&sa=fyb_news&rsv_dl=fyb_news)  
-   <sub>694.7万 · 11月28日，《父母爱情》中江德福父子三人的扮演者在戏外重聚，演员郭涛带着剧中两个“儿子”逛吃游玩。时隔10余年，三人补</sub>
-12. [“20万办篮球二级运动员证”系骗局](https://www.baidu.com/s?wd=%E2%80%9C20%E4%B8%87%E5%8A%9E%E7%AF%AE%E7%90%83%E4%BA%8C%E7%BA%A7%E8%BF%90%E5%8A%A8%E5%91%98%E8%AF%81%E2%80%9D%E7%B3%BB%E9%AA%97%E5%B1%80&sa=fyb_news&rsv_dl=fyb_news)  
-   <sub>684.8万 · 11月28日，河南省球类运动中心发布声明称，网传“20万元代办河南篮球省锦标赛二级运动员证书、预定参赛名额”等均为虚假骗</sub>
-13. [张凯丽删除92岁母亲肾摘除手术视频](https://www.baidu.com/s?wd=%E5%BC%A0%E5%87%AF%E4%B8%BD%E5%88%A0%E9%99%A492%E5%B2%81%E6%AF%8D%E4%BA%B2%E8%82%BE%E6%91%98%E9%99%A4%E6%89%8B%E6%9C%AF%E8%A7%86%E9%A2%91&sa=fyb_news&rsv_dl=fyb_news)  
-   <sub>675.5万 · 近日，张凯丽方面回应称已删除其92岁母亲肾摘除手术视频。此前张凯丽发布该视频初衷为感谢医疗团队，从未提及老人接受肾移植。</sub>
-14. [何洁曾不止一次公开吐槽李宇春](https://www.baidu.com/s?wd=%E4%BD%95%E6%B4%81%E6%9B%BE%E4%B8%8D%E6%AD%A2%E4%B8%80%E6%AC%A1%E5%85%AC%E5%BC%80%E5%90%90%E6%A7%BD%E6%9D%8E%E5%AE%87%E6%98%A5&sa=fyb_news&rsv_dl=fyb_news)  
-   <sub>666.3万 · 何洁此前在节目以及采访中曾不止一次公开吐槽李宇春，何洁和李宇春闹掰是因为何洁的婚礼，邀请李宇春没有回复。此外，她还在节目</sub>
-15. [印小天方辟谣和柳岩结婚传闻](https://www.baidu.com/s?wd=%E5%8D%B0%E5%B0%8F%E5%A4%A9%E6%96%B9%E8%BE%9F%E8%B0%A3%E5%92%8C%E6%9F%B3%E5%B2%A9%E7%BB%93%E5%A9%9A%E4%BC%A0%E9%97%BB&sa=fyb_news&rsv_dl=fyb_news)  
-   <sub>656.0万 · 11月29日，印小天工作室发文辟谣和柳岩结婚：这也太扯了。</sub>
-
-### B站热门
-
-1. [陈丹青对谈刘擎：荒于抵达，精于热爱｜【bilibili课堂7周年特辑-夜航船】](https://www.bilibili.com/video/BV1BR1uzxE2C)  
-   <sub>65.5万 播放 · 陈丹青离题而谈</sub>
-2. [我不仅用了屏障，还修改了Minecraft](https://www.bilibili.com/video/BV1wM1uzZEKe)  
-   <sub>82.6万 播放 · 晓晨Momore</sub>
-3. [「2027明日方舟：终末地终末回响专场演出-镌宇留声」主题曲制作幕后专访：汉斯·季默｜“星空”与“工业”](https://www.bilibili.com/video/BV1Rs13z9ECY)  
-   <sub>60.7万 播放 · 明日方舟终末地</sub>
-4. [【独家】牧神记 第111集 神船](https://www.bilibili.com/video/BV1Zh1KzLEj4)  
-   <sub>70.0万 播放 · 哔哩哔哩国创</sub>
-5. [“有些缘分命中注定”](https://www.bilibili.com/video/BV1KW1HzKENK)  
-   <sub>295.9万 播放 · 我爱吃派大星</sub>
-6. [deepseek翻唱《One Last Kiss》感谢大肥鱼来到我的世界【AI MV大赛】](https://www.bilibili.com/video/BV1iR1TzmEis)  
-   <sub>31.3万 播放 · 星落落_oi</sub>
-7. [长得帅就要被网爆么?](https://www.bilibili.com/video/BV11AyUz6E6h)  
-   <sub>358.9万 播放 · 逗比的雀巢</sub>
-8. [狗熊岭决战](https://www.bilibili.com/video/BV18m1KzeEbi)  
-   <sub>143.1万 播放 · 怎么转身又是</sub>
-9. [“江 南 负 佳 车”](https://www.bilibili.com/video/BV1xD1sz5EG3)  
-   <sub>95.0万 播放 · 我是县里人</sub>
-10. [《顶蜂作案》](https://www.bilibili.com/video/BV1BE1pztEjd)  
-   <sub>140.9万 播放 · 伤心欲茄222</sub>
-11. [饥饿站台](https://www.bilibili.com/video/BV1ev14zAEG1)  
-   <sub>93.2万 播放 · Pepper_LBJ</sub>
-12. [当主角过于无敌时，如何制造戏剧张力？【叙事解析/罗小黑/芙莉莲】](https://www.bilibili.com/video/BV13A17zPEDP)  
-   <sub>134.6万 播放 · 萌哒里安</sub>
-13. [7秒半的视频做1年？陶阿狗君的幕后有多离谱？](https://www.bilibili.com/video/BV1Ci1Az5EsP)  
-   <sub>273.3万 播放 · 影视飓风</sub>
-14. [我最后问一遍，这照片是你吗？](https://www.bilibili.com/video/BV1YC1KzTELU)  
-   <sub>53.8万 播放 · 摸鱼佬临风</sub>
-15. [ZTALK \| 挽昼设计幕后](https://www.bilibili.com/video/BV1U5yozNEFb)  
-   <sub>30.5万 播放 · 绝区零</sub>
-
-<sub>本次未抓到：36氪（网站临时限制，下次会自动重试）</sub>
+1. [alexandra daddario](https://www.google.com/search?q=alexandra%20daddario)  
+   <sub>1000+ 次搜索 · Alexandra Daddario Says Becoming a Mom Helped Her Connect with ‘Heartbreaking’ Infertility Storyline in Hershey (Exclusive)</sub>
+2. [blake lively](https://www.google.com/search?q=blake%20lively)  
+   <sub>100+ 次搜索 · Blake Lively Shares Photos From Her Unexpected and Whimsical Date Night Activity</sub>
+3. [fortnite ending](https://www.google.com/search?q=fortnite%20ending)  
+   <sub>500+ 次搜索 · Fortnite announces ‘Special Treasure Hour’ on Dec. 5 before live event</sub>
+4. [guardians of the galaxy](https://www.google.com/search?q=guardians%20of%20the%20galaxy)  
+   <sub>200+ 次搜索 · Chris Pratt Backs James Gunn Return for Guardians 4</sub>
+5. [arsenal vs man city](https://www.google.com/search?q=arsenal%20vs%20man%20city)  
+   <sub>200+ 次搜索 · Arsenal v Man City: The title showdown that probably doesn't matter</sub>
+6. [symbols](https://www.google.com/search?q=symbols)  
+   <sub>200+ 次搜索 · Quebec Can Keep Its Ban on Religious Symbols, Canada’s Top Court Rules</sub>
+7. [elon musk starlink iran](https://www.google.com/search?q=elon%20musk%20starlink%20iran)  
+   <sub>5000+ 次搜索 · Iran used Elon Musk’s Starlink to help wage attacks against U.S.</sub>
+8. [powerball lottery](https://www.google.com/search?q=powerball%20lottery)  
+   <sub>1000+ 次搜索 · Ohio Lottery Powerball, Pick 3 Midday winning numbers for Nov. 28, 2026</sub>
+9. [qantas boeing 787](https://www.google.com/search?q=qantas%20boeing%20787)  
+   <sub>2000+ 次搜索 · Qantas Boeing 787 returned to Melbourne after 8.5-hour flight to nowhere following runway debris discovery</sub>
+10. [chadwick boseman](https://www.google.com/search?q=chadwick%20boseman)  
+   <sub>500+ 次搜索 · Chadwick Boseman’s Father, Leroy, Dies After ‘Brief Illness’ at 82</sub>
 
 ## 📚 往期
 
