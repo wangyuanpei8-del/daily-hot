@@ -238,27 +238,42 @@ def translate_lines(lines):
             time.sleep(10 * (attempt + 1))
 
 
+def translate_ms(texts):
+    """微软 Edge 浏览器内置翻译用的免 key 接口，一次可翻几十条。"""
+    token = fetch("https://edge.microsoft.com/translate/auth").strip()
+    body = json.dumps([{"Text": t} for t in texts]).encode()
+    req = urllib.request.Request(
+        "https://api-edge.cognitive.microsofttranslator.com/translate?to=zh-Hans&api-version=3.0",
+        data=body, headers={"User-Agent": UA, "Content-Type": "application/json", "Authorization": "Bearer " + token})
+    with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+        d = json.loads(r.read().decode("utf-8"))
+    out = [x["translations"][0]["text"].strip() for x in d]
+    if len(out) != len(texts):
+        raise ValueError("条数不一致")
+    return out
+
+
 def add_translations(items):
-    todo = [i for i in items if i["title"]]
-    chunk, size = [], 0
-    chunks = []
-    for i in todo:
-        t = i["title"].replace("\n", " ")[:300]
-        if size + len(t) > 1800 and chunk:
-            chunks.append(chunk)
-            chunk, size = [], 0
-        chunk.append((i, t))
-        size += len(t) + 1
-    if chunk:
-        chunks.append(chunk)
     import time
-    for n, ch in enumerate(chunks):
-        if n:
-            time.sleep(2)
+    todo = [(i, i["title"].replace("\n", " ")[:300]) for i in items if i["title"]]
+    for k in range(0, len(todo), 40):
+        ch = todo[k:k + 40]
+        texts = [t for _, t in ch]
+        zh = None
         try:
-            zh = translate_lines([t for _, t in ch])
+            zh = translate_ms(texts)
         except Exception as e:
-            TRANS_ERR.append(repr(e))
+            TRANS_ERR.append("微软: " + repr(e))
+            try:  # 备用：谷歌，分小批
+                zh = []
+                for j in range(0, len(texts), 15):
+                    if j:
+                        time.sleep(2)
+                    zh += translate_lines(texts[j:j + 15])
+            except Exception as e2:
+                TRANS_ERR.append("谷歌: " + repr(e2))
+                zh = None
+        if not zh:
             continue
         for (i, t), z in zip(ch, zh):
             if z and z != t:
